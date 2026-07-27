@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/cvContainer" android:tag="layout/dialog_nrk_error_message_0" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp" android:layout_marginBottom="@dimen/spacing_24dp" android:layout_marginStart="@dimen/spacing_24dp" android:layout_marginEnd="@dimen/spacing_24dp">
+        <ImageView android:layout_gravity="center" android:id="@id/ivIcon" android:layout_width="70.0dip" android:layout_height="70.0dip" app:srcCompat="@drawable/ic_error_white" />
+        <TextView android:textSize="@dimen/font_size_24" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tvTitle" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:lineHeight="@dimen/spacing_28dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white" android:gravity="center" android:id="@id/tvDescription" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:lineHeight="@dimen/spacing_22dp" />
+        <Button android:id="@id/btnNrkLogout" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" style="@style/ButtonPrimaryStyle" />
+        <TextView android:textSize="@dimen/font_size_16" android:textStyle="bold" android:textColor="@color/colorPrimaryBlue" android:gravity="center" android:id="@id/btnNrkCancel" android:tag="binding_4" android:paddingTop="@dimen/spacing_4dp" android:paddingBottom="@dimen/spacing_4dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

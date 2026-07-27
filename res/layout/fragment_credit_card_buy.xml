@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_credit_card_buy_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white100" android:gravity="center" android:layout_gravity="center" android:id="@id/tvFeeTag" android:tag="binding_1" android:background="@drawable/crypto_buy_tabs_bg_fee_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:paddingHorizontal="@dimen/spacing_micro" android:paddingVertical="@dimen/spacing_nano" />
+            <FrameLayout android:id="@id/inputFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+            <FrameLayout android:gravity="center" android:layout_gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+                <include layout="@layout/view_buy_and_sell_order_type_selection_btn" />
+            </FrameLayout>
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textColor="@color/infoTextColor" android:id="@id/tv_fiat_wallet_top_up_limit" android:paddingLeft="@dimen/spacing_16dp" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAllCaps="true" />
+            <FrameLayout android:id="@id/creditCardListFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:tag="binding_3" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" android:text="Buy" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+        <include layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+</LinearLayout>

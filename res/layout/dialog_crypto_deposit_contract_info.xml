@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/dialog_crypto_deposit_contract_info_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_16dp">
+        <TextView android:textColor="@color/white100" android:gravity="center" android:layout_gravity="center" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_44dp" android:layout_marginHorizontal="@dimen/spacing_normal" style="@style/TitleMedium" />
+        <TextView android:textColor="@color/white100" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:text="@string/crypto_deposit_detail__label_ensure_the_contract" style="@style/BodyMedium" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_large">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_14" android:textColor="@color/white100" android:gravity="start" android:layout_gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineHeight="@dimen/spacing_20dp" />
+            <ImageView android:id="@id/ivCopy" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.0" android:layout_marginStart="@dimen/spacing_small" app:srcCompat="@drawable/copy" app:tint="@color/content_active" />
+        </LinearLayout>
+        <Button android:textSize="@dimen/font_size_16" android:textStyle="bold" android:id="@id/btnGotIt" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" android:layout_marginBottom="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</FrameLayout>

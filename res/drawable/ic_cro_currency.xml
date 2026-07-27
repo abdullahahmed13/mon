@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="21.0dip" android:width="20.0dip" android:viewportWidth="20.0" android:viewportHeight="21.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ffffffff" android:pathData="M10,0.5L14.35,2.966L18.66,5.5L18.7,10.5L18.66,15.5L14.35,18.034L10,20.5L5.65,18.034L1.34,15.5L1.3,10.5L1.34,5.5L5.65,2.966L10,0.5Z" />
+    <group>
+        <clip-path android:pathData="M0.833,1.333h18.333v18.333h-18.333z" />
+        <path android:fillColor="#ff002d74" android:pathData="M10.002,1.715L2.36,6.109V14.894L10.002,19.285L17.638,14.894V6.109L10.002,1.715ZM15.376,13.592L10.002,16.681L4.626,13.592V7.408L10.002,4.318L15.376,7.408V13.592Z" />
+        <path android:fillColor="@drawable/$ic_cro_currency__0" android:pathData="M10.002,19.285L17.638,14.894V6.109L10.002,1.715V4.321L15.375,7.411V13.595L10.002,16.681V19.285Z" />
+        <path android:fillColor="@drawable/$ic_cro_currency__1" android:pathData="M9.998,1.715L2.362,6.106L2.362,14.891L9.998,19.285V16.678L4.625,13.589L4.625,7.405L9.998,4.319V1.715Z" />
+        <path android:fillColor="#ff002d74" android:pathData="M13.566,12.552L9.999,14.602L6.43,12.552V8.45L9.999,6.397L13.566,8.45L12.081,9.304L9.999,8.106L7.917,9.304V11.695L9.999,12.894L12.081,11.695L13.566,12.552Z" />
+    </group>
+</vector>

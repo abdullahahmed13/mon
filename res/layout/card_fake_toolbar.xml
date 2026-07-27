@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <ImageView android:id="@id/cardImage" android:layout_width="@dimen/card_collapse_layout_collapse_card_width" android:layout_height="@dimen/card_collapse_layout_collapse_card_height" android:layout_marginTop="@dimen/spacing_normal" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="@dimen/spacing_small" android:text="@string/title_you_are_apply_for" />
+        <TextView android:textSize="@dimen/font_size_22" android:textColor="@color/white" android:id="@id/cardName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal" />
+    </LinearLayout>
+    <ImageView android:id="@id/info" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_normal" android:paddingEnd="@dimen/spacing_normal" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_card_info_blue" />
+</androidx.constraintlayout.widget.ConstraintLayout>

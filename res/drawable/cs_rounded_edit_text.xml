@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:padding="@dimen/cs_authenticator_input_padding" android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/cs_authenticator_input_stroke_width" android:color="@color/cs_new_border_color" />
+    <corners android:radius="@dimen/cs_authenticator_input_corner_radius" />
+</shape>

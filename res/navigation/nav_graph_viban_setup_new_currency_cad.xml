@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphVibanSetupNewCurrencyCad" app:startDestination="@id/fCadTnc"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="cad_fiat_wallet_tnc" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.CadFiatCreateAgreeFragment" android:id="@id/fCadTnc">
+        <argument android:name="entry_channel" app:argType="string" />
+        <argument android:name="is_publish_result" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+</navigation>

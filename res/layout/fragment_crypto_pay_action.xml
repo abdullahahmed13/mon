@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rootContainer" android:tag="layout/fragment_crypto_pay_action_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="300.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0" app:layout_constraintBottom_toTopOf="@id/keyboardContainer" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <FrameLayout android:id="@id/payDetailsFragmentContainer" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                <LinearLayout android:orientation="vertical" android:id="@id/walletListContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" app:layout_constraintTop_toBottomOf="@id/inputFragmentContainer">
+                    <fragment android:name="co.mona.android.feature_crypto_wallet.view.SelectableWalletListFragment" android:id="@id/walletListFragment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

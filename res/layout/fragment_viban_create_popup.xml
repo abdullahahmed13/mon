@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/titleBarLayout" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="?actionBarSize">
+        <ImageButton android:id="@id/backBtn" android:padding="@dimen/spacing_normal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/colorGrey30" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_arrow_back_white_24dp" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/colorTextBlack" android:gravity="left" android:id="@id/titleTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/popupCloseBtn" android:background="@android:color/transparent" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:tint="@color/colorGrey30" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_close_black_24dp" />
+    </LinearLayout>
+    <View android:id="@id/titleBarDivider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" app:layout_constraintTop_toBottomOf="@id/titleBarLayout" />
+    <RelativeLayout android:id="@id/contentContainer" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/titleBarDivider">
+        <ProgressBar android:id="@id/loadingView" android:padding="@dimen/spacing_x_large" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+</LinearLayout>

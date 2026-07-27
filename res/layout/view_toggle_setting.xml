@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/contentLayout" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_12" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:ellipsize="marquee" android:id="@id/settingTitleTv" android:fadingEdge="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <ProgressBar android:id="@id/loadingView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/spacing_24dp" />
+        <androidx.appcompat.widget.SwitchCompat android:theme="@style/switchPrefTheme" android:id="@id/settingSwitch" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:background="@drawable/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

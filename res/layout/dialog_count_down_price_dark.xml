@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:background="@color/background_surface_secondary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/background_surface_secondary" app:cardElevation="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen/space_lg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivIcon" android:layout_width="@dimen/spacing_32dp" android:layout_height="@dimen/spacing_32dp" android:src="@drawable/exclamation_circle" />
+        <TextView android:textColor="@color/content_primary" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md" android:layout_marginHorizontal="@dimen/space_md" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Heading2" />
+        <TextView android:textColor="@color/content_primary" android:gravity="center" android:id="@id/tvDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs" android:layout_marginHorizontal="@dimen/space_md" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/BodyParagraph" />
+        <Button android:id="@id/btnPositive" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md" android:text="@string/ok" android:textAllCaps="true" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

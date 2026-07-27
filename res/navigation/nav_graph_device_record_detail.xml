@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_device_record_detail" app:startDestination="@id/securityDeviceRecordDetailFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="DeviceRecordDetailFragment" android:name="co.mona.android.profile_setting.ui.security.devices.DeviceRecordDetailFragment" android:id="@id/securityDeviceRecordDetailFragment">
+        <argument android:name="device" android:defaultValue="@null" app:argType="co.mona.android.feature_setting.domain.repository.model.apiResponse.DeviceRecordResponse$Device" app:nullable="true" />
+        <argument android:name="entryType" android:defaultValue="SETTINGS_MENU" app:argType="co.mona.android.profile_setting.data.model.uio.security.devices.TrustedDeviceEntryType" />
+    </fragment>
+</navigation>

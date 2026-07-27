@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daimajia.swipe.SwipeLayout android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/bottomView" android:background="@color/coin_track_bottom_view_not_starred" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="?selectableItemBackground">
+        <TextView android:textColor="@color/white100" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/starred" />
+        <ImageView android:id="@id/starredImageView" android:paddingRight="@dimen/spacing_large" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="64.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white100" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="?selectableItemBackground" android:filterTouchesWhenObscured="true">
+            <TextView android:textSize="@dimen/font_size_14" android:gravity="center" android:layout_gravity="top" android:id="@id/rankTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:minWidth="@dimen/spacing_large" android:text="200" android:includeFontPadding="false" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/contentLayout" android:paddingRight="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="7.0">
+                    <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorTextBlack" android:ellipsize="end" android:id="@id/titleTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="MCO" android:maxLines="2" />
+                    <TextView android:textSize="@dimen/font_size_14" android:id="@id/symbolTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="MCO" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/font_size_16" android:gravity="right|center" android:id="@id/coinValueTextView" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="$123" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/diffLayout" android:background="@color/positiveBgColor" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:foreground="?selectableItemBackground" android:minWidth="120.0dip" android:paddingHorizontal="@dimen/spacing_normal">
+                <TextView android:textSize="@dimen/font_size_16" android:gravity="left|center" android:id="@id/diffSignTextView" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="+ " />
+                <TextView android:textSize="@dimen/font_size_16" android:gravity="right|center" android:layout_gravity="right" android:id="@id/diffTextView" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="3333" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:id="@id/bottom_divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/spacing_normal" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.daimajia.swipe.SwipeLayout>

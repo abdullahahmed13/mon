@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navFiatWallet" app:startDestination="@id/fFiatWalletSetupFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.overview.FiatWalletSetupFragment" android:id="@id/fFiatWalletSetupFragment">
+        <action android:id="@id/actionToFiatWalletTncFragment" app:destination="@id/fFiatWalletTncFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToFiatWalletScanDocumentFragment" app:destination="@id/fFiatWalletScanDocumentFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToFiatWalletSetupFormFragment" app:destination="@id/fFiatWalletSetupFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="entryChannel" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.tnc.FiatWalletTncFragment" android:id="@id/fFiatWalletTncFragment">
+        <argument android:name="step_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationOverviewStepTypeEnum" />
+        <argument android:name="application_id" app:argType="string" />
+        <argument android:name="currency" app:argType="string" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.scanDocument.ScanDocumentOverviewFragment" android:id="@id/fFiatWalletScanDocumentFragment">
+        <argument android:name="application_overview" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationOverviewStepAction" />
+        <argument android:name="entryChannel" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="FiatWalletSetupFormFragment" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.setupForm.FiatWalletSetupFormFragment" android:id="@id/fFiatWalletSetupFormFragment">
+        <action android:id="@id/actionToFiatWalletSetupFormSelectListFragment" app:destination="@id/fiatWalletSetupFormSelectListFragment" />
+        <argument android:name="form_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationForm.CryptoFiatFormTypeEnum" />
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="payment_network" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="application" android:defaultValue="@null" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationModel" app:nullable="true" />
+        <argument android:name="step_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationOverviewStepTypeEnum" />
+    </fragment>
+    <fragment android:label="FiatWalletSetupFormSelectListFragment" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.setupSelectionList.FiatWalletSetupFormSelectListFragment" android:id="@id/fiatWalletSetupFormSelectListFragment">
+        <argument android:name="form_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationForm.CryptoFiatFormTypeEnum" />
+        <argument android:name="field_name" app:argType="string" />
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="options_list" app:argType="string[]" />
+        <argument android:name="prefill_value" app:argType="string" />
+    </fragment>
+</navigation>

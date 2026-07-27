@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<View android:id="@id/dummyAccessibility" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:contentDescription="@string/onfido_selfie_capture_frame_accessibility" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

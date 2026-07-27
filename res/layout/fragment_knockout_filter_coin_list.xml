@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/llContainer" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:textColorHint="@color/cadet_blue1" android:id="@id/etSearch" android:background="@drawable/bg_knockout_filter" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" android:maxLines="1" android:drawableLeft="@drawable/ic_search_black" android:drawablePadding="@dimen/spacing_10dp" android:inputType="text" android:imeOptions="actionDone" android:paddingHorizontal="@dimen/spacing_14dp" android:paddingVertical="@dimen/spacing_12" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvCoinList" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/llFooter" android:background="@color/white" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_14" android:textColor="@color/white" android:id="@id/buttonApply" android:background="@drawable/bg_rounded_blue" android:layout_width="0.0dip" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground" android:layout_weight="1.0" android:paddingVertical="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

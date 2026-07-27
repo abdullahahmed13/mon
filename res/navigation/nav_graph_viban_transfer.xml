@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphVibanTransfer" app:startDestination="@id/fVibanTransferOptionFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="TransferDepositWithdrawalOptionFragment" android:name="co.mona.android.viban.transfer.VibanTransferOptionFragment" android:id="@id/fVibanTransferOptionFragment">
+        <action android:id="@id/actionToVibanTransferDepositWithdrawList" app:destination="@id/fVibanTransferDepositWithdrawListFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="VibanTransferDepositWithdrawListFragment" android:name="co.mona.android.viban.transfer.VibanTransferDepositWithdrawListFragment" android:id="@id/fVibanTransferDepositWithdrawListFragment" />
+</navigation>

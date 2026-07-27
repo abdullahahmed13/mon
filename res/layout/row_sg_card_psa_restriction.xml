@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <co.mona.android.feature.card_legacy.cardDetailInfo.views.CardInfoRowView android:id="@id/rowView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

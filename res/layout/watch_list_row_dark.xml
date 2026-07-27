@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/wallet_list_dark_background" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:foreground="?selectableItemBackground">
+        <LinearLayout android:orientation="horizontal" android:id="@id/contentLayout" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="7.0">
+                <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorText" android:id="@id/titleTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="MCO" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextLight60" android:id="@id/symbolTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="MCO" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:gravity="right|center" android:id="@id/coinValueTextView" android:layout_width="0.0dip" android:layout_height="fill_parent" android:maxWidth="104.0dip" android:text="$123" android:layout_weight="4.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/diffLayout" android:paddingRight="@dimen/spacing_normal" android:focusable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:foreground="?selectableItemBackground" android:layout_weight="2.0">
+            <TextView android:textSize="@dimen/font_size_16" android:gravity="right|center" android:id="@id/diffTextView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="+ 0.001%" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

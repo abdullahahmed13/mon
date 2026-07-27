@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:background="@color/colorFormBackground" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/font_size_12" android:id="@id/headerTitleTextView" android:paddingLeft="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="STARRED" android:layout_weight="1.0" />
+        <Button android:id="@id/primaryBtn" android:paddingLeft="@dimen/spacing_small" android:paddingTop="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:minWidth="0.0dip" android:minHeight="@dimen/spacing_24dp" android:text="@string/coin_track_sort" style="@style/ButtonFlatStyle" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

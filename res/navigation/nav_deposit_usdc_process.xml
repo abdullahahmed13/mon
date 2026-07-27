@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navDepositUsdcProcess" app:startDestination="@id/fUsdcDepositDetailInfo"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositDetailInformationFragment" android:id="@id/fUsdcDepositDetailInfo">
+        <action android:id="@id/actionToUsdcDepositAddBankAccountFragment" app:destination="@id/fUsdcDepositAddBankAccountFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcDepositBillingAddressFormFragment" app:destination="@id/fUsdcDepositBillingAddressFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositAddBankAccountFragment" android:id="@id/fUsdcDepositAddBankAccountFragment">
+        <argument android:name="application" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoFiatApplicationModel" app:nullable="true" />
+        <action android:id="@id/actionToUsdcDepositBankAccountFormFragment" app:destination="@id/fUsdcDepositBankAccountFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcDepositBillingAddressFormFragment" app:destination="@id/fUsdcDepositBillingAddressFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcTinkBankAccountFormFragment" app:destination="@id/fUsdcTinkBankAccountFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositBankAccountFormFragment" android:id="@id/fUsdcDepositBankAccountFormFragment">
+        <action android:id="@id/actionToUsdcDepositBillingAddressFormFragment" app:destination="@id/fUsdcDepositBillingAddressFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpToInclusive="true" />
+        <argument android:name="application_id" app:argType="string" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositBillingAddressFormFragment" android:id="@id/fUsdcDepositBillingAddressFormFragment">
+        <action android:id="@id/actionToUsdcDepositConfirmBankInformationFragment" app:destination="@id/fUsdcDepositConfirmBankInformationFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpToInclusive="true" />
+        <argument android:name="application_id" app:argType="string" />
+        <argument android:name="bank_account" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoFiatApplicationBankAccountModel" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositConfirmBankInformationFragment" android:id="@id/fUsdcDepositConfirmBankInformationFragment">
+        <action android:id="@id/actionToUsdcDepositInformationSubmittedFragment" app:destination="@id/fUsdcDepositInformationSubmittedFragment" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <argument android:name="application_id" app:argType="string" />
+        <argument android:name="bank_account" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoFiatApplicationBankAccountModel" />
+        <argument android:name="billing_address" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoFiatApplicationAddressModel" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositInformationSubmittedFragment" android:id="@id/fUsdcDepositInformationSubmittedFragment" />
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcTinkBankAccountFormFragment" android:id="@id/fUsdcTinkBankAccountFormFragment">
+        <argument android:name="application_id" app:argType="string" />
+        <action android:id="@id/actionToUsdcDepositBankAccountFormFragment" app:destination="@id/fUsdcDepositBankAccountFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcTinkSelectBankCountryFragment" app:destination="@id/fUsdcTinkSelectBankCountryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcTinkSelectBankFragment" app:destination="@id/fUsdcTinkSelectBankFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcLinkBankAccountWithTinkFragment" app:destination="@id/fUsdcLinkBankAccountWithTinkFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcTinkSearchBankCountryFragment" app:destination="@id/fUsdcTinkSearchBankCountryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToUsdcTinkSearchBankFragment" app:destination="@id/fUsdcTinkSearchBankFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcTinkSelectBankCountryFragment" android:id="@id/fUsdcTinkSelectBankCountryFragment" />
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcTinkSelectBankFragment" android:id="@id/fUsdcTinkSelectBankFragment" />
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcLinkBankAccountWithTinkFragment" android:id="@id/fUsdcLinkBankAccountWithTinkFragment">
+        <argument android:name="application_id" app:argType="string" />
+        <argument android:name="tink_bank_country" app:argType="string" />
+        <argument android:name="tink_bank_id" app:argType="string" />
+        <action android:id="@id/actionToUsdcDepositBillingAddressFormFragmentAndRemoveTinkRelatedFragments" app:destination="@id/fUsdcDepositBillingAddressFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fUsdcDepositDetailInfo" />
+        <action android:id="@id/actionToUsdcDepositBankAccountFormFragment" app:destination="@id/fUsdcDepositBankAccountFormFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcTinkSearchBankCountryFragment" android:id="@id/fUsdcTinkSearchBankCountryFragment">
+        <argument android:name="search_item_list" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoSearchItem[]" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.tink.UsdcTinkSearchBankFragment" android:id="@id/fUsdcTinkSearchBankFragment">
+        <argument android:name="search_item_list" app:argType="co.mona.android.features.fiat_wallet.legacy.cryptofiat.model.CryptoSearchItem[]" />
+    </fragment>
+</navigation>

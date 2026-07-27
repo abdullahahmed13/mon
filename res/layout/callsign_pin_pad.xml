@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.callsign.sdk.authentication.ui.pin.presentation.InterceptTouchLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/pin_pad_table" android:background="@color/cs_screen_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Callsign.PinPad.Row">
+        <TextView android:id="@id/image_button_one" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_one" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_two" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_two" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_three" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_three" style="@style/Callsign.PinPad.Button" />
+    </LinearLayout>
+    <LinearLayout style="@style/Callsign.PinPad.Row">
+        <TextView android:id="@id/image_button_four" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_four" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_five" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_five" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_six" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_six" style="@style/Callsign.PinPad.Button" />
+    </LinearLayout>
+    <LinearLayout style="@style/Callsign.PinPad.Row">
+        <TextView android:id="@id/image_button_seven" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_seven" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_eight" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_eight" style="@style/Callsign.PinPad.Button" />
+        <TextView android:id="@id/image_button_nine" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_nine" style="@style/Callsign.PinPad.Button" />
+    </LinearLayout>
+    <LinearLayout style="@style/Callsign.PinPad.Row">
+        <TextView android:visibility="invisible" style="@style/Callsign.PinPad.Button.Secondary" />
+        <TextView android:id="@id/image_button_zero" android:tag="@string/cs_pinpad_button_tag" android:text="@string/cs_pin_pad_zero" style="@style/Callsign.PinPad.Button" />
+        <ImageButton android:id="@id/image_button_delete" android:tag="@string/cs_pinpad_button_tag" app:srcCompat="@drawable/cs_pin_pad_delete" style="@style/Callsign.PinPad.Button" />
+    </LinearLayout>
+</com.callsign.sdk.authentication.ui.pin.presentation.InterceptTouchLinearLayout>

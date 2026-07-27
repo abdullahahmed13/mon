@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/view_fiat_wallet_step_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginEnd="@dimen/spacing_16dp">
+        <ImageView android:id="@id/ivStepIcon" android:tag="binding_1" android:layout_width="@dimen/spacing_32dp" android:layout_height="@dimen/spacing_32dp" />
+        <View android:layout_gravity="center" android:id="@id/viewDivider" android:tag="binding_2" android:background="@color/colorPrimaryBlue" android:layout_width="1.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" android:alpha="0.2" android:layout_marginVertical="@dimen/spacing_4dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:id="@id/tvStepTitle" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_4dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50_transparent" android:id="@id/tvStepDescription" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/font_size_4" />
+    </LinearLayout>
+</LinearLayout>

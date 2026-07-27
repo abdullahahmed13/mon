@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:tag="layout/fragment_insta_pay_card_bottom_sheet_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/dialogRootView" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/detailsLayout" android:background="@drawable/round_corner_text_white_8dp" android:padding="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="0.0dip" android:elevation="@dimen/spacing_normal" app:layout_constraintBottom_toTopOf="@id/closeBtn" app:layout_constraintHeight_percent="0.8" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.8">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_micro" app:srcCompat="@drawable/ic_insta_pay_lion" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimary" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <ImageView android:id="@id/brandImageIv" android:layout_width="88.0dip" android:layout_height="88.0dip" android:layout_marginTop="@dimen/spacing_40dp" android:layout_marginRight="@dimen/spacing_micro" android:layout_marginBottom="@dimen/spacing_12" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/brandNameTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/loadingLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Thin" android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:layout_gravity="center" android:id="@id/loading_text" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_12" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/progressBar" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/circle_progress_blue" style="?android:progressBarStyleLarge" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/cardDetailsLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/spendUpToTv" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:layout_marginBottom="@dimen/spacing_40dp" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_40dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/timeRemainingTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <ImageView android:id="@id/barcodeIv" android:layout_width="wrap_content" android:layout_height="98.0dip" android:layout_marginBottom="@dimen/spacing_normal" android:scaleType="fitXY" android:maxWidth="700.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageButton android:layout_gravity="center_horizontal" android:id="@id/closeBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/detailsLayout" app:srcCompat="@drawable/ic_close_white_24dp" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

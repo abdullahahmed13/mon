@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__0" android:pathData="M0.86,12C0.86,5.86 5.86,0.86 12,0.86V2.74C6.9,2.74 2.74,6.9 2.74,12H0.86Z" />
+        <path android:fillColor="#ff000000" android:pathData="M2.74,12C2.74,17.1 6.89,21.26 12,21.26C17.11,21.26 21.26,17.11 21.26,12C21.26,6.89 17.1,2.74 12,2.74V0.86C18.14,0.86 23.14,5.86 23.14,12C23.14,18.14 18.14,23.14 12,23.14C5.86,23.14 0.86,18.14 0.86,12H2.74Z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__1" android:pathData="M0.16,12C0.16,5.47 5.47,0.16 12,0.16V2.16C6.57,2.16 2.16,6.58 2.16,12H0.16Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__2" android:pathData="M2.16,12C2.16,17.42 6.57,21.84 12,21.84C17.43,21.84 21.84,17.43 21.84,12C21.84,6.57 17.42,2.16 12,2.16V0.16C18.53,0.16 23.84,5.47 23.84,12C23.84,18.53 18.53,23.84 12,23.84C5.47,23.84 0.16,18.53 0.16,12H2.16Z" />
+        <path android:fillColor="#00000000" android:pathData="M244.63,-185.94L-36.38,186.08" android:strokeColor="@drawable/$ic_deposit_bonus_earn__3" android:strokeWidth="10.0" />
+        <path android:fillColor="#ffa3b2c2" android:pathData="M2.16,12C2.16,17.42 6.57,21.84 12,21.84C17.43,21.84 21.84,17.43 21.84,12C21.84,6.57 17.42,2.16 12,2.16V0.16C18.53,0.16 23.84,5.47 23.84,12C23.84,18.53 18.53,23.84 12,23.84C5.47,23.84 0.16,18.53 0.16,12H2.16Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M4.12,12C4.12,7.65 7.66,4.12 12,4.12C16.34,4.12 19.88,7.66 19.88,12C19.88,16.34 16.34,19.88 12,19.88V17.88C15.24,17.88 17.88,15.24 17.88,12C17.88,8.76 15.24,6.12 12,6.12C8.76,6.12 6.12,8.76 6.12,12H4.12Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__4" android:pathData="M0.16,12C0.16,5.47 5.47,0.16 12,0.16V2.16C6.57,2.16 2.16,6.58 2.16,12H0.16Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__5" android:pathData="M2.16,12C2.16,17.42 6.57,21.84 12,21.84C17.43,21.84 21.84,17.43 21.84,12C21.84,6.57 17.42,2.16 12,2.16V0.16C18.53,0.16 23.84,5.47 23.84,12C23.84,18.53 18.53,23.84 12,23.84C5.47,23.84 0.16,18.53 0.16,12H2.16Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__6" android:pathData="M2.16,12C2.16,17.42 6.57,21.84 12,21.84C17.43,21.84 21.84,17.43 21.84,12C21.84,6.57 17.42,2.16 12,2.16V0.16C18.53,0.16 23.84,5.47 23.84,12C23.84,18.53 18.53,23.84 12,23.84C5.47,23.84 0.16,18.53 0.16,12H2.16Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__7" android:pathData="M12,17.88C8.76,17.88 6.12,15.24 6.12,12H4.12C4.12,16.35 7.66,19.88 12,19.88V17.88Z" />
+        <path android:fillColor="@drawable/$ic_deposit_bonus_earn__8" android:pathData="M4.12,12C4.12,7.65 7.66,4.12 12,4.12C16.34,4.12 19.88,7.66 19.88,12C19.88,16.34 16.34,19.88 12,19.88V17.88C15.24,17.88 17.88,15.24 17.88,12C17.88,8.76 15.24,6.12 12,6.12C8.76,6.12 6.12,8.76 6.12,12H4.12Z" />
+    </group>
+</vector>

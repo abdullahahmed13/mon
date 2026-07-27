@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Jumio" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:colorBackground">?jumio_background</item>
+        <item name="android:textColorPrimary">?jumio_text_foreground</item>
+        <item name="android:textColor">?jumio_text_foreground</item>
+        <item name="android:textColorHint">?jumio_search_bubble_foreground</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+        <item name="android:statusBarColor">@color/jumio_grey200</item>
+        <item name="android:navigationBarColor">@color/nav_bar_scrim</item>
+        <item name="android:windowLightStatusBar">@bool/use_light_system_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/use_light_system_bars</item>
+        <item name="bottomSheetDialogTheme">@style/Jumio.BottomSheetDialog</item>
+        <item name="bottomSheetStyle">@style/Jumio.ModalBottomSheet</item>
+        <item name="colorButtonNormal">@color/jumio_gray_11</item>
+        <item name="colorControlActivated">@color/jumio_gray_11</item>
+        <item name="colorControlNormal">?jumio_selection_icon_foreground</item>
+        <item name="colorOnPrimary">@color/jumio_grey200</item>
+        <item name="colorPrimary">@color/jumio_primary</item>
+        <item name="colorPrimaryVariant">@color/jumio_primary_dark</item>
+        <item name="colorSecondary">@color/jumio_gray_12</item>
+        <item name="jumio_background">@color/jumio_gray_12</item>
+        <item name="jumio_bubble_background">@color/jumio_gray_11</item>
+        <item name="jumio_bubble_background_selected">@color/jumio_gray_8</item>
+        <item name="jumio_bubble_foreground">@color/jumio_white</item>
+        <item name="jumio_bubble_outline">@color/jumio_gray_7</item>
+        <item name="jumio_bubble_outline_selected">@color/jumio_gray_5</item>
+        <item name="jumio_bubble_outline_width">@dimen/jumio_stroke_small</item>
+        <item name="jumio_bubble_outline_width_selected">@dimen/jumio_stroke_medium</item>
+        <item name="jumio_circle_item_background">@color/jumio_gray_9</item>
+        <item name="jumio_circle_item_foreground">@color/jumio_gray_5</item>
+        <item name="jumio_confirmation_image_background">@color/jumio_gray_10</item>
+        <item name="jumio_confirmation_image_background_border">@color/jumio_gray_7</item>
+        <item name="jumio_divider_color">@color/jumio_gray_7</item>
+        <item name="jumio_doc_type_icon_foreground">@color/jumio_gray_3</item>
+        <item name="jumio_error_circle_gradient_end">@color/jumio_yellow_2</item>
+        <item name="jumio_error_circle_gradient_start">@color/jumio_yellow_1</item>
+        <item name="jumio_error_circle_plain">@color/jumio_yellow_1</item>
+        <item name="jumio_face_outline">@color/jumio_gray_8</item>
+        <item name="jumio_face_primary">@color/jumio_gray_3</item>
+        <item name="jumio_face_secondary">@color/jumio_gray_6</item>
+        <item name="jumio_face_success">@color/jumio_primary</item>
+        <item name="jumio_image_border">@color/jumio_gray_3</item>
+        <item name="jumio_indicator_active">@color/jumio_gray_3</item>
+        <item name="jumio_indicator_default">@color/jumio_gray_7</item>
+        <item name="jumio_loading_circle_gradient_end">@color/jumio_green_4</item>
+        <item name="jumio_loading_circle_gradient_start">@color/jumio_primary</item>
+        <item name="jumio_loading_circle_icon">@color/jumio_white</item>
+        <item name="jumio_loading_circle_plain">@color/jumio_primary</item>
+        <item name="jumio_navigation_icon">@color/jumio_white</item>
+        <item name="jumio_navigation_icon_dark">@color/jumio_gray_12</item>
+        <item name="jumio_primary_button_background">@color/jumio_primary</item>
+        <item name="jumio_primary_button_background_disabled">@color/jumio_green_1</item>
+        <item name="jumio_primary_button_background_pressed">@color/jumio_green_4</item>
+        <item name="jumio_primary_button_foreground">@color/jumio_gray_12</item>
+        <item name="jumio_primary_button_foreground_disabled">@color/jumio_gray_6</item>
+        <item name="jumio_primary_button_foreground_pressed">@color/jumio_black</item>
+        <item name="jumio_primary_button_outline">@android:color/transparent</item>
+        <item name="jumio_scanview_animation_background">@color/jumio_scrim_3</item>
+        <item name="jumio_scanview_bubble_background">@color/jumio_scrim_3</item>
+        <item name="jumio_scanview_bubble_foreground">@color/jumio_white</item>
+        <item name="jumio_scanview_foreground">@color/jumio_white</item>
+        <item name="jumio_scanview_shutter">@color/jumio_white</item>
+        <item name="jumio_scanview_shutter_dark">@color/jumio_gray_12</item>
+        <item name="jumio_scanview_shutter_dark_pressed">@color/jumio_white_alpha35</item>
+        <item name="jumio_scanview_shutter_pressed">@color/jumio_scrim_1</item>
+        <item name="jumio_search_bubble_background">@color/jumio_gray_5</item>
+        <item name="jumio_search_bubble_foreground">@color/jumio_gray_6</item>
+        <item name="jumio_secondary_button_background">@color/jumio_gray_12</item>
+        <item name="jumio_secondary_button_background_disabled">@color/jumio_gray_11</item>
+        <item name="jumio_secondary_button_background_pressed">@color/jumio_gray_9</item>
+        <item name="jumio_secondary_button_foreground">@color/jumio_white</item>
+        <item name="jumio_secondary_button_foreground_disabled">@color/jumio_gray_7</item>
+        <item name="jumio_secondary_button_foreground_pressed">@color/jumio_gray_3</item>
+        <item name="jumio_secondary_button_outline">@color/jumio_gray_7</item>
+        <item name="jumio_selection_icon_foreground">@color/jumio_gray_3</item>
+        <item name="jumio_switch_thumb_off">@color/jumio_gray_2</item>
+        <item name="jumio_switch_track_off">@color/jumio_gray_5</item>
+        <item name="jumio_switch_track_on">@color/jumio_green_alpha50</item>
+        <item name="jumio_text_foreground">@color/jumio_white</item>
+        <item name="materialAlertDialogTheme">@style/Jumio.MaterialAlertDialog</item>
+        <item name="materialButtonStyle">@style/Jumio.MaterialButton</item>
+        <item name="switchStyle">@style/Jumio.MaterialSwitch</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.DayNight" parent="@style/Base.Theme.SplashScreen" />
+    <style name="Braze.Push.InlineImage.TextArea.Header.AppIcon" parent="@style/Braze.Push.InlineImage.TextArea.Header">
+        <item name="android:layout_width">18.0dip</item>
+        <item name="android:layout_height">18.0dip</item>
+        <item name="android:layout_marginRight">3.0dip</item>
+        <item name="android:tint">#ff777777</item>
+        <item name="android:contentDescription">@null</item>
+    </style>
+    <style name="Jumio.Nfc.Customization" parent="">
+        <item name="jumio_nfc_id_foreground">@color/jumio_white</item>
+        <item name="jumio_nfc_passport_cover">@color/jumio_white</item>
+        <item name="jumio_nfc_passport_foreground">@color/jumio_gray_12</item>
+        <item name="jumio_nfc_passport_page_dark">@color/jumio_grey500</item>
+        <item name="jumio_nfc_passport_page_light">@color/jumio_grey600</item>
+        <item name="jumio_nfc_phone_background">@color/jumio_grey200</item>
+    </style>
+    <style name="Jumio.SearchView" parent="@style/Widget.AppCompat.SearchView.ActionBar">
+        <item name="android:focusable">true</item>
+        <item name="android:imeOptions">actionSearch</item>
+        <item name="android:editTextColor">?jumio_text_foreground</item>
+        <item name="android:textCursorDrawable">@null</item>
+        <item name="android:paddingStart">0.0dip</item>
+        <item name="iconifiedByDefault">false</item>
+        <item name="searchIcon">@drawable/jumio_ic_search</item>
+    </style>
+    <style name="Jumio.TextAppearance.Body1" parent="@style/TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">?jumio_text_foreground</item>
+    </style>
+    <style name="Jumio.TextAppearance.H1" parent="@style/TextAppearance.MaterialComponents.Headline1">
+        <item name="android:textSize">32.0sp</item>
+        <item name="android:textColor">?jumio_text_foreground</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+    <style name="Jumio.TextAppearance.H2" parent="@style/TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textSize">26.0sp</item>
+        <item name="android:textColor">?jumio_text_foreground</item>
+    </style>
+    <style name="Jumio.TextAppearance.Subtitle" parent="@style/TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:textColor">?jumio_text_foreground</item>
+    </style>
+    <style name="SpinnerDatePickerDialog" parent="@style/SpinnerDatePickerDialogBase">
+        <item name="android:windowBackground">#ff424242</item>
+    </style>
+    <style name="SpinnerTimePickerDialog" parent="@style/SpinnerTimePickerDialogBase">
+        <item name="android:windowBackground">#ff424242</item>
+    </style>
+    <style name="TapAndPayTheme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@color/tapandpay_sdk_default_color_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="backgroundColor">@color/tapandpay_sdk_default_color_background</item>
+        <item name="colorPrimaryVariantGoogle">@color/tapandpay_sdk_default_color_primary_variant</item>
+        <item name="colorSecondary">@color/tapandpay_sdk_default_color_secondary</item>
+    </style>
+    <style name="Theme.AppCompat.DayNight" parent="@style/Theme.AppCompat" />
+    <style name="Theme.AppCompat.DayNight.DarkActionBar" parent="@style/Theme.AppCompat" />
+    <style name="Theme.AppCompat.DayNight.Dialog" parent="@style/Theme.AppCompat.Dialog" />
+    <style name="Theme.AppCompat.DayNight.Dialog.Alert" parent="@style/Theme.AppCompat.Dialog.Alert" />
+    <style name="Theme.AppCompat.DayNight.Dialog.MinWidth" parent="@style/Theme.AppCompat.Dialog.MinWidth" />
+    <style name="Theme.AppCompat.DayNight.DialogWhenLarge" parent="@style/Theme.AppCompat.DialogWhenLarge" />
+    <style name="Theme.AppCompat.DayNight.NoActionBar" parent="@style/Theme.AppCompat.NoActionBar" />
+    <style name="Theme.Material3.DayNight" parent="@style/Theme.Material3.Dark" />
+    <style name="Theme.Material3.DayNight.BottomSheetDialog" parent="@style/Theme.Material3.Dark.BottomSheetDialog" />
+    <style name="Theme.Material3.DayNight.Dialog" parent="@style/Theme.Material3.Dark.Dialog" />
+    <style name="Theme.Material3.DayNight.Dialog.Alert" parent="@style/Theme.Material3.Dark.Dialog.Alert" />
+    <style name="Theme.Material3.DayNight.Dialog.MinWidth" parent="@style/Theme.Material3.Dark.Dialog.MinWidth" />
+    <style name="Theme.Material3.DayNight.DialogWhenLarge" parent="@style/Theme.Material3.Dark.DialogWhenLarge" />
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="@style/Theme.Material3.Dark.NoActionBar" />
+    <style name="Theme.Material3.DayNight.SideSheetDialog" parent="@style/Theme.Material3.Dark.SideSheetDialog" />
+    <style name="Theme.Material3.DynamicColors.DayNight" parent="@style/Theme.Material3.DynamicColors.Dark" />
+    <style name="Theme.Material3.DynamicColors.DayNight.NoActionBar" parent="@style/Theme.Material3.DynamicColors.Dark.NoActionBar" />
+    <style name="Theme.MaterialComponents.DayNight" parent="@style/Theme.MaterialComponents" />
+    <style name="Theme.MaterialComponents.DayNight.BottomSheetDialog" parent="@style/Theme.MaterialComponents.BottomSheetDialog" />
+    <style name="Theme.MaterialComponents.DayNight.Bridge" parent="@style/Theme.MaterialComponents.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar" parent="@style/Theme.MaterialComponents" />
+    <style name="Theme.MaterialComponents.DayNight.DarkActionBar.Bridge" parent="@style/Theme.MaterialComponents.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog" parent="@style/Theme.MaterialComponents.Dialog" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert" parent="@style/Theme.MaterialComponents.Dialog.Alert" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert.Bridge" parent="@style/Theme.MaterialComponents.Dialog.Alert.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Bridge" parent="@style/Theme.MaterialComponents.Dialog.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize" parent="@style/Theme.MaterialComponents.Dialog.FixedSize" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.FixedSize.Bridge" parent="@style/Theme.MaterialComponents.Dialog.FixedSize.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth" parent="@style/Theme.MaterialComponents.Dialog.MinWidth" />
+    <style name="Theme.MaterialComponents.DayNight.Dialog.MinWidth.Bridge" parent="@style/Theme.MaterialComponents.Dialog.MinWidth.Bridge" />
+    <style name="Theme.MaterialComponents.DayNight.DialogWhenLarge" parent="@style/Theme.MaterialComponents.DialogWhenLarge" />
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar" parent="@style/Theme.MaterialComponents.NoActionBar" />
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar.Bridge" parent="@style/Theme.MaterialComponents.NoActionBar.Bridge" />
+    <style name="ThemeOverlay.AppCompat.DayNight" parent="@style/ThemeOverlay.AppCompat.Dark" />
+    <style name="ThemeOverlay.Material3.DynamicColors.DayNight" parent="@style/ThemeOverlay.Material3.DynamicColors.Dark" />
+    <style name="Widget.MaterialComponents.ActionBar.PrimarySurface" parent="@style/Widget.MaterialComponents.ActionBar.Surface" />
+    <style name="Widget.MaterialComponents.AppBarLayout.PrimarySurface" parent="@style/Widget.MaterialComponents.AppBarLayout.Surface" />
+    <style name="Widget.MaterialComponents.BottomAppBar.PrimarySurface" parent="@style/Widget.MaterialComponents.BottomAppBar" />
+    <style name="Widget.MaterialComponents.BottomNavigationView.PrimarySurface" parent="@style/Widget.MaterialComponents.BottomNavigationView" />
+    <style name="Widget.MaterialComponents.NavigationRailView.PrimarySurface" parent="@style/Widget.MaterialComponents.NavigationRailView" />
+    <style name="Widget.MaterialComponents.TabLayout.PrimarySurface" parent="@style/Widget.MaterialComponents.TabLayout" />
+    <style name="Widget.MaterialComponents.Toolbar.PrimarySurface" parent="@style/Widget.MaterialComponents.Toolbar.Surface" />
+</resources>

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "limit": {
+    "tracking_kind": "ca_entity_limitation",
+    "transaction_kind": "crypto_purchase",
+    "used_amount": {
+      "currency": "CAD",
+      "amount": 250.0
+    },
+    "limit_amount": {
+      "currency": "CAD",
+      "amount": 1000.0
+    }
+  }
+}

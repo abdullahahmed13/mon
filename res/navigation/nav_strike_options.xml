@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_strike_options" app:startDestination="@id/tradingScreenFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.strike_options.ui.trading_screen.TradingScreenFragment" android:id="@id/tradingScreenFragment">
+        <argument android:name="currencyId" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="duration" android:defaultValue="@null" app:argType="co.mona.android.strike_options.api.model.Duration" app:nullable="true" />
+        <argument android:name="showDisableVerificationDialog" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/action_tradingScreenFragment_to_orderInputFragment" app:destination="@id/orderInputFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.strike_options.ui.input_screen.OrderInputFragment" android:id="@id/orderInputFragment">
+        <argument android:name="coinCode" app:argType="string" />
+        <argument android:name="contractId" app:argType="string" />
+        <argument android:name="defaultContractNumber" android:defaultValue="10" app:argType="integer" />
+        <argument android:name="direction" app:argType="co.mona.android.nadex.data.model.Direction" />
+        <argument android:name="hideAdditionalKyc" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isFxStrike" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:name="co.mona.android.strike_options.ui.rolling.RollingSetupFragment" android:id="@id/rollingSetupFragment">
+        <argument android:name="entryChannel" app:argType="string" />
+    </fragment>
+    <fragment android:label="StrikeOptionsTabFragment" android:name="co.mona.android.strike_options.ui.home.StrikeOptionsTabFragment" android:id="@id/strikeOptionsLandingFragment">
+        <argument android:name="sub_item" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+</navigation>

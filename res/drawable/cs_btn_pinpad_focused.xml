@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/cs_pin_pad_button_focused" />
+    <padding android:left="@dimen/cs_pin_pad_button_padding" android:top="@dimen/cs_pin_pad_button_padding" android:right="@dimen/cs_pin_pad_button_padding" android:bottom="@dimen/cs_pin_pad_button_padding" />
+</shape>

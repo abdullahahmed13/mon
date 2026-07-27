@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/view_large_custom_keyboard_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="@dimen/spacing_1dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="horizontal" android:id="@id/keyboardMenu" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:textSize="@dimen/large_keyboard_view_menu_btn_text" android:textColor="@color/jumio_accent" android:id="@id/clearBtn" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ButtonFlatStyle" />
+                <View android:layout_width="0.0dip" android:layout_height="@dimen/spacing_1dp" android:layout_weight="1.0" />
+                <Button android:textSize="@dimen/large_keyboard_view_menu_btn_text" android:id="@id/max" android:tag="binding_5" android:paddingLeft="@dimen/spacing_small" android:paddingRight="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ButtonFlatStyle" />
+            </LinearLayout>
+            <View android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_1dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard1Btn" android:tag="binding_7" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="1" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_8" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard2Btn" android:tag="binding_9" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="2" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_10" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard3Btn" android:tag="binding_11" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="3" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+            </LinearLayout>
+            <View android:tag="binding_12" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_1dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard4Btn" android:tag="binding_13" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="4" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_14" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard5Btn" android:tag="binding_15" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="5" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_16" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard6Btn" android:tag="binding_17" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="6" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+            </LinearLayout>
+            <View android:tag="binding_18" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_1dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard7Btn" android:tag="binding_19" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="7" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_20" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard8Btn" android:tag="binding_21" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="8" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_22" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard9Btn" android:tag="binding_23" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="9" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+            </LinearLayout>
+            <View android:tag="binding_24" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_1dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboardDotBtn" android:tag="binding_25" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="." android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_26" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/large_keyboard_view_number_text" android:id="@id/keyboard0Btn" android:tag="binding_27" android:layout_width="0.0dip" android:layout_height="@dimen/large_keyboard_view_number_text_height" android:text="0" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+                <View android:tag="binding_28" android:layout_width="@dimen/spacing_1dp" android:layout_height="fill_parent" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/keyboardDelBtnContainer" android:tag="binding_29" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:foreground="?selectableItemBackground" android:layout_weight="1.0">
+                    <ImageView android:layout_gravity="center" android:id="@id/keyboardDelBtn" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/large_keyboard_view_delete_btn_v_margin" android:layout_marginBottom="@dimen/large_keyboard_view_delete_btn_v_margin" app:srcCompat="@drawable/ic_keyboard_delete" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

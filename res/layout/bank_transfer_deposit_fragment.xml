@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/bankTransferFragment" android:tag="layout/bank_transfer_deposit_fragment_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey50" android:id="@id/bankTransferTitleTv" android:paddingLeft="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:text="@string/deposit_fiat_title" android:letterSpacing="0.08" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/spacing_12" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/currencyList" android:tag="binding_1" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/setupAccountLayout" android:tag="binding_2" android:background="@color/white100" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip" android:foreground="?selectableItemBackground">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:tint="@color/colorPrimaryBlue" app:srcCompat="@drawable/ic_add_black_24dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:text="@string/viban_setup_new_currency" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

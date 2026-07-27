@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/onfidoButtonCornerRadius" />
+    <solid android:color="?onfidoColorActionSecondaryPressed" />
+    <stroke android:width="@dimen/onfido_flat_button_stroke_width" android:color="?onfidoColorActionSecondaryPressed" />
+</shape>

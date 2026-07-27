@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dip" android:width="20.0dip" android:autoMirrored="true" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00000000" android:pathData="M 7.2915,16.875 L 12.7082,16.875" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 3.125,5.2085 L 16.875,5.2085" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 9.9751,16.875 L 9.9751,3.125" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 7.5,10.8335 C 7.5,12.2142,6.3807,13.3335,5,13.3335 C 3.6193,13.3335,2.5,12.2142,2.5,10.8335 L 5,10.8335 L 7.5,10.8335 Z" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 17.5,10.8335 C 17.5,12.2142,16.3807,13.3335,15,13.3335 C 13.6193,13.3335,12.5,12.2142,12.5,10.8335 L 15,10.8335 L 17.5,10.8335 Z" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 6.6668,10.8335 L 5.0002,5.8335 L 3.3335,10.8335" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 16.6668,10.8335 L 15.0002,5.8335 L 13.3335,10.8335" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#fff7f9fa" android:pathData="M 9,4.8335 C 9,5.3821,9.4514,5.8335,10,5.8335 C 10.5486,5.8335,11,5.3821,11,4.8335 C 11,4.2849,10.5486,3.8335,10,3.8335 C 9.4514,3.8335,9,4.2849,9,4.8335 Z" />
+</vector>

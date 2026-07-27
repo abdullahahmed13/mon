@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphCryptoPayAirtime"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="GiftCardPurchaseFragment" android:name="co.mona.android.feature.pay.cryptoPay.giftCard.GiftCardPurchaseFragment" android:id="@id/fPayGiftCardPurchaseFragment">
+        <action android:id="@id/action_fPayGiftcardPurchase_to_fGiftcardBottomSheet" app:destination="@id/fPayGiftCardBottomSheetFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <dialog android:name="co.mona.android.feature.pay.cryptoPay.giftCard.popup.GiftCardBottomSheetFragment" android:id="@id/fPayGiftCardBottomSheetFragment">
+        <action android:id="@id/action_fPayGiftcardBottomSheet_to_fGiftcardEnterVerificationCodeFragment" app:destination="@id/fGiftcardEnterVerificationCodeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </dialog>
+    <fragment android:label="AirtimeEnterVerificationCodeFragment" android:name="co.mona.android.feature.pay.cryptoPay.totp.GiftcardEnterVerificationCodeFragment" android:id="@id/fGiftcardEnterVerificationCodeFragment">
+        <action android:id="@id/action_fGiftcardEnterVerificationCodeFragment_to_fPayGiftCardPurchaseFragment" app:destination="@id/fPayGiftCardPurchaseFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fPayGiftCardPurchaseFragment" app:popUpToInclusive="true" />
+    </fragment>
+</navigation>

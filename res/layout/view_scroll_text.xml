@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:paddingLeft="@dimen/spacing_24dp" android:paddingTop="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/max_scroll_view_height">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/scrollTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_micro" />
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/view_detail_info_row_0" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/viewTopDivider" android:tag="binding_1" android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/spacing_12dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:id="@id/tvTitle" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:id="@id/tvContent" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <View android:id="@id/viewBotDivider" android:tag="binding_4" android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

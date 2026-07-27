@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="gmp_sys_shape_corner_full_corner_size">50.0%</fraction>
+    <item type="fraction" name="jumio_landscape_title_width_percentage">0.9</item>
+    <item type="fraction" name="jumio_landscape_width_percentage">0.7</item>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_setting" app:startDestination="@id/fCardRepaymentPayFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="CardRepaymentPayFragment" android:name="co.mona.android.feature.card.repayment.pay.ui.CardRepaymentPayFragment" android:id="@id/fCardRepaymentPayFragment">
+        <action android:id="@id/actionToCardRepaymentResul" app:destination="@id/fCardRepaymentResultFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right">
+            <argument android:name="isSuccess" android:defaultValue="false" app:argType="boolean" />
+        </action>
+    </fragment>
+    <fragment android:label="CardRepaymentResultFragment" android:name="co.mona.android.feature.card.repayment.result.ui.CardRepaymentResultFragment" android:id="@id/fCardRepaymentResultFragment">
+        <argument android:name="isSuccess" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+</navigation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_pay_airtime_reward_info_bottom_sheet_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/titleBarLayout" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageButton android:id="@id/backBtn" android:padding="@dimen/spacing_normal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_arrow_back_white_24dp" app:tint="@color/colorGrey30" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/colorTextBlack" android:gravity="left" android:id="@id/titleTv" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/popupCloseBtn" android:background="@android:color/transparent" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_close_black_24dp" app:tint="@color/colorGrey30" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_24dp" android:src="@drawable/ic_pay_rewards" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_insta_pay_lion" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorTextBlack" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_32dp" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:layout_gravity="center_vertical" android:id="@id/tvHighCashBack" android:tag="binding_3" android:background="@drawable/round_corner_text_green_3" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_12" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_micro" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_profile_circle_placeholder" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_24dp" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:layout_gravity="center_vertical" android:tag="binding_5" android:background="@drawable/round_corner_text_green_3" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_12" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_micro" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btnPrimary" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

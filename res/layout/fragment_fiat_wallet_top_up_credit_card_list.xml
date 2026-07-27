@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/creditCardInfoLayout" android:tag="layout/fragment_fiat_wallet_top_up_credit_card_list_0" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:id="@id/llCreditCardList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/divider_grey" android:showDividers="middle">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/creditCardRecycleView" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/addCreditCardLayout" android:background="@color/white100" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip" android:foreground="?android:selectableItemBackground">
+            <ImageView android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_add_black_24dp" app:tint="@color/colorPrimaryBlue" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

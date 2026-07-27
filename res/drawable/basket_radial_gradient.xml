@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="121.0dip" android:width="343.0dip" android:viewportWidth="343.0" android:viewportHeight="121.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$basket_radial_gradient__0" android:pathData="M0,0.75h343v120h-343z" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="126.0dip" android:width="162.0dip" android:viewportWidth="162.0" android:viewportHeight="126.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_ghost_card_empty__0" android:pathData="M67.53,35L157.69,87.05A4.9,2.83 0,0 1,157.69 91.05L103.08,122.58A4.9,2.83 0,0 1,96.15 122.58L6,70.53A4.9,2.83 0,0 1,6 66.53L60.6,35A4.9,2.83 0,0 1,67.53 35z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    <path android:fillColor="#ffffffff" android:pathData="M51.12,40.47l97.09,56.05l-9.57,5.53l-97.09,-56.05z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    <path android:fillColor="@drawable/$ic_ghost_card_empty__1" android:pathData="M66,2L156.15,54.05A4.9,2.83 0,0 1,156.15 58.05L101.55,89.58A4.9,2.83 0,0 1,94.62 89.58L4.46,37.53A4.9,2.83 0,0 1,4.46 33.53L59.07,2A4.9,2.83 0,0 1,66 2z" />
+    <path android:fillColor="#ffffffff" android:pathData="M57.43,16L71.74,24.26A2.45,1.41 0,0 1,71.74 26.26L61.53,32.16A2.45,1.41 0,0 1,58.07 32.16L43.75,23.89A2.45,1.41 0,0 1,43.75 21.89L53.96,16A2.45,1.41 0,0 1,57.43 16z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+</vector>

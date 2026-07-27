@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/row_crypto_credit_collateral_0" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_12" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorText" android:id="@id/collateralCurrencyTv" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:gravity="center" android:id="@id/aprTv" android:tag="binding_2" android:background="@drawable/round_corner_text_green_3" android:paddingTop="@dimen/spacing_micro" android:paddingBottom="@dimen/spacing_micro" android:visibility="gone" android:layout_width="108.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

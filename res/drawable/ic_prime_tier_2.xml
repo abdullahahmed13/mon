@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="21.0dip" android:width="127.0dip" android:viewportWidth="127.0" android:viewportHeight="21.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_prime_tier_2__0" android:pathData="M0,0V20.96H4.12V14.08H7.91C9.49,14.08 10.83,13.79 11.95,13.19C13.07,12.58 13.91,11.77 14.49,10.71C15.06,9.65 15.36,8.44 15.36,7.06C15.36,5.68 15.08,4.46 14.51,3.41C13.93,2.35 13.11,1.51 12.01,0.91C10.91,0.3 9.56,0 8,0H0ZM4.12,10.69H7.27C8.15,10.69 8.87,10.54 9.43,10.22C9.99,9.91 10.42,9.48 10.7,8.93C10.98,8.38 11.11,7.76 11.11,7.04C11.11,6.32 10.96,5.69 10.7,5.15C10.42,4.6 9.99,4.18 9.43,3.88C8.86,3.58 8.15,3.42 7.25,3.42H4.12V10.69Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__1" android:pathData="M20.84,20.98V0H28.84C30.41,0 31.75,0.28 32.83,0.85C33.93,1.42 34.77,2.21 35.33,3.22C35.89,4.22 36.19,5.43 36.19,6.79C36.19,8.15 35.89,9.36 35.31,10.35C34.73,11.33 33.88,12.11 32.78,12.64C32.69,12.68 32.6,12.72 32.51,12.76L36.95,21H32.39L28.39,13.43H24.97V20.98H20.84ZM28.12,10.03H24.97V3.44H28.1C28.99,3.44 29.7,3.58 30.28,3.84C30.84,4.11 31.27,4.48 31.55,4.98C31.81,5.47 31.96,6.07 31.96,6.79C31.96,7.51 31.83,8.12 31.55,8.59C31.27,9.06 30.84,9.42 30.28,9.67C29.72,9.91 28.99,10.03 28.12,10.03Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__2" android:pathData="M46.52,20.98V0H42.4V20.98H46.52Z" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__3" android:pathData="M53.25,0H58.32L64.19,14.53H64.44L70.31,0H75.38V20.98H71.39V7.02H71.22L65.72,20.91H62.91L57.41,6.98H57.22V20.98H53.25V0Z" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__4" android:pathData="M81.87,0V21H95.65V17.52H85.97V12.22H94.89V8.76H85.97V3.48H95.59V0H81.87Z" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__5" android:pathData="M119,20.98V0H114.88V20.98H119Z" />
+    <path android:fillColor="@drawable/$ic_prime_tier_2__6" android:pathData="M126.5,20.98V0H122.38V20.98H126.5Z" />
+</vector>

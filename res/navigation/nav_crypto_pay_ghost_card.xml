@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_crypto_pay_ghost_card"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.intro.GhostCardIntroFragment" android:id="@id/fGhostCardIntro">
+        <action android:id="@id/actionToGhostCardAmountInput" app:destination="@id/fGhostCardAmountInput" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.GhostCardAmountInputFragment" android:id="@id/fGhostCardAmountInput">
+        <action android:id="@id/actionToGhostCardSelectWallet" app:destination="@id/fGhostCardSelectWallet" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.cardList.GhostCardListFragment" android:id="@id/fGhostCardList">
+        <action android:id="@id/actionToGhostCardAmountInput" app:destination="@id/fGhostCardAmountInput" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.selectWallet.GhostCardSelectWalletFragment" android:id="@id/fGhostCardSelectWallet">
+        <action android:id="@id/actionToGhostCardPolling" app:destination="@id/fGhostCardPolling" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.GhostCardPollingFragment" android:id="@id/fGhostCardPolling">
+        <action android:id="@id/actionToGhostCardCreationResult" app:destination="@id/fGhostCardCreationResult" />
+        <argument android:name="ghostCardUUID" app:argType="string" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.GhostCardCreationResultBottomSheetFragment" android:id="@id/fGhostCardCreationResult">
+        <argument android:name="ghostCardDetail" android:defaultValue="@null" app:argType="co.mona.android.feature.pay.cryptoPay.ghostCard.data.model.domain.GhostCardDetailModel" app:nullable="true" />
+    </fragment>
+</navigation>

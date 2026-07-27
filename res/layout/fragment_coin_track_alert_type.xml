@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_coin_track_alert_type_0" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/popupTitleLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/popupTitleFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/targetPriceLay" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/priceMovementImageView" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" app:layout_constraintEnd_toStartOf="@id/alertPriceDetailView" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@mipmap/price_movement" />
+        <LinearLayout android:orientation="vertical" android:id="@id/alertPriceDetailView" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/priceMovementImageView" app:layout_constraintTop_toTopOf="@id/priceMovementImageView">
+            <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="start" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0sp" android:textColor="#80000000" android:gravity="start" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:lineSpacingExtra="6.0sp" android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/percentMovementLay" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+        <ImageView android:id="@id/percentageMovementImageView" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" app:layout_constraintEnd_toStartOf="@id/alertPercentageView" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@mipmap/percentage_movement" />
+        <LinearLayout android:orientation="vertical" android:id="@id/alertPercentageView" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/percentageMovementImageView" app:layout_constraintTop_toTopOf="@id/percentageMovementImageView">
+            <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:gravity="start" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0sp" android:textColor="#80000000" android:gravity="start" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="16.0dip" android:lineSpacingExtra="6.0sp" android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_transfer_deposit_withdrawal_option_0" android:background="?cdcBackgroundSurfaceSecondary" android:padding="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/llDepositButtonLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_18dp">
+        <FrameLayout android:background="@drawable/ic_circle_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/deposit" app:tint="@color/content_active_bold" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/content_primary" android:id="@id/tvDeposit" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="600" style="@style/BodyEmphasis" />
+            <TextView android:textColor="@color/content_secondary" android:id="@id/tvDepositDescription" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="500" style="@style/Subtitle" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llWithdrawButtonLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_18dp">
+        <FrameLayout android:background="@drawable/ic_circle_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/withdrawal" app:tint="@color/content_active_bold" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/content_primary" android:id="@id/tvWithdrawButton" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="600" style="@style/BodyEmphasis" />
+            <TextView android:textColor="@color/content_secondary" android:id="@id/tvWithdrawDescription" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="500" style="@style/Subtitle" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llSendButtonLayout" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:background="@drawable/ic_circle_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/plane_diagonal" app:tint="@color/content_active_bold" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/content_primary" android:id="@id/tvSend" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="600" style="@style/BodyEmphasis" />
+            <TextView android:textColor="@color/content_secondary" android:id="@id/tvSendDescription" android:tag="binding_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="500" style="@style/Subtitle" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

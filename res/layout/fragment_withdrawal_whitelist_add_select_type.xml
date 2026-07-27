@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_withdrawal_whitelist_add_select_type_0" android:background="@color/colorFormBackground" android:paddingBottom="@dimen/spacing_32dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginTop="@dimen/spacing_32dp" android:lineSpacingExtra="4.0sp" android:letterSpacing="0.04" />
+    <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/spacing_8dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:paddingTop="@dimen/spacing_12dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginRight="@dimen/spacing_16dp" android:src="@drawable/ic_nav_wallet_selected" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="8.0sp" />
+            <ImageView android:layout_width="@dimen/spacing_24dp" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_coin_track_arrow_right_grey" />
+        </LinearLayout>
+        <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="@dimen/spacing_56" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:paddingTop="@dimen/spacing_12dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginRight="@dimen/spacing_16dp" android:src="@drawable/ic_payid_no_text" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="8.0sp" />
+            <ImageView android:layout_width="@dimen/spacing_24dp" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_coin_track_arrow_right_grey" />
+        </LinearLayout>
+        <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginLeft="@dimen/spacing_56" app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

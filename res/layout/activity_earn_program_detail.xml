@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/activity_earn_program_detail_0" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.yield.crypto_earn.impl.program_detail.ui.EarnProgramDetailFragment" android:id="@id/programDetailFragment" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/withdrawLayout" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:id="@id/withdrawLayout" android:tag="binding_1" android:background="?cdcBackgroundApp" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorPrimaryBlue" android:gravity="center" android:tag="binding_2" android:background="@drawable/button_blue_outline" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/font_size_16" android:paddingVertical="@dimen/font_size_12" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

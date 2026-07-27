@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_viban_swift_tc_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_32" android:textColor="@color/colorTextBlack" android:gravity="center" android:layout_gravity="center" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:layout_marginRight="@dimen/spacing_micro" android:layout_marginBottom="@dimen/spacing_32dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_bitcoin" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:text="@string/van_purchase_crypto_with" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_coins" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_clock" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:text="@string/viban_swift_process_days" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:background="@color/colorText" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+                <CheckBox android:theme="@style/CheckBoxTheme.Light" android:gravity="center" android:layout_gravity="center" android:tag="binding_3" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="16.0dip" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tncTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/viban_swift_tnc_agree_text" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <Button android:layout_gravity="bottom" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" android:text="@string/btn_next" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_fragment_scan_tips_0" android:padding="@dimen/spacing_normal" android:layout_width="300.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bind="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/view_scan_tips" />
+    <Button android:id="@id/okBtn" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:backgroundTint="@color/grey_primary_btn" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

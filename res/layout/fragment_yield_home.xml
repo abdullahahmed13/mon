@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swrYieldHomeFragment" android:tag="layout/fragment_yield_home_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinatorLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.google.android.material.appbar.AppBarLayout android:id="@id/appbarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+                <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/ctbYieldHome" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:expandedTitleGravity="center|bottom" app:expandedTitleMargin="@dimen/spacing_normal" app:layout_scrollFlags="scroll|enterAlwaysCollapsed">
+                    <androidx.compose.ui.platform.ComposeView android:id="@id/cvSearchBar" android:paddingTop="@dimen/space_md" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/space_md" android:paddingEnd="@dimen/space_md" />
+                </com.google.android.material.appbar.CollapsingToolbarLayout>
+            </com.google.android.material.appbar.AppBarLayout>
+            <androidx.core.widget.NestedScrollView android:id="@id/ncvYieldHomeFragment" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <androidx.compose.ui.platform.ComposeView android:id="@id/cvContent" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        <androidx.core.widget.NestedScrollView android:id="@id/contentWithoutSearchBarLayout" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.compose.ui.platform.ComposeView android:id="@id/cvContentWithoutSearchBar" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.core.widget.NestedScrollView>
+        <androidx.compose.ui.platform.ComposeView android:id="@id/cvNotification" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

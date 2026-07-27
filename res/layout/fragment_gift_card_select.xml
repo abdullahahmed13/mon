@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/giftCardLayout" android:background="@drawable/round_corner_outline_text_grey_2" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_12" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/spacing_small"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:id="@id/giftCardNameTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_micro" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_arrow_drop_down_white_24dp" app:tint="@color/colorGrey30" />
+</LinearLayout>

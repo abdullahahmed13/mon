@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/llContainer" android:tag="layout/view_coin_track_sub_tabs_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/divider_grey_vertical" android:foregroundGravity="left" android:showDividers="middle" android:dividerPadding="@dimen/space_4xs" android:paddingHorizontal="@dimen/space_md" android:paddingVertical="@dimen/space_xs"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

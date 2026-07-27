@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_prediction_market" app:startDestination="@id/orderInputFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.input_screen.PredictionOrderInputFragment" android:id="@id/orderInputFragment">
+        <argument android:name="contractId" app:argType="string" />
+        <argument android:name="direction" app:argType="co.mona.android.nadex.data.model.Direction" />
+        <argument android:name="predictionsEnum" app:argType="co.mona.android.nadex.data.model.entity.PredictionsEnum" />
+        <argument android:name="executeOrderType" app:argType="co.mona.android.features.prediction_market.api.data.model.entity.ExecuteOrderType" />
+        <argument android:name="fromNotification" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isCombo" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="entryChannel" android:defaultValue="" app:argType="string" />
+        <action android:id="@id/action_to_success" app:destination="@id/successResultFragment" app:launchSingleTop="true" app:popUpTo="@id/orderInputFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.close_position.PredictionClosePositionFragment" android:id="@id/closePositionFragment">
+        <argument android:name="contractId" app:argType="string" />
+        <argument android:name="positionId" app:argType="string" />
+        <argument android:name="entryChannel" app:argType="string" />
+        <argument android:name="direction" app:argType="co.mona.android.nadex.data.model.Direction" />
+        <argument android:name="isCounterTrade" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="predictionsEnum" app:argType="co.mona.android.nadex.data.model.entity.PredictionsEnum" />
+        <argument android:name="executeOrderType" app:argType="co.mona.android.features.prediction_market.api.data.model.entity.ExecuteOrderType" />
+        <argument android:name="isCombo" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/action_to_success" app:destination="@id/successResultFragment" app:launchSingleTop="true" app:popUpTo="@id/orderInputFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.match_detail.PredictionMatchDetailFragment" android:id="@id/matchDetailFragment">
+        <argument android:name="eventIdentifier" app:argType="string" />
+        <argument android:name="predictionsEnum" android:defaultValue="SPORTS" app:argType="co.mona.android.nadex.data.model.entity.PredictionsEnum" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.league_event.PredictionLeagueEventFragment" android:id="@id/eventDetailFragment">
+        <argument android:name="eventIdentifier" app:argType="string" />
+        <argument android:name="expiredAt" app:argType="string" app:nullable="true" />
+        <argument android:name="predictionsEnum" android:defaultValue="SPORTS" app:argType="co.mona.android.nadex.data.model.entity.PredictionsEnum" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.react.ReactBracketsContainerFragment" android:id="@id/reactBracketsContainerFragment">
+        <argument android:name="title" app:argType="string" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.react.ReactCombosContainerFragment" android:id="@id/reactCombosContainerFragment">
+        <action android:id="@id/action_to_order_input" app:destination="@id/orderInputFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.prediction_market.impl.ui.result.SuccessResultFragment" android:id="@id/successResultFragment">
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="subtitle" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="description" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="imageUrl" android:defaultValue="" app:argType="string" app:nullable="false" />
+        <argument android:name="entryChannel" app:argType="string" />
+        <argument android:name="predictionsEnum" app:argType="co.mona.android.nadex.data.model.entity.PredictionsEnum" />
+        <argument android:name="isCounterTrade" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isCombo" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="contractId" app:argType="string" />
+        <argument android:name="direction" app:argType="co.mona.android.nadex.data.model.Direction" />
+        <argument android:name="isLimitOrder" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isFullClosure" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+</navigation>

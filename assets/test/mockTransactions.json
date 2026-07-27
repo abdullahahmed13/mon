@@ -1,0 +1,52 @@
+{
+  "transactions": [
+    {
+      "id": "357443",
+      "context": "crypto",
+      "nature": "income",
+      "kind": "exchange_to_crypto_transfer",
+      "description": "Transfer: Exchange → App wallet",
+      "user_uuid": "c6258f5a-a29b-45c7-8169-fa24748e55ea",
+      "rate": "1.0",
+      "rate_desc": null,
+      "amount": {
+        "currency": "CRO",
+        "amount": "2000.0"
+      },
+      "native_amount": {
+        "currency": "USD",
+        "amount": "390.31"
+      },
+      "native_currency": "USD",
+      "note": null,
+      "address": null,
+      "meta": {
+        "rejected_reason": "ca_entity_restriction",
+        "fail_message": "This deposit request is rejected because you are required to provide additional information"
+      },
+      "status": "failed",
+      "created_at": "2021-05-06T06:20:16.852Z",
+      "updated_at": "2021-05-06T06:20:16.852Z",
+      "fee": {
+        "amount": "13.66",
+        "currency": "USD"
+      },
+      "execute_rate": [
+        {
+          "currency": "CRO",
+          "amount": "1"
+        },
+        {
+          "currency": "USD",
+          "amount": "0.19516"
+        }
+      ]
+    }
+  ],
+  "ok": true,
+  "meta": {
+    "pagination": {
+      "total": 1
+    }
+  }
+}

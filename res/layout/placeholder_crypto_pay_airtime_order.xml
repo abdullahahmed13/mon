@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/shimmerViewContainer" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="500.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/round_corner_outline_text_grey_2" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="128.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="=" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="80.0dip">
+            <View android:layout_gravity="bottom" android:background="@color/colorGrey10" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:layout_gravity="left" android:background="@color/colorGrey30" android:layout_width="130.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_small" android:text="" android:alpha="0.5" android:letterSpacing="0.08" />
+    <include layout="@layout/wallet_list_row_placeholder" />
+    <include layout="@layout/wallet_list_row_placeholder" />
+    <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <Button android:enabled="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

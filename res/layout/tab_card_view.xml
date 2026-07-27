@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/cardImage" android:layout_width="64.0dip" android:layout_height="36.0dip" android:src="@mipmap/midnight_blue_au_2021" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/tab_text" android:gravity="center_vertical" android:id="@id/cardTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="Midnight\nBlue" android:maxLines="2" android:lines="2" />
+</LinearLayout>

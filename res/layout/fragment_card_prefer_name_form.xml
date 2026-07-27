@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/fragment_card_prefer_name_form_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/loadingLayout" android:background="@drawable/background_gradient" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true">
+        <ProgressBar android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/contentLayout" android:layout_width="0.0dip" android:layout_height="0.0dip" android:fillViewport="true" android:paddingStart="@dimen/spacing_24dp" android:paddingEnd="@dimen/spacing_24dp" app:layout_constraintBottom_toTopOf="@id/confirm_btn_layout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white60" android:id="@id/tvTopDesc" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" />
+            <EditText android:textSize="@dimen/font_size_24" android:id="@id/firstName" android:tag="binding_3" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:scrollHorizontally="true" android:inputType="text" android:importantForAutofill="no" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarning" android:id="@id/first_name_limit_hint_text" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" />
+            <EditText android:textSize="@dimen/font_size_24" android:id="@id/lastName" android:tag="binding_6" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:scrollHorizontally="true" android:inputType="text" android:importantForAutofill="no" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarning" android:id="@id/last_name_limit_hint_text" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarning" android:id="@id/special_characters_error_text" android:tag="binding_8" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <FrameLayout android:id="@id/cardPreferNameFormHintFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp" />
+            <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50_transparent" android:tag="binding_9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50_transparent" android:tag="binding_10" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/confirm_btn_layout" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <Button android:enabled="false" android:id="@id/confirmBtn" android:tag="binding_11" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

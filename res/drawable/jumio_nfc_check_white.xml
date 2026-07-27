@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="42.0dip" android:width="42.0dip" android:viewportWidth="42.0" android:viewportHeight="42.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?jumio_nfc_passport_cover" android:pathData="M21,1.8818C10.4488,1.8818 1.8889,10.4378 1.8889,21C1.8889,31.5622 10.4488,40.1182 21,40.1182C31.5512,40.1182 40.111,31.5622 40.111,21C40.111,10.4378 31.5512,1.8818 21,1.8818ZM0,21C0,9.4056 9.3985,0 21,0C32.6015,0 42,9.4056 42,21C42,32.5944 32.6015,42 21,42C9.3985,42 0,32.5944 0,21Z" android:fillType="evenOdd" />
+    <path android:fillColor="?jumio_nfc_passport_cover" android:pathData="M29.6885,14L31,15.3249L18.5519,28L12,21.3286L13.3115,20.0037L18.5519,25.3397L29.6885,14Z" android:fillType="evenOdd" />
+</vector>

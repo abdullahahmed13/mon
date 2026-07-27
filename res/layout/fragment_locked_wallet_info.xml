@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_locked_wallet_info_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small">
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="top" android:id="@id/currencyNameTv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="--" android:layout_weight="@integer/mco_wallet_feature_detail_weight_left" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="right|center" android:id="@id/cryptoAmountTv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:text="--" android:layout_weight="@integer/mco_wallet_feature_detail_weight_mid" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/white50" android:gravity="right|center" android:id="@id/fiatAmountTv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:text="--" android:layout_weight="@integer/mco_wallet_feature_detail_weight_right" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/cardLockedRowLayout" android:tag="binding_1" android:background="@drawable/home_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_small">
+        <include android:id="@id/viewWalletCardReservationLock" layout="@layout/view_wallet_card_reservation_lock" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/walletSignUpBonusLayout" android:tag="binding_2" android:background="@drawable/home_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_small">
+        <include android:id="@id/viewSignUpBonus" layout="@layout/view_wallet_sign_up_bonus" />
+    </LinearLayout>
+</LinearLayout>

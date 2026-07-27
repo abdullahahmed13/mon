@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="16.0dip" android:width="18.0dip" android:viewportWidth="18.0" android:viewportHeight="16.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0.426,0.637h17.812v14.981h-17.812z" />
+        <path android:fillColor="#ff979be2" android:pathData="M6.285,2.096L3.082,5.113C3.082,5.113 9.319,5.096 9.332,5.113L6.285,2.096Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M5.598,0.637L6.286,2.096L6.323,2.088L9.333,0.637H5.598Z" />
+        <path android:fillColor="#ffc5cdfe" android:pathData="M3.082,2.186V5.113L6.285,2.096L5.597,0.637H4.488L3.082,2.186Z" />
+        <path android:fillColor="#ffdadaff" android:pathData="M3.083,2.187L0.426,5.113H3.083V2.187Z" />
+        <path android:fillColor="#ff8585e5" android:pathData="M3.083,5.113H0.426L8.967,15.187L3.083,5.113Z" />
+        <path android:fillColor="#ff6e6bb7" android:pathData="M3.082,5.113L8.966,15.189L9.332,15.62V5.113C9.319,5.096 3.082,5.113 3.082,5.113Z" />
+        <path android:fillColor="#ffc0c8fe" android:pathData="M9.332,5.113L6.285,2.096L9.332,0.637V5.113Z" />
+        <path android:fillColor="#ff538aba" android:pathData="M12.379,2.096L15.582,5.113C15.582,5.113 9.345,5.096 9.332,5.113L12.379,2.096Z" />
+        <path android:fillColor="#ffcbe3ef" android:pathData="M13.065,0.637L12.379,2.096L12.342,2.088L9.332,0.637H13.065Z" />
+        <path android:fillColor="#ffc5f2ff" android:pathData="M15.582,2.186V5.113L12.379,2.096L13.065,0.637H14.175L15.582,2.186Z" />
+        <path android:fillColor="#ff8ef9f9" android:pathData="M15.582,2.187L18.237,5.113H15.582V2.187Z" />
+        <path android:fillColor="#ff6f9bb1" android:pathData="M15.582,5.113H18.236L9.695,15.187L15.582,5.113Z" />
+        <path android:fillColor="#ff3a6792" android:pathData="M15.582,5.113L9.698,15.189L9.332,15.62V5.113C9.345,5.096 15.582,5.113 15.582,5.113Z" />
+        <path android:fillColor="#ffb1cae6" android:pathData="M9.332,5.113L12.379,2.096L9.332,0.637V5.113Z" />
+        <path android:fillColor="@drawable/$ic_rewards_hub_diamond__0" android:pathData="M15.582,2.186V5.112L15.582,5.112L15.582,5.112L15.582,5.112L15.582,5.112L15.582,5.112H18.236L9.708,15.17L9.698,15.186L9.332,15.617V5.112V5.112L6.285,2.096L6.286,2.096L5.598,0.637H9.332H9.332H9.333H13.065H13.065H14.175L15.582,2.186ZM3.082,5.112V5.112V5.112L3.082,5.112H3.082L3.082,5.112H0.426L8.96,15.175L8.966,15.186L9.332,15.617V5.112L9.331,5.112L6.285,2.096L6.285,2.096L5.597,0.637H4.488L3.082,2.186V2.187L0.426,5.112H3.082ZM15.582,2.186L18.237,5.112H15.582V2.186Z" android:fillType="evenOdd" />
+    </group>
+</vector>

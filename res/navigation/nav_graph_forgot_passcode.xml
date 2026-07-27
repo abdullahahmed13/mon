@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_forgot_passcode" app:startDestination="@id/forgotPasscodeFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="ForgotPasscodeFragment" android:name="co.mona.android.feature_passcode.ui.forgot.ForgotPasscodeFragment" android:id="@id/forgotPasscodeFragment">
+        <action android:id="@id/actionToCheckEmail" app:destination="@id/forgotPasscodeCheckEmailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="ForgotPasscodeCheckEmailFragment" android:name="co.mona.android.feature_passcode.ui.forgot.ForgotPasscodeCheckEmailFragment" android:id="@id/forgotPasscodeCheckEmailFragment" />
+</navigation>

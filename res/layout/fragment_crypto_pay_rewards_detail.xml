@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/fragment_crypto_pay_rewards_detail_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip" app:layout_constraintTop_toTopOf="parent">
+        <co.mona.android.core.ui.view.CenteredTitleToolbar android:layout_gravity="right" android:id="@id/toolbar" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:elevation="0.0dip" app:layout_constraintTop_toTopOf="parent" app:layout_scrollFlags="enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+            <ImageView android:layout_gravity="right" android:id="@id/ivInfo" android:padding="@dimen/spacing_micro" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_normal" android:foreground="?selectableItemBackground" app:srcCompat="@drawable/ic_info_white" />
+        </co.mona.android.core.ui.view.CenteredTitleToolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/appbar" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/appbar">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" app:srcCompat="@null" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rlEarnHexagon" android:layout_width="250.0dip" android:layout_height="250.0dip" android:layout_marginTop="40.0dip" app:layout_constraintDimensionRatio="1:1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/appbar">
+        <co.mona.android.feature.referral.view.WaveLoadingView android:id="@id/wlvEarnWave1" android:layout_width="fill_parent" android:layout_height="fill_parent" app:wlv_shapeType="hexagon" app:wlv_waveColorAlpha="0.8" app:wlv_wave_background_Color="@color/crypto_pay_wave_background" />
+        <co.mona.android.feature.referral.view.WaveLoadingView android:id="@id/wlvEarnWave2" android:layout_width="fill_parent" android:layout_height="fill_parent" app:wlv_shapeType="hexagon" app:wlv_waveColorAlpha="0.8" />
+        <co.mona.android.feature.referral.view.WaveLoadingView android:id="@id/wlvEarnWave3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:wlv_shapeType="hexagon" app:wlv_waveColorAlpha="0.8" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0dip" app:layout_constraintLeft_toLeftOf="@id/rlEarnHexagon" app:layout_constraintRight_toRightOf="@id/rlEarnHexagon" app:layout_constraintTop_toTopOf="@id/rlEarnHexagon">
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0sp" android:textColor="@color/white50_transparent" android:layout_gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:letterSpacing="-0.01" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="28.0sp" android:textColor="@color/white" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="20.0sp" android:textColor="@color/white" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvPayRewardList" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/rlEarnHexagon" />
+</androidx.constraintlayout.widget.ConstraintLayout>

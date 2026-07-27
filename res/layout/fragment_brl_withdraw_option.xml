@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_brl_withdraw_option_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_1" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_20">
+        <LinearLayout android:orientation="horizontal" android:id="@id/llPixHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_bank_grey" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_8dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/tvPixOptionButton" app:layout_constraintTop_toBottomOf="@id/llPixHeader">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_checkmark_blue" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_checkmark_blue" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_clock" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/tvPixOptionButton" android:tag="binding_6" android:padding="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_centerInParent="true" android:lineSpacingExtra="@dimen/font_size_8" android:layout_marginEnd="@dimen/spacing_small" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_7" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_20">
+        <LinearLayout android:orientation="horizontal" android:id="@id/llTedHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_bank_grey" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:tag="binding_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_8dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/tvTedOptionButton" app:layout_constraintTop_toBottomOf="@id/llTedHeader">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_checkmark_blue" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_9" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_checkmark_blue" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_10" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp">
+                <ImageView android:layout_width="16.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_4dp" app:srcCompat="@drawable/ic_clock" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:tag="binding_11" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" android:layout_marginStart="@dimen/spacing_12" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/tvTedOptionButton" android:tag="binding_12" android:padding="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:lineSpacingExtra="@dimen/font_size_8" android:layout_marginEnd="@dimen/spacing_small" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

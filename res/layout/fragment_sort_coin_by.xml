@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dragView" android:tag="layout/fragment_sort_coin_by_0" android:background="@drawable/bg_bottom_drawer" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title_bar" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/cancelBtn" android:padding="0.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_arrow_back_white_24dp" app:tint="@color/content_secondary" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textColor="@color/content_primary" android:gravity="center" android:id="@id/topUpTitleTv" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_centerVertical="true" style="@style/TitleMedium" />
+            <ImageButton android:id="@id/popupCloseBtn" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_close_black_24dp" app:tint="@color/content_secondary" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/selectSortCoinByRecyclerView" android:background="@color/background_surface_secondary" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_malta_migration_address_submission" app:startDestination="@id/fNav"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.navigation.MaltaAddressSubmissionNavFragment" android:id="@id/fNav">
+        <action android:id="@id/action_fNav_to_fEditAddressForm" app:destination="@id/fEditAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fNav_to_fPendingVerification" app:destination="@id/fPendingVerification" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fNav_to_fVerificationFailed" app:destination="@id/fVerificationFailed" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fNav_to_fAddressProofIntro" app:destination="@id/fAddressProofIntro" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fNav_to_fAddressReject" app:destination="@id/fAddressReject" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fNav_to_fPendingBlocking" app:destination="@id/fPendingBlocking" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.addressForm.MaltaMigrationAddressFormFragment" android:id="@id/fEditAddressForm">
+        <action android:id="@id/action_fEditAddressForm_to_fPendingVerification" app:destination="@id/fPendingVerification" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/action_fEditAddressForm_to_fSelectCountry" app:destination="@id/fSelectCountry" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.addressForm.MaltaMigrationSelectCountryFragment" android:id="@id/fSelectCountry" />
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.pendingVerification.MaltaMigrationPendingAddressVerificationFragment" android:id="@id/fPendingVerification">
+        <action android:id="@id/action_fPendingVerification_to_fNav" app:destination="@id/fNav" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.verificationFailed.MaltaMigrationAddressVerificationFailedFragment" android:id="@id/fVerificationFailed">
+        <action android:id="@id/action_fVerificationFailed_to_fEditAddressForm" app:destination="@id/fEditAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.addressProof.MaltaMigrationAddressProofIntroFragment" android:id="@id/fAddressProofIntro">
+        <action android:id="@id/action_fAddressProofIntro_to_fNav" app:destination="@id/fNav" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.reject.MaltaAddressRejectFragment" android:id="@id/fAddressReject">
+        <action android:id="@id/action_fAddressReject_to_fNav" app:destination="@id/fNav" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.pendingBlocking.MaltaMigrationPendingBlockingFragment" android:id="@id/fPendingBlocking">
+        <action android:id="@id/action_fPendingBlocking_to_fNav" app:destination="@id/fNav" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+</navigation>

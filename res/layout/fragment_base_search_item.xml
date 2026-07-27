@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_base_search_item_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp">
+        <ImageView android:id="@id/ivSearchBarBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" app:srcCompat="@drawable/country_search_bar_bg" />
+        <ImageView android:id="@id/ivSearchIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_12dp" android:paddingVertical="@dimen/spacing_12dp" app:srcCompat="@drawable/ic_search_white_24dp" />
+        <EditText android:textColor="@color/white100" android:gravity="center" android:id="@id/etSearch" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="text" android:textCursorDrawable="@null" android:paddingVertical="@dimen/spacing_12dp" android:importantForAutofill="no" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/ic_no_coin_result" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/text_primary" android:gravity="center" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSearchItem" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:id="@id/btnConfirm" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

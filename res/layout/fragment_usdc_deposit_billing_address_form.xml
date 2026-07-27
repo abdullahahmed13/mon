@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_usdc_deposit_billing_address_form_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_24dp">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white50_transparent" android:id="@id/tvFormDescription" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/spacing_24dp" android:lineHeight="@dimen/spacing_24dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvFormItem" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <Button android:id="@id/btnNext" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

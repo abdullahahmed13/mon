@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:layout_width="wrap_content" android:layout_height="fill_parent" android:color="@color/colorTextLight60"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <selector>
+            <item android:state_selected="true">
+                <shape>
+                    <solid android:color="@color/colorTabBackground" />
+                    <corners android:topLeftRadius="35.0dip" android:topRightRadius="35.0dip" android:bottomLeftRadius="35.0dip" android:bottomRightRadius="35.0dip" />
+                </shape>
+            </item>
+            <item android:drawable="@android:color/transparent" />
+        </selector>
+    </item>
+</ripple>

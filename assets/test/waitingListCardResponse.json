@@ -1,0 +1,160 @@
+{
+    "ok": true,
+    "card_types": [
+        {
+            "id": "blue",
+            "name": "Midnight Blue",
+            "choosable": true,
+            "deposit": {
+                "mco": 0,
+                "amount": 0,
+                "months": null
+            },
+            "spec": {
+                "nature": "Classic",
+                "material": "PVC",
+                "thickness": 2,
+                "nfc": true
+            },
+            "limits": {
+                "free_monthly_atm_limit": 200,
+                "monthly_exchange_limit": 2000
+            },
+            "perks": {
+                "cashback": 0,
+                "travel_insurance": 0,
+                "lounge_access": false,
+                "express_card_shipping": false,
+                "concierge": false
+            },
+            "category": {
+                "id": "blue",
+                "name": "Midnight Blue"
+            }
+        },
+        {
+            "id": "ruby",
+            "name": "Ruby Steel",
+            "choosable": true,
+            "deposit": {
+                "mco": 50,
+                "amount": 1250,
+                "months": 6
+            },
+            "spec": {
+                "nature": "Platinum",
+                "material": "Composite Metal",
+                "thickness": 4,
+                "nfc": true
+            },
+            "limits": {
+                "free_monthly_atm_limit": 400,
+                "monthly_exchange_limit": 4000
+            },
+            "perks": {
+                "cashback": 1,
+                "travel_insurance": 500000,
+                "lounge_access": false,
+                "express_card_shipping": true,
+                "concierge": true
+            },
+            "category": {
+                "id": "ruby",
+                "name": "Ruby Steel"
+            }
+        },
+        {
+            "id": "rose",
+            "name": "Royal Indigo",
+            "choosable": true,
+            "deposit": {
+                "mco": 500,
+                "amount": 12500,
+                "months": 6
+            },
+            "spec": {
+                "nature": "Platinum",
+                "material": "Composite Metal",
+                "thickness": 4,
+                "nfc": true
+            },
+            "limits": {
+                "free_monthly_atm_limit": 800,
+                "monthly_exchange_limit": 10000
+            },
+            "perks": {
+                "cashback": 1.5,
+                "travel_insurance": 500000,
+                "lounge_access": true,
+                "express_card_shipping": true,
+                "concierge": true
+            },
+            "category": {
+                "id": "metal",
+                "name": "Precious Metal"
+            }
+        },
+        {
+            "id": "grey",
+            "name": "Jade Green",
+            "choosable": true,
+            "deposit": {
+                "mco": 500,
+                "amount": 12500,
+                "months": 6
+            },
+            "spec": {
+                "nature": "Platinum",
+                "material": "Composite Metal",
+                "thickness": 4,
+                "nfc": true
+            },
+            "limits": {
+                "free_monthly_atm_limit": 800,
+                "monthly_exchange_limit": 10000
+            },
+            "perks": {
+                "cashback": 1.5,
+                "travel_insurance": 500000,
+                "lounge_access": true,
+                "express_card_shipping": true,
+                "concierge": true
+            },
+            "category": {
+                "id": "metal",
+                "name": "Precious Metal"
+            }
+        },
+        {
+            "id": "black",
+            "name": "Obsidian Black",
+            "choosable": true,
+            "deposit": {
+                "mco": 50000,
+                "amount": 1250000,
+                "months": 6
+            },
+            "spec": {
+                "nature": "Platinum",
+                "material": "Composite Metal",
+                "thickness": 4,
+                "nfc": true
+            },
+            "limits": {
+                "free_monthly_atm_limit": 1000,
+                "monthly_exchange_limit": null
+            },
+            "perks": {
+                "cashback": 2,
+                "travel_insurance": 500000,
+                "lounge_access": true,
+                "express_card_shipping": true,
+                "concierge": true
+            },
+            "category": {
+                "id": "black",
+                "name": "Obsidian Black"
+            }
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="167.0dip" android:width="79.0dip" android:viewportWidth="79.0" android:viewportHeight="167.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?jumio_nfc_phone_background" android:pathData="M0,10.729C0,4.803 4.807,0 10.738,0H67.262C73.193,0 78,4.803 78,10.729V36H78.5C78.776,36 79,36.16 79,36.357V45.643C79,45.84 78.776,46 78.5,46H78V60H78.5C78.776,60 79,60.16 79,60.357V79.643C79,79.84 78.776,80 78.5,80H78V156.272C78,162.197 73.193,167 67.262,167H10.738C4.807,167 0,162.197 0,156.272V10.729Z" android:fillType="evenOdd" />
+    <path android:fillColor="?jumio_nfc_passport_foreground" android:pathData="M19.5,7C20.328,7 21,6.328 21,5.5C21,4.672 20.328,4 19.5,4C18.672,4 18,4.672 18,5.5C18,6.328 18.672,7 19.5,7ZM35.558,5C35.25,5 35,5.224 35,5.5C35,5.776 35.25,6 35.558,6H42.442C42.75,6 43,5.776 43,5.5C43,5.224 42.75,5 42.442,5H35.558Z" android:fillType="evenOdd" />
+    <path android:fillColor="?jumio_nfc_passport_foreground" android:pathData="M3,18.762C3,14.475 6.451,11 10.707,11H67.293C71.549,11 75,14.475 75,18.762V156.238C75,160.525 71.549,164 67.293,164H10.707C6.451,164 3,160.525 3,156.238V18.762Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+</vector>

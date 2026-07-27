@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_graph_exchange_transfer_fragment" app:startDestination="@id/exchangeDepositCryptocurrencyFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="ExchangeDepositCryptocurrencyFragment" android:name="co.mona.android.exchange.ExchangeDepositCryptocurrencyFragment" android:id="@id/exchangeDepositCryptocurrencyFragment">
+        <action android:id="@id/action_exchangeDepositCryptocurrencyFragment_to_exchangeDepositInputFragment" app:destination="@id/exchangeDepositInputFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_set_exchange_input_as_start_destination" app:destination="@id/exchangeDepositInputFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/exchangeDepositCryptocurrencyFragment" app:popUpToInclusive="true" />
+        <argument android:name="model_key" android:defaultValue="currencyListViewModel_ExchangeDepositPopupFragment" app:argType="string" />
+        <argument android:name="ARG_FEATURE" app:argType="string" />
+    </fragment>
+    <fragment android:label="ExchangeDepositInputFragment" android:name="co.mona.android.exchange.ExchangeDepositInputFragment" android:id="@id/exchangeDepositInputFragment">
+        <argument android:name="model_key" android:defaultValue="exchangeDepositInputViewModel_ExchangeDepositPopupFragment" app:argType="string" />
+    </fragment>
+</navigation>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/dragView" android:tag="layout/fragment_lockup_action_0" android:background="@color/colorText" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/topUpScrollView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/colorFormBackground" android:paddingTop="@dimen/spacing_large" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey30" android:id="@id/lockUpMocToUsdTextView" android:background="@drawable/round_corner_outline_text_grey_2" android:paddingLeft="@dimen/spacing_12" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_marginRight="@dimen/spacing_micro" android:text="$4,502.123 USD =" />
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/lockUpAmountTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50" />
+                        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey30" android:id="@id/lockUpUnit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:text="MCO" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:paddingLeft="@dimen/spacing_12" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_marginRight="@dimen/spacing_micro">
+                        <ImageView android:layout_width="@dimen/spacing_normal" android:layout_height="@dimen/spacing_normal" app:srcCompat="@drawable/ic_lock_grey" />
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey30" android:id="@id/lockUpDepositDurationTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:text="@string/lockup_month_deposit_format" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:gravity="center_horizontal" android:id="@id/tvMcoExistingStakeHint" android:background="@color/colorFormBackground" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:gravity="center_horizontal" android:id="@id/mcoStakeInterestTv" android:background="@color/colorFormBackground" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sg_card_stake_mco_drawer_label_you_will_enjoy_pa" android:lineSpacingExtra="6.0sp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/enoughWalletGroup" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="@dimen/font_size_12" android:gravity="left" android:background="#fff7f9fa" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/top_up_from_crypto_wallets" android:letterSpacing="0.08" />
+                        </LinearLayout>
+                        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/enoughLockUpWalletTitle" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white" android:gravity="center" android:background="@drawable/round_corner_text_blue" android:layout_width="@dimen/spacing_24dp" android:layout_height="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_normal" android:text="M" />
+                            <TextView android:textSize="16.0dip" android:textColor="@color/colorTextBlack" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/lock_up_monaco" android:layout_weight="1.0" />
+                            <TextView android:textSize="@dimen/font_size_16" android:id="@id/enoughLockUpUsdAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:text="0" />
+                            <ImageView android:layout_gravity="right|center" android:id="@id/mcoWalletSelectedImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/colorPrimaryBlue" app:srcCompat="@drawable/ic_check_success_24dp" />
+                        </LinearLayout>
+                        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/creditCardLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/font_size_12" android:gravity="left" android:background="#fff7f9fa" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="OTHER METHODS" android:letterSpacing="0.08" />
+                </LinearLayout>
+                <View android:id="@id/topUpOptionsDivider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/monacoWalletOptionLayout" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                    <ImageView android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/colorGrey30" app:srcCompat="@drawable/ic_qr_code_white_2" />
+                    <TextView android:textSize="16.0dip" android:textColor="@color/colorGrey30" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/sg_card_stake_mco_drawer__label_external_wallet" android:layout_weight="1.0" />
+                    <ImageButton android:background="@android:color/transparent" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/colorGrey30" app:srcCompat="@drawable/ic_keyboard_arrow_right_white_24dp" />
+                </LinearLayout>
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                <LinearLayout android:orientation="vertical" android:id="@id/notEnoughWalletGroup" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/lock" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/font_size_12" android:gravity="left" android:background="#fff7f9fa" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/lock_up_wallet" android:letterSpacing="0.08" />
+                    </LinearLayout>
+                    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lockUpWalletTitle" android:background="?android:selectableItemBackground" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white" android:gravity="center" android:background="@drawable/round_rectangle_text_grey_button" android:layout_width="@dimen/spacing_24dp" android:layout_height="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_normal" android:text="M" />
+                        <TextView android:textSize="16.0dip" android:textColor="@color/lock_up_monaco_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/lock_up_monaco" android:layout_weight="1.0" android:layout_marginVertical="@dimen/spacing_small" />
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/lock_up_wallet_money_color" android:id="@id/notEnoughUsdAmountTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_x_large" android:text="0" />
+                    </LinearLayout>
+                    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                    <View android:background="#fff7f9fa" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_normal" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/popupDoneBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" android:text="@string/lock_up_confirm_button_format" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

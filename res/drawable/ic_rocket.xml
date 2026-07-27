@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="248.0dip" android:width="65.0dip" android:viewportWidth="65.0" android:viewportHeight="248.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_rocket__0" android:pathData="M37.1,97C40.8,97 40.9,99.6 40.9,100.8V247.5H24.1V100.8C24.1,99.7 24.2,97 27.9,97" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+    <path android:fillColor="@drawable/$ic_rocket__1" android:pathData="M35.7,97C38.2,97 38.3,99.6 38.3,100.8V247.5H26.6V100.8C26.6,99.7 26.7,97 29.2,97" />
+    <path android:fillColor="@drawable/$ic_rocket__2" android:pathData="M34.6,97C36.2,97 36.3,99.6 36.3,100.8V247.5H28.8V100.8C28.8,99.7 28.9,97 30.5,97" />
+    <path android:fillColor="@drawable/$ic_rocket__3" android:pathData="M33.7,97C34.6,97 34.7,99.6 34.7,100.8V247.5H30.5V100.8C30.5,99.7 30.6,97 31.5,97" />
+    <path android:fillColor="@drawable/$ic_rocket__4" android:pathData="M33,97C33.3,97 33.4,99.6 33.4,100.8V247.5H31.8V100.8C31.8,99.7 31.8,97 32.2,97" />
+    <path android:fillColor="@drawable/$ic_rocket__5" android:pathData="M37.1,110.3C40.8,110.3 40.9,112.9 40.9,114.1H24.1C24.1,113 24.2,110.3 27.9,110.3" />
+    <path android:fillColor="@drawable/$ic_rocket__6" android:pathData="M17,67.6L2.7,87.5C1.2,89.6 0.3,92.3 0.3,95.1V106.4C0.3,107.3 1,107.9 1.7,107.6L20.4,101.5V69C20.5,66.9 18.2,66 17,67.6Z" />
+    <path android:fillColor="@drawable/$ic_rocket__7" android:pathData="M48,67.6L62.3,87.5C63.8,89.6 64.7,92.3 64.7,95.1V106.4C64.7,107.3 64,107.9 63.3,107.6L44.6,101.5V69C44.5,66.9 46.8,66 48,67.6Z" />
+    <path android:fillColor="@drawable/$ic_rocket__8" android:pathData="M23.1,105.2H42.3C42.3,107.1 42.1,111.4 37.9,111.4H37.7C34.3,112 30.8,112 27.4,111.4C23.3,111.4 23.1,107.1 23.1,105.2Z" />
+    <path android:fillColor="@drawable/$ic_rocket__9" android:pathData="M42.4,105.8C43,105.8 43.5,105.4 43.5,105C43.3,86.3 38.6,71.2 32.7,71.2C26.9,71.2 22.1,86.2 21.9,105C21.9,105.5 22.4,105.8 23,105.8H42.4Z" />
+    <path android:fillColor="@drawable/$ic_rocket__10" android:pathData="M51.7,70.6C54.1,48.8 50.8,26 46.2,16.9C42.7,14.5 37.9,13.1 32.7,13.1C27.5,13.1 22.7,14.6 19.2,16.9C14.7,26 11.3,48.8 13.7,70.6C19.2,68.2 25.7,66.7 32.7,66.7C39.7,66.8 46.2,68.2 51.7,70.6Z" />
+    <path android:fillColor="@drawable/$ic_rocket__11" android:pathData="M32.7,81C38.7,81 44.4,82.1 49.4,83.9C50.4,79.6 51.2,75.1 51.7,70.6C46.2,68.2 39.7,66.7 32.7,66.7C25.7,66.7 19.2,68.1 13.7,70.6C14.2,75.1 14.9,79.6 16,83.9C20.9,82 26.6,81 32.7,81Z" />
+    <path android:fillColor="@drawable/$ic_rocket__12" android:pathData="M32.7,81C38.7,81 44.4,82.1 49.4,83.9C50.4,79.6 51.2,75.1 51.7,70.6C46.2,68.2 39.7,66.7 32.7,66.7C25.7,66.7 19.2,68.1 13.7,70.6C14.2,75.1 14.9,79.6 16,83.9C20.9,82 26.6,81 32.7,81Z" />
+    <path android:fillColor="@drawable/$ic_rocket__13" android:pathData="M16,83.9C17.2,88.9 18.8,93.7 20.8,98H32.7H44.6C46.6,93.7 48.2,88.9 49.4,83.9C44.4,82 38.7,81 32.7,81C26.6,81 20.9,82 16,83.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__14" android:pathData="M16,83.9C17.2,88.9 18.8,93.7 20.8,98H32.7H44.6C46.6,93.7 48.2,88.9 49.4,83.9C44.4,82 38.7,81 32.7,81C26.6,81 20.9,82 16,83.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__15" android:pathData="M16,83.9C17.2,88.9 18.8,93.7 20.8,98H32.7H44.6C46.6,93.7 48.2,88.9 49.4,83.9C44.4,82 38.7,81 32.7,81C26.6,81 20.9,82 16,83.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__16" android:pathData="M46.2,16.9C42.7,14.5 37.9,13.1 32.7,13.1C27.5,13.1 22.7,14.6 19.2,16.9C12.6,30 8.5,71.9 20.8,98H32.7H44.6C56.9,72 52.8,30.1 46.2,16.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__17" android:pathData="M46.2,16.9C42.6,9.8 38.4,4.7 35.6,1.9C34.2,0.5 31.2,0.5 29.8,1.9C27,4.8 22.7,9.8 19.2,16.9C22.7,14.5 27.5,13.1 32.7,13.1C37.9,13.1 42.7,14.6 46.2,16.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__18" android:pathData="M46.2,16.9C42.6,9.8 38.4,4.7 35.6,1.9C34.2,0.5 31.2,0.5 29.8,1.9C27,4.8 22.7,9.8 19.2,16.9C22.7,14.5 27.5,13.1 32.7,13.1C37.9,13.1 42.7,14.6 46.2,16.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__19" android:pathData="M46.2,16.9C42.6,9.8 38.4,4.7 35.6,1.9C34.2,0.5 31.2,0.5 29.8,1.9C27,4.8 22.7,9.8 19.2,16.9C22.7,14.5 27.5,13.1 32.7,13.1C37.9,13.1 42.7,14.6 46.2,16.9Z" />
+    <path android:fillColor="@drawable/$ic_rocket__20" android:pathData="M45.8,17.3C42.3,14.9 37.5,13.5 32.3,13.5C27.1,13.5 22.3,15 18.8,17.3C12.2,30.4 8.1,72.3 20.4,98.4H32.3H44.2C56.5,72.4 52.4,30.4 45.8,17.3Z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$ic_rocket__21" android:pathData="M40.1,37.1V45.7L32.7,50L25.3,45.7V37.1L32.7,32.8L40.1,37.1Z" android:strokeColor="@drawable/$ic_rocket__22" android:strokeWidth="0.8413" />
+    <path android:fillColor="@drawable/$ic_rocket__23" android:pathData="M40.1,37.1V45.7L32.7,50L25.3,45.7V37.1L32.7,32.8L40.1,37.1Z" />
+    <path android:fillColor="@drawable/$ic_rocket__24" android:pathData="M39.7,37.4V45.5L32.7,49.5L25.7,45.5V37.4L32.7,33.4L39.7,37.4Z" />
+    <path android:fillColor="@drawable/$ic_rocket__25" android:pathData="M38,38.4V44.5L32.7,47.5L27.4,44.5V38.4L32.7,35.4L38,38.4Z" />
+    <path android:fillColor="@drawable/$ic_rocket__26" android:pathData="M30.7,103.7V70.5C30.7,69.3 31.5,66.8 32.5,66.8C33.5,66.8 34.3,69.3 34.3,70.5V103.6C34.3,104 33.4,107.7 32.5,107.7C31.6,107.8 30.7,104.1 30.7,103.7Z" />
+</vector>

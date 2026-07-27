@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/earn_no_search_result_view_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="@dimen/spacing_64dp" android:layout_height="@dimen/spacing_64dp" android:src="@drawable/ic_earn_coin_list_no_results" android:scaleType="centerInside" app:tint="@color/white" />
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white" android:layout_gravity="center" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

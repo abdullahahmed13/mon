@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/buttonLayout" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:filterTouchesWhenObscured="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/actionButtonIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/ivBadge" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="36.0dip" app:layout_constraintLeft_toLeftOf="@id/actionButtonIv" app:layout_constraintRight_toRightOf="@id/actionButtonIv" app:layout_constraintTop_toTopOf="@id/actionButtonIv" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textColor="@color/white100" android:gravity="center" android:id="@id/actionButtonTv" android:background="@android:color/transparent" android:padding="@dimen/spacing_micro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="@dimen/line_spacing_extra_2" android:autoSizeMinTextSize="@dimen/font_size_6" android:autoSizeMaxTextSize="@dimen/font_size_14" />
+</LinearLayout>

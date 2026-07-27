@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dragView" android:tag="layout/fragment_transfer_input_red_envelope_0" android:background="@drawable/background_gradient" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/transferMainLayout" android:visibility="visible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.core.widget.NestedScrollView android:id="@id/mTransferScrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/ic_red_envelope_send_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal">
+                        <FrameLayout android:id="@id/airdropLossAlertContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                        <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <FrameLayout android:id="@id/transferAmountLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/noteLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <Button android:textSize="@dimen/font_size_14" android:textColor="@color/red_envelop_red" android:ellipsize="end" android:id="@id/noteEt" android:tag="binding_1" android:background="@drawable/round_corner_text_white_3" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:minHeight="0.0dip" android:maxLines="1" android:maxLength="100" android:elevation="@dimen/spacing_small" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_small" />
+                        </LinearLayout>
+                        <View android:layout_width="fill_parent" android:layout_height="@dimen/margin_large" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <ImageButton android:ellipsize="end" android:id="@id/quitRedEnvelopBtn" android:background="@android:color/transparent" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_6dp" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_transfer_red_envelop" />
+                            <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                            <ImageButton android:ellipsize="end" android:id="@id/infoRedEnvelopBtn" android:background="@android:color/transparent" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_6dp" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_info_white" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.core.widget.NestedScrollView>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@drawable/light_shadow" android:layout_width="fill_parent" android:layout_height="4.0dip" />
+        <Button android:layout_gravity="bottom" android:id="@id/sendBtn" android:tag="binding_2" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        <LinearLayout android:orientation="vertical" android:id="@id/keyboardLayout" android:tag="binding_3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/view_custom_keyboard" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.facebook.shimmer.ShimmerFrameLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/shimmerViewContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:duration="800">
+        <LinearLayout android:orientation="vertical" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/input_place_holder" />
+            <Button android:enabled="false" android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_xxx_large" android:layout_marginBottom="@dimen/spacing_small" android:layout_marginHorizontal="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_ca_card_application_flow" app:startDestination="@id/fAuCardNavRouting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.canada.application.navRouting.CaCardNavRoutingFragment" android:id="@id/fAuCardNavRouting">
+        <action android:id="@id/actionToSelectCard" app:destination="@id/fSelectCard" app:popUpTo="@id/nav_graph_ca_card_application_flow" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardApplicationProgress" app:destination="@id/fCardApplicationProgress" app:popUpTo="@id/nav_graph_ca_card_application_flow" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.canada.application.selectCard.CaCardSelectCardFragment" android:id="@id/fSelectCard">
+        <action android:id="@id/actionToApplicationProgress" app:destination="@id/fCardApplicationProgress" app:popUpTo="@id/nav_graph_ca_card_application_flow" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.canada.application.onboarding.CaCardApplicationProgressFragment" android:id="@id/fCardApplicationProgress" />
+</navigation>

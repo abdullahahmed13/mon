@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/colorTextLight60" android:paddingTop="@dimen/spacing_large" android:paddingBottom="@dimen/spacing_large" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/drawer_header_profile_image_view" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_marginTop="@dimen/spacing_small" app:civ_border_width="0.0dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:id="@id/drawer_header_name" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:maxWidth="250.0dip" android:text="Nick Chow" android:singleLine="true" android:lineSpacingExtra="@dimen/spacing_micro" />
+    <Button android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/drawer_header_edit_profile_btn" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" android:text="Edit Profile" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+</LinearLayout>

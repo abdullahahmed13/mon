@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navFiatWalletAddBankAccount" app:startDestination="@id/fFiatWalletSetupFormFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="FiatWalletSetupFormFragment" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.setupForm.FiatWalletSetupFormFragment" android:id="@id/fFiatWalletSetupFormFragment">
+        <action android:id="@id/actionToFiatWalletSetupFormSelectListFragment" app:destination="@id/fiatWalletSetupFormSelectListFragment" />
+        <argument android:name="form_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationForm.CryptoFiatFormTypeEnum" />
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="payment_network" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="application" android:defaultValue="@null" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationModel" app:nullable="true" />
+        <argument android:name="step_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationOverview.CryptoFiatApplicationOverviewStepTypeEnum" />
+    </fragment>
+    <fragment android:label="FiatWalletSetupFormSelectListFragment" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.setupSelectionList.FiatWalletSetupFormSelectListFragment" android:id="@id/fiatWalletSetupFormSelectListFragment">
+        <argument android:name="form_type" app:argType="co.mona.android.features.fiat_wallet.impl.setup.data.model.applicationForm.CryptoFiatFormTypeEnum" />
+        <argument android:name="field_name" app:argType="string" />
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="options_list" app:argType="string[]" />
+        <argument android:name="prefill_value" app:argType="string" />
+    </fragment>
+</navigation>

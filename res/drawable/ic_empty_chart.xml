@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="190.0dip" android:width="375.0dip" android:viewportWidth="375.0" android:viewportHeight="190.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff1f283c" android:pathData="M37.9,62.2h8.63v51.84h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M50.53,81.45h8.63v32.59h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M63.17,79.97h8.63v34.07h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M75.8,112.56h8.63v1.48h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M88.43,109.6h8.63v4.44h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M101.07,87.38h8.63v26.66h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M113.7,71.08h8.63v42.96h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M138.97,108.11h8.63v5.93h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M151.6,91.82h8.63v22.22h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M164.23,44.42h8.63v69.62h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M189.5,77.01h8.63v37.03h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M265.3,87.41h8.63v26.63h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M277.93,102.29h8.63v11.75h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M290.57,102.29h8.63v11.75h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M303.2,57.01h8.63v57.03h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M315.83,46.11h8.63v67.93h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M328.47,66.01h8.63v48.03h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M341.1,45.11h8.63v68.93h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M353.73,29.08h8.63v84.96h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M366.37,24.38h8.63v89.66h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M0,115.04h8.63v22.22h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M12.63,115.04h8.63v31.11h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M25.27,115.04h8.63v28.14h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M126.33,115.04h8.63v60.73h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M176.87,115.04h8.63v10.37h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M202.13,115.04h8.63v6.03h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M214.77,115.04h8.63v27.98h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M227.4,115.04h8.63v2.48h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M240.03,115.04h8.63v5.35h-8.63z" />
+    <path android:fillColor="#ff1f283c" android:pathData="M252.67,115.04h8.63v12h-8.63z" />
+    <group>
+        <clip-path android:pathData="M0,2H375V39.6H0V2Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M375,38.6H0V40.6H375V38.6Z" android:fillAlpha="0.1" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,39.6H375V77.2H0V39.6Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M375,76.2H0V78.2H375V76.2Z" android:fillAlpha="0.1" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,77.2H375V114.8H0V77.2Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M375,113.8H0V115.8H375V113.8Z" android:fillAlpha="0.1" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,114.8H375V152.4H0V114.8Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M375,151.4H0V153.4H375V151.4Z" android:fillAlpha="0.1" />
+    </group>
+    <group>
+        <clip-path android:pathData="M0,152.4H375V190H0V152.4Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M375,189H0V191H375V189Z" android:fillAlpha="0.1" />
+    </group>
+</vector>

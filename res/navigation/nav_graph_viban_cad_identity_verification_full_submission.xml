@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_viban_cad_identity_verification" app:startDestination="@id/fStartNav"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.startNav.CadFiatIdentityVerificationStartNavFragment" android:id="@id/fStartNav">
+        <action android:id="@id/actionStartToFragmentStepsRequired" app:destination="@id/fragmentStepsRequired" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionStartToResidentialAddress" app:destination="@id/fragmentResidentialAddress" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionStartToOccupation" app:destination="@id/fCadFiatSetupOccupation" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="CadFiatIdentityVerificationStepsRequiredFragment" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.stepsRequired.CadFiatIdentityVerificationStepsRequiredFragment" android:id="@id/fragmentStepsRequired">
+        <action android:id="@id/actionToResidentialAddress" app:destination="@id/fragmentResidentialAddress" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionSkipAddressToOccupation" app:destination="@id/fCadFiatSetupOccupation" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="CadFiatSetupResidentialAddressFragment" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.residentialAddress.CadFiatSetupResidentialAddressFragment" android:id="@id/fragmentResidentialAddress">
+        <action android:id="@id/action_fragmentResidentialAddress_to_fCadFiatSetupOccupation" app:destination="@id/fCadFiatSetupOccupation" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="CadFiatSetupOccupationFragment" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.occupation.CadFiatSetupOccupationFragment" android:id="@id/fCadFiatSetupOccupation">
+        <action android:id="@id/action_fCadFiatSetupOccupation_to_fCadFiatSetupSelectOccupation" app:destination="@id/fCadFiatSetupSelectOccupation" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/action_fCadFiatSetupOccupation_to_fCadFiatSetupSourceOfFunds" app:destination="@id/fCadFiatSetupSourceOfFunds" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="CadFiatSetupSelectOccupation" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.occupation.CadFiatSetupSelectOccupationFragment" android:id="@id/fCadFiatSetupSelectOccupation" />
+    <fragment android:label="CadFiatSetupSourceOfFundsFragment" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.sourceOfFunds.CadFiatSetupSourceOfFundsFragment" android:id="@id/fCadFiatSetupSourceOfFunds">
+        <action android:id="@id/action_fCadFiatSetupSourceOfFunds_to_fCadFiatSetupSourceOfFundsSelect" app:destination="@id/fCadFiatSetupSourceOfFundsSelect" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="CadFiatSetupSourceOfFundsSelectFragment" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.sourceOfFunds.CadFiatSetupSourceOfFundsSelectFragment" android:id="@id/fCadFiatSetupSourceOfFundsSelect" />
+</navigation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/layout_topup_card_card_wallet_detail_0" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_nav_card" app:tint="@color/colorGrey50" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:id="@id/tvCardName" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey50" android:gravity="right" android:id="@id/tvCardAmount" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+    <ImageView android:id="@id/ivVisaCardChecked" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_check_success_24dp" app:tint="@color/colorPrimaryBlue" />
+</LinearLayout>

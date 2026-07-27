@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/feeConfirmLayout" android:background="@color/colorFormBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0dip" android:textColor="@color/colorGrey50" android:id="@id/feeText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/transfer_fee" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/margin_large" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/margin_large">
+        <CheckBox android:theme="@style/CheckBoxTheme.Light" android:id="@id/agreeFeeCheckbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:id="@id/agreeText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/transfer_fee_agree" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginBottom="@dimen/margin_large" />
+    <LinearLayout android:orientation="vertical" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/light_shadow" android:layout_width="fill_parent" android:layout_height="4.0dip" />
+        <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/continueBtn" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:text="Continue" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

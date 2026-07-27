@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/activity_main" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/app_bar_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolBar_hotel_details" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="148.0dip" app:contentScrim="?colorPrimary" app:expandedTitleGravity="center|bottom" app:expandedTitleMargin="@dimen/spacing_normal" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="88.0dip" app:layout_collapseMode="parallax">
+                    <ImageView android:layout_width="32.0dip" android:layout_height="32.0dip" app:srcCompat="@drawable/ic_monaco_logo_24" />
+                    <ImageView android:layout_width="64.0dip" android:layout_height="12.0dip" android:layout_marginTop="@dimen/spacing_12dp" app:srcCompat="@drawable/ic_logo_mco_text" />
+                </LinearLayout>
+                <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_collapseMode="pin" app:layout_scrollFlags="scroll|enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+            <com.google.android.material.tabs.TabLayout android:id="@id/categoryTab" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_collapseMode="pin" app:tabGravity="fill" app:tabMode="scrollable" app:tabPaddingEnd="@dimen/spacing_normal" app:tabPaddingStart="@dimen/spacing_normal" style="@style/waiting_list_status.tabLayout" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.viewpager.widget.ViewPager android:id="@id/universityViewPager" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/searchFragmentContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

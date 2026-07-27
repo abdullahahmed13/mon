@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/fragment_pay_subscription_choose_wallet_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal">
+                <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountSymbol" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/tvPlanAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountCurrencyCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:gravity="center_horizontal" android:id="@id/tvPurchaseNumber" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_8dp" android:lineSpacingExtra="@dimen/spacing_6dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip">
+            <fragment android:name="co.mona.android.feature_crypto_wallet.view.SelectableWalletListFragment" android:id="@id/walletListFragment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <Button android:id="@id/btnPrimary" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_activity_origin_pay" app:startDestination="@id/fragmentAuthConnect"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragmentAuthConnect" android:name="co.mona.android.originpay.ui.OriginPayAuthConnectFragment" android:id="@id/fragmentAuthConnect">
+        <action android:id="@id/action_fragmentAuthConnect_to_fragmentOriginSms" app:destination="@id/fragmentOriginSms" app:popUpTo="@id/fragmentAuthConnect" />
+        <action android:id="@id/action_fragmentAuthConnect_to_fragmentOriginShowVerificationCode" app:destination="@id/fragmentOriginShowVerificationCode" app:popUpTo="@id/fragmentAuthConnect" />
+        <argument android:name="connectId" android:defaultValue="" app:argType="string" />
+        <argument android:name="referenceId" android:defaultValue="" app:argType="string" />
+        <argument android:name="noRedirect" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:label="fragmentOriginSms" android:name="co.mona.android.originpay.ui.sms.OriginSmsFragment" android:id="@id/fragmentOriginSms">
+        <argument android:name="connectId" android:defaultValue="" app:argType="string" />
+        <argument android:name="titleName" android:defaultValue="" app:argType="string" />
+    </fragment>
+    <fragment android:label="fragmentOriginSms" android:name="co.mona.android.originpay.ui.showverificationcode.OriginShowVerificationCodeFragment" android:id="@id/fragmentOriginShowVerificationCode">
+        <argument android:name="connectId" android:defaultValue="" app:argType="string" />
+        <argument android:name="titleName" android:defaultValue="" app:argType="string" />
+        <argument android:name="pusherToken" android:defaultValue="" app:argType="string" />
+    </fragment>
+</navigation>

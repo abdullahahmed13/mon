@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_sub_accounts_colorful__0" android:pathData="M3.18,6.492V3.69C3.18,2.859 3.777,2.34 4.573,2.444L21.589,4.209C22.982,4.52 22.797,6.065 22.797,6.065V6.792" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_sub_accounts_colorful__1" android:pathData="M23,5.598V19.901C23,20.69 22.303,21.381 21.507,21.381H2.493C1.697,21.381 1,20.69 1,19.901V6.979C1,6.19 1.697,5.499 2.493,5.499C2.493,5.499 20.014,5.499 20.71,5.499C21.208,5.499 22.502,5.499 22.801,4.611" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_sub_accounts_colorful__2" android:pathData="M5.497,13.879m-1.635,0a1.635,1.635 0,1 1,3.271 0a1.635,1.635 0,1 1,-3.271 0" />
+</vector>

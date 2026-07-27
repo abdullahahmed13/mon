@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_brazil_address_verification" app:startDestination="@id/fBrazilNavRouting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.viban.brl.setup.address.BrlNavRoutingFragment" android:id="@id/fBrazilNavRouting">
+        <action android:id="@id/actionFiatIdentityVerification" app:destination="@id/fBrlFiatIdentityVerification" app:popUpTo="@id/nav_brazil_address_verification" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToBrlAddressProof" app:destination="@id/fBrlAddressProof" app:popUpTo="@id/nav_brazil_address_verification" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.brl.setup.BrlIdentityVerificationStepsFragment" android:id="@id/fBrlFiatIdentityVerification">
+        <action android:id="@id/actionToCpfForm" app:destination="@id/fBrlCpfForm" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToAddressForm" app:destination="@id/fBrlAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.brl.setup.cpf.BrlCpfFormFragment" android:id="@id/fBrlCpfForm">
+        <action android:id="@id/actionCpfToAddressForm" app:destination="@id/fBrlAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.brl.setup.address.BrlAddressInputFormFragment" android:id="@id/fBrlAddressForm">
+        <action android:id="@id/actionAddressFormToSubmitAddressProof" app:destination="@id/fBrlAddressProof" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/actionAddressFormToResubmitAddress" app:destination="@id/fBrlAddressResubmit" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.brl.setup.address.BrlAddressResubmitFragment" android:id="@id/fBrlAddressResubmit">
+        <action android:id="@id/actionAddressResubmitToCpfForm" app:destination="@id/fBrlCpfForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/fBrlAddressForm" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.brl.setup.proof.BrlScanAddressProofFragment" android:id="@id/fBrlAddressProof" />
+</navigation>

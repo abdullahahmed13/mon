@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_card_shop_tab" app:startDestination="@id/fShopDirectory"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="CardShopTabContentFragment" android:name="co.mona.android.feature.pay.cryptoPay.homeV2.ui.cardShopTab.CardShopTabContentFragment" android:id="@id/fShopDirectory">
+        <action android:id="@id/action_fCryptoPayHomeFragment_to_fCryptoPaySearchFragment" app:destination="@id/fCryptoPaySearchFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_shopLandingFragment" app:destination="@id/fShopLandingFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_ghostCardManageFragment" app:destination="@id/ghostCardManageFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="CryptoPaySearchFragment" android:name="co.mona.android.feature.pay.cryptoPay.search.ui.CryptoPaySearchFragment" android:id="@id/fCryptoPaySearchFragment" />
+    <fragment android:label="ShopLandingFragment" android:name="co.mona.android.feature.pay.cryptoPay.shopDirectory.ui.landing.ShopLandingFragment" android:id="@id/fShopLandingFragment">
+        <argument android:name="categoryCode" app:argType="string" app:nullable="true" />
+        <argument android:name="sortMethod" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="GhostCardManageFragment" android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.manage.GhostCardManageFragment" android:id="@id/ghostCardManageFragment" />
+</navigation>

@@ -1,0 +1,72 @@
+{
+  "exports": [
+    {
+      "export_id": "uuid",
+      "export_start_date": "Oct 15, 2018",
+      "export_end_date": "Oct 15, 2018",
+      "created_at": "Oct 15, 2018",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "processing"
+    },
+    {
+      "export_id": "uuid1",
+      "export_start_date": "Oct 15, 2018",
+      "export_end_date": "Oct 16, 2018",
+      "created_at": "Oct 15, 2018",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "completed"
+    },
+    {
+      "export_id": "uuid2",
+      "export_start_date": "Oct 16, 2018",
+      "export_end_date": "Oct 17, 2018",
+      "created_at": "Oct 17, 2018",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "completed"
+    },
+    {
+      "export_id": "uuid3",
+      "export_start_date": "Oct 17, 2019",
+      "export_end_date": "Oct 17, 2019",
+      "created_at": "Oct 17, 2019",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "completed"
+    },
+    {
+      "export_id": "uuid4",
+      "export_start_date": "Oct 17, 2019",
+      "export_end_date": "Oct 17, 2019",
+      "created_at": "Oct 17, 2019",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "processing"
+    },
+    {
+      "export_id": "uuid5",
+      "export_start_date": "Oct 17, 2019",
+      "export_end_date": "Oct 17, 2019",
+      "created_at": "Oct 17, 2019",
+      "completed_at": null,
+      "file_url": "https://github.com/beeth0ven/RxSwift-Chinese-Documentation/releases/download/2.0.0/RxSwiftChineseDocumentation.epub",
+      "query_type": "",
+      "coin_pair": "",
+      "status": "completed"
+    }
+  ],
+  "exports_available": 0,
+  "ok": true
+}

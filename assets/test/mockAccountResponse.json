@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "account": {
+    "id": 2,
+    "native_currency": "USD",
+    "balance": {
+      "currency": "USD",
+      "amount": "0.0"
+    },
+    "amount_change": {
+      "currency": "USD",
+      "amount": "0.0"
+    },
+    "percentage_change": "-6.11",
+    "wallets": [
+      {
+        "currency": "MCO",
+        "balance": {
+          "currency": "MCO",
+          "amount": "0.0"
+        },
+        "native_balance": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "available": {
+          "currency": "MCO",
+          "amount": "0.0"
+        },
+        "native_available": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked": {
+          "currency": "MCO",
+          "amount": "0.0"
+        },
+        "native_locked": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked_until": null,
+        "percentage_change": "-6.19",
+        "address": "0xeb446d58c16264c0283fad8dea9dd1866f34a2db"
+      },
+      {
+        "currency": "ETH",
+        "balance": {
+          "currency": "ETH",
+          "amount": "0.0"
+        },
+        "native_balance": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "available": {
+          "currency": "ETH",
+          "amount": "0.0"
+        },
+        "native_available": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked": {
+          "currency": "ETH",
+          "amount": "0.0"
+        },
+        "native_locked": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked_until": null,
+        "percentage_change": "0.0",
+        "address": "0xeb446d58c16264c0283fad8dea9dd1866f34a2db"
+      },
+      {
+        "currency": "BTC",
+        "balance": {
+          "currency": "BTC",
+          "amount": "0.0"
+        },
+        "native_balance": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "available": {
+          "currency": "BTC",
+          "amount": "0.0"
+        },
+        "native_available": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked": {
+          "currency": "BTC",
+          "amount": "0.0"
+        },
+        "native_locked": {
+          "currency": "USD",
+          "amount": "0.0"
+        },
+        "locked_until": null,
+        "percentage_change": "-2.11",
+        "address": "myx2FHsRtvaHSkTumxguQcBCjMvPy4c6Pd"
+      }
+    ]
+  }
+}

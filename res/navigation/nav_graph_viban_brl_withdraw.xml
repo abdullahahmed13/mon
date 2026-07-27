@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_brl_withdraw" app:startDestination="@id/fBrlWithdrawOption"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_viban_withdraw_activate" android:name="co.mona.android.viban.brl.withdrawal.BrlWithdrawOptionFragment" android:id="@id/fBrlWithdrawOption">
+        <action android:id="@id/actionToActivate" app:destination="@id/navVibanWithdrawActivate" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToWithdraw" app:destination="@id/navVibanWithdrawRequest" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/setActivateAsStartDestination" app:destination="@id/navVibanWithdrawActivate" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" app:popUpTo="@id/fVibanEurWithdrawOption" app:popUpToInclusive="true" />
+    </fragment>
+    <include app:graph="@navigation/nav_viban_withdraw_activate" />
+    <include app:graph="@navigation/nav_viban_withdraw_request" />
+</navigation>

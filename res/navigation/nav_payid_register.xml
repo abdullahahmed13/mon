@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navPayIdRegister" app:startDestination="@id/fPayIdRegisterIntro"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.payid.register.PayidRegisterIntroFragment" android:id="@id/fPayIdRegisterIntro">
+        <action android:id="@id/actionToPayIdRegisterForm" app:destination="@id/fPayIdRegisterForm" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.payid.register.PayidRegisterFormFragment" android:id="@id/fPayIdRegisterForm">
+        <action android:id="@id/actionToPayidEnabled" app:destination="@id/fPayidEnabledFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.payid.register.PayidEnabledFragment" android:id="@id/fPayidEnabledFragment">
+        <action android:id="@id/actionToSetupLinkedCoins" app:destination="@id/fPayidSetupLinkedCoinsFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.payid.setting.PayidSetupLinkedCoinsFragment" android:id="@id/fPayidSetupLinkedCoinsFragment" />
+</navigation>

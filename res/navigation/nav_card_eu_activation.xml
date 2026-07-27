@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_eu_activation" app:startDestination="@id/fEuCardActivationNavRouting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.activation.eu.ui.EuCardActivationNavRoutingFragment" android:id="@id/fEuCardActivationNavRouting">
+        <action android:id="@id/actionToEuCardActivationNewTnc" app:destination="@id/fEuCardActivationNewTnc" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToEuCardActivation" app:destination="@id/fEuCardActivation" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.tnc.eu.ui.EuCardTncConfirmFragment" android:id="@id/fEuCardActivationNewTnc">
+        <action android:id="@id/actionToEuCardActivation" app:destination="@id/fEuCardActivation" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.activation.eu.ui.EuCardActivationFragment" android:id="@id/fEuCardActivation">
+        <action android:id="@id/actionToEuCardActivationVerified" app:destination="@id/fEuCardActivationVerified" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.activation.eu.ui.EuCardActivationVerifiedFragment" android:id="@id/fEuCardActivationVerified" />
+</navigation>

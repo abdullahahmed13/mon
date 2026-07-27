@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/spacing_48dp" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/round_corner_text_light_blue_outline" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="128.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="=" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="64.0dip">
+        <View android:layout_gravity="bottom" android:background="@color/colorPrimaryBlue40" android:layout_width="64.0dip" android:layout_height="1.0dip" />
+        <View android:layout_gravity="bottom" android:background="@color/colorPrimaryBlue40" android:layout_width="48.0dip" android:layout_height="28.0dip" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginBottom="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

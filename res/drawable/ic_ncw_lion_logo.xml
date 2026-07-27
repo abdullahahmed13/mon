@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="36.0dip" android:width="36.0dip" android:viewportWidth="36.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#fffefefe" android:pathData="M17.979,0.917L3,9.462 3,26.553 17.979,35.098 32.958,26.553 32.958,9.462z" android:fillType="evenOdd" />
+    <path android:fillColor="#ff002d72" android:pathData="M17.98,0.917L3,9.462v17.09l14.98,8.546 14.978,-8.545L32.958,9.463L17.979,0.916zM12.064,8.306h11.788l1.421,5.938L10.697,14.244l1.368,-5.938zM15.46,18.458l-1.285,-3.317h7.633l-1.258,3.317 0.365,3.705 -2.937,0.013h-2.91l0.392,-3.718zM19.21,26.095L19.21,24.92l2.639,-2.501L21.849,18.47l3.451,-2.22 3.94,2.93 -5.362,9.228h-2.124l-2.544,-2.314zM6.72,19.18l3.951,-2.902 3.492,2.193v3.947l2.64,2.5v1.177l-2.545,2.341L12.105,28.436L6.719,19.18z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_ncw_lion_logo__0" android:pathData="M23.879,28.41L21.755,28.41l-2.544,-2.315v-1.176l2.639,-2.501v-3.947l3.451,-2.22 3.939,2.93 -5.36,9.229zM17.979,0.918L17.979,8.306h5.874l1.421,5.938L17.979,14.244v0.897h3.83l-1.258,3.317L20.915,22.163l-2.937,0.014v12.922l14.979,-8.546L32.957,9.463L17.978,0.917z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_ncw_lion_logo__1" android:pathData="M16.801,26.096l-2.544,2.34L12.105,28.436l-5.386,-9.255 3.951,-2.903 3.492,2.193v3.947l2.64,2.5v1.177zM15.069,22.176l0.392,-3.718 -1.285,-3.317h3.803v-0.897L10.697,14.244L12.065,8.306h5.914L17.979,0.918L3,9.462v17.09l14.979,8.547L17.979,22.176h-2.91z" android:fillType="evenOdd" />
+</vector>

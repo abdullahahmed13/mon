@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_van_create_agree_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_32" android:textColor="@color/colorTextBlack" android:gravity="center" android:layout_gravity="center" android:id="@id/tvPageCaption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:layout_marginRight="@dimen/spacing_micro" android:layout_marginBottom="@dimen/spacing_32dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_bank_grey" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_coins" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tvTransferMaxPerDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_bitcoin" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp">
+                <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_grey_card" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/termsAndConditionLayout" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <CheckBox android:theme="@style/CheckBoxTheme.Light" android:gravity="center" android:layout_gravity="center" android:id="@id/termsAndConditionCheckBox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0">
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tncTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/font_size_16" android:layout_marginBottom="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/getStartedBtn" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

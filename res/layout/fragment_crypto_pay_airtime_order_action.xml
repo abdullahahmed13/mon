@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rootContainer" android:tag="layout/fragment_crypto_pay_airtime_order_action_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/llMainLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="300.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal">
+                        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/round_corner_outline_text_grey_2" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal">
+                            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:gravity="right" android:id="@id/tvCryptoAmount" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_weight="1.0" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal">
+                            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountSymbol" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/tvPlanAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountCurrencyCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                        </LinearLayout>
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="center_horizontal" android:id="@id/tvPurchaseNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/walletListContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip">
+                        <fragment android:name="co.mona.android.feature_crypto_wallet.view.SelectableWalletListFragment" android:id="@id/walletListFragment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+            <LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

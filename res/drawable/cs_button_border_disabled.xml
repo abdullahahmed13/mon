@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/cs_white" />
+    <corners android:radius="@dimen/control_corner_material" />
+    <stroke android:width="@dimen/cs_border_width_secondary_button" android:color="@color/cs_button_primary_disabled" />
+</shape>

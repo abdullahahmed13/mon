@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_cro_airdrop_adjustment_detail_0" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey30" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:id="@id/croAirdropSnapshotMcoBalanceTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/croAirdropSnapshotMcoBalanceAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:id="@id/minimumMcoBalanceTv" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/minimumMcoBalanceAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/originalCroAirdropAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/finalCroAirdropAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+    </LinearLayout>
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_large">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/croAirdropAdjustedAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:id="@id/croDetailHereTv" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" />
+</LinearLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphRewards" app:startDestination="@id/fRewardsHubFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="Rewards Hub Fragment" android:name="co.mona.android.feature_reward.ui.rewards_hub.landing.RewardsHubFragment" android:id="@id/fRewardsHubFragment">
+        <action android:id="@id/actionHomeToProductDetail" app:destination="@id/fProductDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionHomeToRedeemMysteryBox" app:destination="@id/fRedeemMysteryBoxFragment" />
+        <action android:id="@id/action_fRewardsHubFragment_to_fBadgeDetailFragment" app:destination="@id/fBadgeDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fRewardsHubFragment_to_rewardsHubEarningsFragment" app:destination="@id/rewardsHubEarningsFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="Store Product Detail" android:name="co.mona.android.feature_reward.ui.rewards_hub.store.detail.ProductDetailFragment" android:id="@id/fProductDetailFragment">
+        <argument android:name="productId" android:defaultValue="" app:argType="string" app:nullable="true" />
+        <argument android:name="productUrl" android:defaultValue="" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionToConfirmOrderFragment" app:destination="@id/fConfirmOrderFragment" />
+    </fragment>
+    <dialog android:label="Confirm Store Order" android:name="co.mona.android.feature_reward.ui.rewards_hub.store.redeem_product.ConfirmOrderFragment" android:id="@id/fConfirmOrderFragment">
+        <action android:id="@id/actionConfirmOrderToRedeemSuccess" app:destination="@id/fRedeemSuccessFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <argument android:name="productId" android:defaultValue="" app:argType="string" app:nullable="true" />
+        <argument android:name="productName" app:argType="string" />
+        <argument android:name="storeProduct" android:defaultValue="@null" app:argType="co.mona.android.feature_reward.data.model.dto.StoreProductDTO" app:nullable="true" />
+        <argument android:name="productUrl" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="attributes" android:defaultValue="@null" app:argType="co.mona.android.feature_reward.data.model.uio.SelectedAttribute[]" app:nullable="true" />
+    </dialog>
+    <fragment android:label="Redeem Success" android:name="co.mona.android.feature_reward.ui.rewards_hub.store.redeem_product.RedeemSuccessFragment" android:id="@id/fRedeemSuccessFragment">
+        <argument android:name="storeProduct" android:defaultValue="@null" app:argType="co.mona.android.feature_reward.data.model.dto.StoreProductDTO" app:nullable="true" />
+    </fragment>
+    <fragment android:label="RedeemMysteryBoxFragment" android:name="co.mona.android.feature_reward.ui.rewards_hub.store.redeem_mystery_box.RedeemMysteryBoxFragment" android:id="@id/fRedeemMysteryBoxFragment">
+        <argument android:name="productId" android:defaultValue="" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="BadgeDetailFragment" android:name="co.mona.android.feature_reward.ui.badge.details.BadgeDetailFragment" android:id="@id/fBadgeDetailFragment">
+        <argument android:name="entryChannel" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionHomeToBadgeSharePreview" app:destination="@id/fBadgeSharePreviewFragment" />
+        <argument android:name="badgeNameTranslationKey" app:argType="string" app:nullable="true" />
+    </fragment>
+    <dialog android:label="BadgeSharePreviewFragment" android:name="co.mona.android.feature_reward.ui.badge.preview.BadgeSharePreviewFragment" android:id="@id/fBadgeSharePreviewFragment">
+        <argument android:name="badgeSharePreviewState" app:argType="co.mona.android.feature_reward.data.model.uio.BadgeSharePreviewState" />
+    </dialog>
+    <dialog android:label="VaultOrderDetailPopupFragment" android:name="co.mona.android.feature_reward.ui.rewards_hub.diamonds.order_detail.VaultOrderDetailFragment" android:id="@id/fVaultOrderDetailPopupFragment">
+        <argument android:name="id" app:argType="string" />
+    </dialog>
+    <fragment android:label="RewardsHubEarningsFragment" android:name="co.mona.android.feature_reward.ui.rewards_hub.earnings.RewardsHubEarningsFragment" android:id="@id/rewardsHubEarningsFragment" />
+</navigation>

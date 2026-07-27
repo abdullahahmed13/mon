@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navDepositFlow" app:startDestination="@id/router"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="RouterFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.RouterFragment" android:id="@id/router" />
+    <fragment android:label="DepositMethodsFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.depositMethod.DepositMethodsFragment" android:id="@id/depositMethods">
+        <argument android:name="currency" app:argType="string" />
+    </fragment>
+    <fragment android:label="EurDepositMethodsFragment" android:name="co.mona.android.features.fiat_wallet.impl.custom.eur.deposit.ui.depositMethod.EurDepositMethodsFragment" android:id="@id/eurDepositMethods">
+        <argument android:name="currency" app:argType="string" />
+    </fragment>
+    <fragment android:label="BankListFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.bankList.BankListFragment" android:id="@id/bankList">
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="vibanType" app:argType="string" />
+    </fragment>
+    <fragment android:label="BankInfoContainerFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.bankInfo.BankInfoContainerFragment" android:id="@id/bankInfo">
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="vibanType" app:argType="string" />
+        <argument android:name="vendorId" app:argType="string" />
+        <argument android:name="bankId" app:argType="string" />
+    </fragment>
+    <dialog android:label="VendorSelectionBottomSheetFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.vendorSelection.VendorSelectionBottomSheetFragment" android:id="@id/vendorSelectionFragment">
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="vibanType" app:argType="string" />
+        <argument android:name="vendorId" app:argType="string" />
+    </dialog>
+    <dialog android:label="VendorConfirmDialogFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.vendorConfirm.VendorConfirmDialogFragment" android:id="@id/vendorConfirmDialogFragment">
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="vibanType" app:argType="string" />
+        <argument android:name="vendorId" app:argType="string" />
+    </dialog>
+    <fragment android:label="VendorCreationPendingFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.vendorCreation.pending.VendorCreationPendingFragment" android:id="@id/vendorCreationPendingFragment" />
+    <fragment android:label="VendorCreationPollingFragment" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.vendorCreation.polling.VendorCreationPollingFragment" android:id="@id/vendorCreationPollingFragment">
+        <argument android:name="currency" app:argType="string" />
+        <argument android:name="paymentNetwork" app:argType="string" />
+        <argument android:name="vendorId" app:argType="string" />
+    </fragment>
+    <action android:id="@id/actionToDepositMethods" app:destination="@id/depositMethods" />
+    <action android:id="@id/actionToEurDepositMethods" app:destination="@id/eurDepositMethods" />
+    <action android:id="@id/actionToBankListFragment" app:destination="@id/bankList" />
+    <action android:id="@id/actionToBankListFragmentWithSingleOption" app:destination="@id/bankList" app:popUpTo="@id/depositMethods" app:popUpToInclusive="true" />
+    <action android:id="@id/actionToBankInfoFragment" app:destination="@id/bankInfo" />
+    <action android:id="@id/actionToBankInfoFragmentWithSingleOption" app:destination="@id/bankInfo" app:popUpTo="@id/bankList" app:popUpToInclusive="true" />
+    <action android:id="@id/actionToBankInfoFragmentAfterPolling" app:destination="@id/bankInfo" app:enterAnim="@anim/move_in_left" app:exitAnim="@anim/move_out_right" app:popEnterAnim="@anim/move_in_right" app:popExitAnim="@anim/move_out_left" app:popUpTo="@id/bankInfo" app:popUpToInclusive="true" />
+    <action android:id="@id/actionToVendorSelection" app:destination="@id/vendorSelectionFragment" />
+    <action android:id="@id/actionToVendorConfirm" app:destination="@id/vendorConfirmDialogFragment" />
+    <action android:id="@id/actionToVendorCreationPendingFragment" app:destination="@id/vendorCreationPendingFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    <action android:id="@id/actionToVendorCreationPollingFragment" app:destination="@id/vendorCreationPollingFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+</navigation>

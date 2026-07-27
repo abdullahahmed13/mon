@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_transfer_account" app:startDestination="@id/brokerageSelectionFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <action android:id="@id/action_to_accountNumberInputFragment" app:destination="@id/accountNumberInputFragment" />
+    <action android:id="@id/action_to_fullOrPartialTransferFragment" app:destination="@id/fullOrPartialTransferFragment" />
+    <action android:id="@id/action_to_partialTransferFragment" app:destination="@id/partialTransferFragment" />
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.brokerage.BrokerageSelectionFragment" android:id="@id/brokerageSelectionFragment">
+        <action android:id="@id/action_brokerageSelectionFragment_to_accountNumberInputFragment" app:destination="@id/accountNumberInputFragment" />
+        <action android:id="@id/action_brokerageSelectionFragment_to_brokerageDtcNumberInputFragment" app:destination="@id/brokerageDtcNumberInputFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.brokerage.BrokerageDtcInputFragment" android:id="@id/brokerageDtcNumberInputFragment">
+        <action android:id="@id/action_brokerageDtcNumberInputFragment_to_accountNumberInputFragment" app:destination="@id/accountNumberInputFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.account_number.AccountNumberInputFragment" android:id="@id/accountNumberInputFragment">
+        <action android:id="@id/action_accountNumberInputFragment_to_accountNameInputFragment" app:destination="@id/accountNameInputFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.account_name.AccountNameInputFragment" android:id="@id/accountNameInputFragment">
+        <action android:id="@id/action_accountNameInputFragment_to_transferWithPortfolioSelectionFragment" app:destination="@id/transferWithPortfolioSelectionFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.FullOrPartialTransferFragment" android:id="@id/fullOrPartialTransferFragment">
+        <action android:id="@id/action_fullOrPartialTransferFragment_to_partialTransferFragment" app:destination="@id/partialTransferFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.TransferWithPortfolioSelectionFragment" android:id="@id/transferWithPortfolioSelectionFragment">
+        <argument android:name="brokerageName" app:argType="string" app:nullable="true" />
+        <argument android:name="accountTypeString" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/action_transferWithPortfolioSelectionFragment_to_fullTransferFragment" app:destination="@id/fullOrPartialTransferFragment" />
+        <action android:id="@id/action_transferWithPortfolioSelectionFragment_to_partialTransferFragment" app:destination="@id/partialTransferFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.PartialTransferFragment" android:id="@id/partialTransferFragment" />
+</navigation>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_graph_transfer_fragment" app:startDestination="@id/transferDepositWithdrawalOptionFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="TransferDepositWithdrawalOptionFragment" android:name="co.mona.android.transfer.popup.TransferDepositWithdrawalOptionFragment" android:id="@id/transferDepositWithdrawalOptionFragment">
+        <action android:id="@id/action_transferDepositWithdrawalOptionFragment_to_transferCryptoFiatOptionFragment" app:destination="@id/transferCryptoFiatOptionFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_transferDepositWithdrawalOptionFragment_to_transferWithdrawCryptoOptionsFragment" app:destination="@id/transferWithdrawCryptoOptionsFragment" />
+        <action android:id="@id/action_transferDepositWithdrawalOptionFragment_to_depositCryptoFragment" app:destination="@id/depositCryptoFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="TransferCryptoFiatOptionFragment" android:name="co.mona.android.transfer.popup.TransferCryptoFiatOptionFragment" android:id="@id/transferCryptoFiatOptionFragment">
+        <action android:id="@id/action_transferCryptoFiatOptionFragment_to_transferWithdrawCryptoOptionsFragment" app:destination="@id/transferWithdrawCryptoOptionsFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_transferCryptoFiatOptionFragment_to_depositCryptoFragment" app:destination="@id/depositCryptoFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToVibanTransferDepositWithdrawList" app:destination="@id/fVibanTransferDepositWithdrawListFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositOptionFragment" android:id="@id/fUsdDepositOption">
+        <action android:id="@id/action_usdcDepositOptionFragment_to_depositCryptoAddressFragment" app:destination="@id/depositCryptoDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_usdcDepositOptionFragment_to_usdcDepositCreateAgreeFragment" app:destination="@id/fUsdcDepositCreateTnC" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.UsdcDepositCreateAgreeFragment" android:id="@id/fUsdcDepositCreateTnC" />
+    <fragment android:label="VibanTransferDepositWithdrawListFragment" android:name="co.mona.android.viban.transfer.VibanTransferDepositWithdrawListFragment" android:id="@id/fVibanTransferDepositWithdrawListFragment" />
+    <fragment android:label="TransferWithdrawCryptoOptionsFragment" android:name="co.mona.android.transfer.popup.TransferWithdrawCryptoOptionsFragment" android:id="@id/transferWithdrawCryptoOptionsFragment">
+        <action android:id="@id/action_transferWithdrawCryptoOptionsFragment_to_withdrawalActivity" app:destination="@id/withdrawalActivity" />
+        <action android:id="@id/action_transferWithdrawCryptoOptionsFragment_to_TransferActivity" app:destination="@id/TransferActivity" />
+        <action android:id="@id/action_transferWithdrawCryptoOptionsFragment_to_navigation_graph_exchange_transfer_fragment" app:destination="@id/navigation_graph_exchange_transfer_fragment" />
+        <action android:id="@id/action_transferWithdrawCryptoOptionsFragment_to_navigation_graph_transfer_to_ncw_fragment" app:destination="@id/navigation_graph_transfer_to_ncw_fragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_transferWithdrawCryptoOptionsFragment_to_UsdcEnableWithdrawalFragment" app:destination="@id/fUsdcEnableWithdrawalFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.cryptofiat.usdc.withdraw.UsdcEnableWithdrawalFragment" android:id="@id/fUsdcEnableWithdrawalFragment" />
+    <fragment android:label="DepositCryptoFragment" android:name="co.mona.android.wallet.popup.DepositCryptoFragment" android:id="@id/depositCryptoFragment">
+        <action android:id="@id/action_set_currencyListContainerFragment_as_start_destination" app:destination="@id/currencyListContainerFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/depositCryptoFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_set_depositCryptoAddressFragment_as_start_destination" app:destination="@id/depositCryptoDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popUpTo="@id/depositCryptoFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_depositCryptoFragment_to_usdcDepositOptionFragment" app:destination="@id/fUsdDepositOption" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/depositCryptoFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="DepositCryptoSelectCurrencyFragment" android:name="co.mona.android.wallet.popup.DepositCryptoSelectCurrencyFragment" android:id="@id/currencyListContainerFragment">
+        <action android:id="@id/action_currencyListContainerFragment_to_depositCryptoAddressFragment" app:destination="@id/depositCryptoDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" />
+        <action android:id="@id/action_currencyListContainerFragment_to_usdcDepositOptionFragment" app:destination="@id/fUsdDepositOption" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="DepositCryptoAddressFragment" android:name="co.mona.android.wallet.popup.DepositCryptoDetailV2Fragment" android:id="@id/depositCryptoDetailFragment">
+        <action android:id="@id/action_depositCryptoDetailFragment_to_depositCryptoQRFragment" app:destination="@id/depositCryptoQRFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="DepositCryptoQRFragment" android:name="co.mona.android.wallet.popup.DepositCryptoQRFragment" android:id="@id/depositCryptoQRFragment">
+        <argument android:name="qr" app:argType="string" />
+        <argument android:name="title" app:argType="string" />
+    </fragment>
+    <activity android:label="WithdrawalActivity" android:name="co.mona.android.transfer.WithdrawalActivity" android:id="@id/withdrawalActivity">
+        <argument android:name="PRE_SELECT_CURRENCY" app:argType="string" app:nullable="true" />
+    </activity>
+    <activity android:label="TransferActivity" android:name="co.mona.android.transfer.TransferActivity" android:id="@id/TransferActivity">
+        <argument android:name="PRE_SELECT_CURRENCY" app:argType="string" app:nullable="true" />
+    </activity>
+    <include app:graph="@navigation/navigation_graph_exchange_transfer_fragment" />
+    <include app:graph="@navigation/navigation_graph_transfer_to_ncw_fragment" />
+</navigation>

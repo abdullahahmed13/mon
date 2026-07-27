@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/itemLayout" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:id="@id/brandBackgroundLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:cardBackgroundColor="@color/color_light_background" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="20.0dip">
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/brandNameValueTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:textFontWeight="600" />
+            <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorTextBlack" android:id="@id/faceValueTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="700" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

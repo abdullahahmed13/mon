@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/root" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.45">
+        <ImageView android:id="@id/ivIcon" android:layout_width="@dimen/icon_l" android:layout_height="@dimen/icon_l" android:layout_centerVertical="true" android:layout_marginStart="@dimen/spacing_normal" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/text_s" android:textColor="@color/textColorPrimaryDark" android:ellipsize="end" android:id="@id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:lines="1" android:layout_toRightOf="@id/ivIcon" android:layout_marginStart="@dimen/spacing_small" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/text_xs" android:textColor="@color/textColorTertiaryDark" android:id="@id/tvSymbol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro" android:layout_marginBottom="@dimen/spacing_small" android:layout_toRightOf="@id/ivIcon" android:layout_below="@id/tvName" android:layout_marginStart="@dimen/spacing_small" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/ivChart" android:layout_width="0.0dip" android:layout_height="30.0dip" android:layout_weight="0.2" />
+    <RelativeLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.35">
+        <TextView android:textSize="@dimen/text_s" android:textColor="@color/textColorPrimaryDark" android:gravity="end" android:id="@id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:layout_marginEnd="@dimen/spacing_normal" android:layout_alignParentStart="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/text_xs" android:gravity="end" android:id="@id/tvDiff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro" android:layout_marginBottom="@dimen/spacing_small" android:layout_below="@id/tvPrice" android:layout_marginEnd="@dimen/spacing_normal" android:layout_alignParentStart="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

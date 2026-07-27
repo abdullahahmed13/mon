@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_deposit_travel_rule_add_info" app:startDestination="@id/fDepositTravelRuleList"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.transfer.DepositTravelRuleListFragment" android:id="@id/fDepositTravelRuleList" />
+    <fragment android:name="co.mona.android.transfer.DepositTravelRuleAddInfoFragment" android:id="@id/fDepositTravelRuleAddInfo">
+        <action android:id="@id/actionToTravelRuleSelectCountry" app:destination="@id/fTravelRuleSelectCountry" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fDepositTravelRuleAddInfo" />
+        <action android:id="@id/actionToTravelRuleWalletTypeSearchFragment" app:destination="@id/fTravelRuleWalletTypeSearch" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fDepositTravelRuleAddInfo">
+            <argument android:name="travelRuleScene" android:defaultValue="DEPOSIT" app:argType="co.mona.android.transfer.model.travelRule.TravelRuleScene" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.DepositTravelRuleAddInfoResultFragment" android:id="@id/fDepositTravelRuleAddInfoResult" />
+    <fragment android:name="co.mona.android.transfer.depositverification.TravelRuleDepositVerificationRequiredFragment" android:id="@id/fTravelRuleDepositVerificationRequired" />
+    <fragment android:name="co.mona.android.transfer.withdrawal.TravelRuleWalletTypeSearchFragment" android:id="@id/fTravelRuleWalletTypeSearch">
+        <argument android:name="travelRuleScene" android:defaultValue="DEPOSIT" app:argType="co.mona.android.transfer.model.travelRule.TravelRuleScene" />
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.travelRule.ui.TravelRuleSelectCountryFragment" android:id="@id/fTravelRuleSelectCountry" />
+    <action android:id="@id/actionToDepositTravelRuleAddInfo" app:destination="@id/fDepositTravelRuleAddInfo" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fDepositTravelRuleList" />
+    <action android:id="@id/actionToTravelRuleDepositRoot" app:destination="@id/fDepositTravelRuleList" app:popUpTo="@id/fDepositTravelRuleList" app:popUpToInclusive="true" />
+</navigation>

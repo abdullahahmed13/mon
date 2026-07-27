@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_purchase_credit_card_list_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/googlePayRow" layout="@layout/google_pay_wallet_available" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvCreditCard" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <include android:id="@id/googlePayIneligibleRow" layout="@layout/google_pay_wallet_ineligible" />
+        <FrameLayout android:id="@id/payPalRow" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

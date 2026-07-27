@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/searchBarWrapper" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.mancj.materialsearchbar.MaterialSearchBar android:id="@id/searchBar" android:background="@color/colorFormBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:mt_backIconTint="@color/colorGrey50" app:mt_clearIconTint="@color/colorGrey50" app:mt_hint="" app:mt_maxSuggestionsCount="0" app:mt_placeholder="" app:mt_placeholderColor="@color/colorGrey30" app:mt_searchBarColor="@color/colorFormBackground" app:mt_searchIconDrawable="@android:color/transparent" app:mt_speechMode="false" app:mt_textColor="@color/colorGrey50" app:mt_textCursorTint="@color/colorPrimary" style="@style/MaterialSearchBarLight" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/titleBar" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:id="@id/titleTv" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:letterSpacing="0.08" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <ImageButton android:layout_gravity="bottom" android:id="@id/titleBarSearchButton" android:paddingLeft="@dimen/spacing_24dp" android:paddingTop="0.0dip" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/ic_search_white_24dp" android:tint="@color/colorGrey30" android:minWidth="0.0dip" android:minHeight="0.0dip" style="@style/Widget.AppCompat.Button.Borderless" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <View android:id="@id/titleDivider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" app:layout_constraintTop_toBottomOf="@id/searchBarWrapper" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <co.mona.android.core.ui.view.MaxHeightFrameLayout android:id="@id/currencyListLayout" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/searchBarWrapper">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/noResultLayout" android:background="@color/colorFormBackground" android:paddingTop="@dimen/spacing_32dp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_no_coin_result" />
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey50" android:id="@id/labelNoResult" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" />
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:id="@id/tvTryCoin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_x_large" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/currencyList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            </co.mona.android.core.ui.view.MaxHeightFrameLayout>
+        </androidx.core.widget.NestedScrollView>
+        <View android:id="@id/spaceHolderView" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    </LinearLayout>
+    <com.facebook.shimmer.ShimmerFrameLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/shimmerViewContainer" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_large" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <include layout="@layout/currency_list_row_placeholder" />
+            <View android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_large" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</LinearLayout>

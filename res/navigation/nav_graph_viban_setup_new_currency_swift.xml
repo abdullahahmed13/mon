@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphVibanSetupNewCurrencySwift" app:startDestination="@id/fSwiftCheckBankCountry"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_viban_swift_check_bank_country" android:name="co.mona.android.viban.swift.SwiftCheckBankCountryFragment" android:id="@id/fSwiftCheckBankCountry">
+        <argument android:name="entry_channel" app:argType="string" />
+        <action android:id="@id/actionToSwiftCheckBankList" app:destination="@id/fSwiftCheckBankCountryList" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToSwiftTCPage" app:destination="@id/fSwiftTc" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="fragment_viban_swift_check_bank_country_list" android:name="co.mona.android.viban.swift.SwiftBankCountryListFragment" android:id="@id/fSwiftCheckBankCountryList" />
+    <fragment android:label="fragment_viban_swift_tc" android:name="co.mona.android.viban.swift.SwiftTCFragment" android:id="@id/fSwiftTc">
+        <argument android:name="entry_channel" app:argType="string" />
+        <action android:id="@id/actionToSwiftTCNotice" app:destination="@id/fSwiftNotice" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="fragment_viban_swift_tc_notice" android:name="co.mona.android.viban.swift.SwiftTCNoticeFragment" android:id="@id/fSwiftNotice">
+        <argument android:name="entry_channel" app:argType="string" />
+    </fragment>
+</navigation>

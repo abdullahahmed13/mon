@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="25.0" android:viewportHeight="25.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffffff" android:pathData="M10.619,13.524L14.619,13.524A0.5,0.5 0,0 1,15.119 14.024L15.119,21.504A0.5,0.5 0,0 1,14.619 22.004L10.619,22.004A0.5,0.5 0,0 1,10.119 21.504L10.119,14.024A0.5,0.5 0,0 1,10.619 13.524z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M18.738,3L22.738,3A0.5,0.5 0,0 1,23.238 3.5L23.238,21.5A0.5,0.5 0,0 1,22.738 22L18.738,22A0.5,0.5 0,0 1,18.238 21.5L18.238,3.5A0.5,0.5 0,0 1,18.738 3z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M2.5,8.762L6.5,8.762A0.5,0.5 0,0 1,7 9.262L7,21.502A0.5,0.5 0,0 1,6.5 22.002L2.5,22.002A0.5,0.5 0,0 1,2 21.502L2,9.262A0.5,0.5 0,0 1,2.5 8.762z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M10.619,13.524L14.619,13.524A0.5,0.5 0,0 1,15.119 14.024L15.119,21.504A0.5,0.5 0,0 1,14.619 22.004L10.619,22.004A0.5,0.5 0,0 1,10.119 21.504L10.119,14.024A0.5,0.5 0,0 1,10.619 13.524z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M18.738,3L22.738,3A0.5,0.5 0,0 1,23.238 3.5L23.238,21.5A0.5,0.5 0,0 1,22.738 22L18.738,22A0.5,0.5 0,0 1,18.238 21.5L18.238,3.5A0.5,0.5 0,0 1,18.738 3z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M2.5,8.762L6.5,8.762A0.5,0.5 0,0 1,7 9.262L7,21.502A0.5,0.5 0,0 1,6.5 22.002L2.5,22.002A0.5,0.5 0,0 1,2 21.502L2,9.262A0.5,0.5 0,0 1,2.5 8.762z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

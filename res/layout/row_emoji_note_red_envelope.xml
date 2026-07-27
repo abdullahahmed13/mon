@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/row_emoji_note_red_envelope_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:id="@id/noteTv" android:tag="binding_1" android:background="@drawable/round_corner_text_red" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" android:maxLines="1" android:maxLength="100" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_small" />
+</LinearLayout>

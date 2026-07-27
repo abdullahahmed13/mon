@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_viban_deposit_withdraw_list_0" android:background="@color/colorFormBackground" android:paddingBottom="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:tag="binding_1" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="32.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/greyTextColor" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:lineSpacingExtra="6.0sp" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/text_row_header" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="4.0sp" android:letterSpacing="0.04" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/currencyList" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="binding_4" android:background="@color/white100" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip" android:foreground="?selectableItemBackground">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:tint="@color/colorPrimaryBlue" app:srcCompat="@drawable/ic_add_black_24dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:tag="binding_5" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

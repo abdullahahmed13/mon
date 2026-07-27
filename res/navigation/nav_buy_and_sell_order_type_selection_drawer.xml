@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_buy_and_sell_order_type_selection_dialog" app:startDestination="@id/orderTypeSelectionDarkDrawer"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="OrderTypeSelectionDarkDrawerFragment" android:name="co.mona.android.feature_buy_and_sell.orderTypeSelection.drawer.dark.ui.OrderTypeSelectionDarkDrawerFragment" android:id="@id/orderTypeSelectionDarkDrawer" />
+</navigation>

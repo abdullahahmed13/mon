@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="33.0" android:viewportHeight="39.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#fff76341" android:pathData="M5,12h4v4H5z" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M5,16h4v4H5z" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M9,12h4v4H9z" android:strokeAlpha="0.4" android:fillAlpha="0.4" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M9,16h4v4H9zM13,12h4v4h-4z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M13,16h4v4h-4z" android:strokeAlpha="0.4" android:fillAlpha="0.4" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M17,12h4v4h-4z" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M17,16h4v4h-4z" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+    <path android:fillColor="#fff76341" android:pathData="M25,31m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M21.577,28.605l5.818,5.818a0.727,0.727 0,1 0,1.028 -1.028L22.605,27.577a0.727,0.727 0,0 0,-1.028 1.028z" android:fillType="nonZero" />
+    <path android:fillColor="#ffffffff" android:pathData="M27.395,27.577l-5.818,5.818a0.727,0.727 0,0 0,1.028 1.028l5.818,-5.818a0.727,0.727 0,1 0,-1.028 -1.028z" android:fillType="nonZero" />
+    <path android:fillColor="#fff76341" android:pathData="M14.042,31H3a1,1 0,0 1,-1 -1V3a1,1 0,0 1,1 -1h20a1,1 0,0 1,1 1v17.039a1,1 0,0 0,2 0V3a3,3 0,0 0,-3 -3H3a3,3 0,0 0,-3 3v27a3,3 0,0 0,3 3h11.042a1,1 0,0 0,0 -2z" android:fillType="nonZero" />
+</vector>

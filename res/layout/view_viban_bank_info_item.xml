@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/view_viban_bank_info_item_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/text_row_header" android:tag="binding_1" android:paddingLeft="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="9.0dip" android:lineSpacingExtra="4.0sp" android:letterSpacing="0.04" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivImageValue" android:tag="binding_2" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:paddingHorizontal="@dimen/spacing_64dp" android:paddingVertical="@dimen/spacing_14dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_3" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" android:lineSpacingExtra="8.0sp" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:tag="binding_4" android:background="@android:color/transparent" android:padding="@dimen/spacing_normal" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_14" android:textColor="@color/colorLightRed" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginTop="@dimen/spacing_12" android:layout_marginRight="@dimen/spacing_16dp" android:lineSpacingExtra="8.0sp" />
+</LinearLayout>

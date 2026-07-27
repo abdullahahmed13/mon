@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_payid_register_intro_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/background_gradient" android:paddingLeft="@dimen/spacing_24dp" android:paddingRight="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toTopOf="@id/rlCTA">
+        <ImageView android:id="@id/ivBanner" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_22" android:textColor="@color/white" android:gravity="center_horizontal" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:lineSpacingExtra="10.0sp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/ivBanner" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_checkmark_blue" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="16.0sp" android:textColor="@color/white" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_checkmark_blue" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="16.0sp" android:textColor="@color/white" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/ic_checkmark_blue" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="16.0sp" android:textColor="@color/white" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="binding_6" android:paddingLeft="@dimen/spacing_24dp" android:paddingTop="@dimen/spacing_16dp" android:paddingRight="@dimen/spacing_24dp" android:paddingBottom="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:onClick="openExclusiveRegistrationInfo" app:layout_constraintBottom_toTopOf="@id/rlCTA">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="@dimen/spacing_8dp" android:src="@drawable/ic_info_blue" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:id="@id/tvRegisterPeriod" android:tag="binding_7" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rlCTA" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <Button android:tag="binding_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:foreground="?selectableItemBackground" style="@style/ButtonPrimaryStyle" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

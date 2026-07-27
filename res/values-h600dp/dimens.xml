@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="onfido_autocapture_capture_button_margin_bottom">72.0dip</dimen>
+    <item type="dimen" name="onfido_confirmation_buttons_activity_horizontal_margin">@dimen/onfido_activity_horizontal_margin</item>
+    <dimen name="onfido_document_capture_rectangle_top_margin">141.0dip</dimen>
+    <item type="dimen" name="onfido_document_overlay_horizontal_weight">0.94</item>
+    <dimen name="onfido_document_selection_icon_margin_vertical">11.0dip</dimen>
+    <dimen name="onfido_document_selection_margin_top">72.0dip</dimen>
+    <item type="dimen" name="onfido_face_overlay_horizontal_weight">0.7</item>
+    <dimen name="onfido_flat_button_bottom_margin">24.0dip</dimen>
+    <dimen name="onfido_flat_button_horizontal_margin">16.0dip</dimen>
+    <dimen name="onfido_fs_headline_large">20.0sp</dimen>
+    <dimen name="onfido_fs_normal">14.0sp</dimen>
+    <dimen name="onfido_fs_xxlarge">24.0sp</dimen>
+    <dimen name="onfido_liveness_challenge_movement_arrow_top_margin">13.0dip</dimen>
+    <dimen name="onfido_liveness_info_text_spacing">12.0dip</dimen>
+    <dimen name="onfido_liveness_intro_title_margin_top">45.0dip</dimen>
+    <dimen name="onfido_liveness_intro_video_margin_horiz">40.0dip</dimen>
+    <dimen name="onfido_liveness_intro_video_margin_vertical">34.0dip</dimen>
+    <dimen name="onfido_margin_bottom_camera_button">16.0dip</dimen>
+    <dimen name="onfido_message_button_bottom_margin">10.0dip</dimen>
+    <dimen name="onfido_nfc_select_icon_height">128.0dip</dimen>
+    <dimen name="onfido_nfc_select_icon_margin_bottom">28.0dip</dimen>
+    <dimen name="onfido_nfc_select_icon_margin_top">28.0dip</dimen>
+    <dimen name="onfido_nfc_select_icon_width">128.0dip</dimen>
+    <dimen name="onfido_nfc_title_top_margin">72.0dip</dimen>
+    <dimen name="onfido_permissions_request_action_margin_bottom">32.0dip</dimen>
+    <dimen name="onfido_permissions_request_explanation_margin_top">16.0dip</dimen>
+    <dimen name="onfido_permissions_request_image_height">113.0dip</dimen>
+    <dimen name="onfido_permissions_request_image_margin_bottom">16.0dip</dimen>
+    <dimen name="onfido_permissions_request_image_width">264.0dip</dimen>
+    <dimen name="onfido_permissions_request_tap_explanation_margin_bottom">8.0dip</dimen>
+    <dimen name="onfido_permissions_request_title_margin_bottom">8.0dip</dimen>
+    <dimen name="onfido_permissions_request_title_margin_top">70.0dip</dimen>
+    <dimen name="onfido_post_capture_bubble_margin_horiz">16.0dip</dimen>
+    <dimen name="onfido_post_capture_bubble_margin_top">16.0dip</dimen>
+    <dimen name="onfido_post_capture_bubble_margin_top_text">12.0dip</dimen>
+    <dimen name="onfido_post_capture_bubble_width">338.0dip</dimen>
+    <dimen name="onfido_welcome_title_top_margin">72.0dip</dimen>
+</resources>

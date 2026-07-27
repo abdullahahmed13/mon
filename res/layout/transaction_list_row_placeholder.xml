@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorText" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:filterTouchesWhenObscured="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/transaction_icon" android:layout_width="@dimen/spacing_32dp" android:layout_height="@dimen/spacing_32dp" android:layout_marginVertical="@dimen/spacing_normal" app:srcCompat="@drawable/circle_bg_white" app:tint="@color/colorGrey10" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_small" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/transaction_content_size" android:textColor="@color/colorTextBlack" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/transaction_description" android:background="@color/colorGrey10" android:layout_width="130.0dip" android:layout_height="wrap_content" android:text="" android:maxLines="1" android:includeFontPadding="false" android:layout_alignParentLeft="true" />
+                    <TextView android:textSize="@dimen/transaction_sub_content_size" android:textColor="@color/colorGrey30" android:ellipsize="end" android:id="@id/transaction_description_secondary" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:maxLines="1" android:layout_toRightOf="@id/transaction_description" android:layout_centerVertical="true" />
+                </LinearLayout>
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="fill_parent">
+                    <LinearLayout android:gravity="right|center" android:orientation="vertical" android:id="@id/transactionAmountDetailLayout" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                        <LinearLayout android:gravity="right|center" android:layout_gravity="right|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/transaction_content_size" android:textColor="@color/colorTextBlack" android:id="@id/transaction_amount" android:background="@color/colorGrey10" android:layout_width="80.0dip" android:layout_height="wrap_content" android:text="" android:includeFontPadding="false" />
+                        </LinearLayout>
+                        <TextView android:textSize="@dimen/transaction_sub_content_size" android:textColor="@color/colorGrey30" android:id="@id/transaction_from_amount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                        <TextView android:textSize="@dimen/transaction_sub_content_size" android:textColor="@color/colorGrey30" android:id="@id/transaction_rate" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+            <View android:id="@id/transaction_list_row_bottom_divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

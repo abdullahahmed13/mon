@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:duration="0" app:shimmer_repeat_count="0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/shimmerViewContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_12">
+            <View android:background="@drawable/round_corner_text_grey" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+            <View android:background="#ff626972" android:layout_width="100.0dip" android:layout_height="14.0dip" android:layout_marginLeft="@dimen/spacing_micro" />
+            <View android:layout_width="wrap_content" android:layout_height="14.0dip" android:layout_weight="1.0" />
+            <View android:background="#ff626972" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="4.0dip" />
+            <View android:background="#ff626972" android:layout_width="64.0dip" android:layout_height="24.0dip" />
+        </LinearLayout>
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <View android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="@dimen/spacing_32dp" android:layout_marginBottom="@dimen/spacing_small" android:text="@string/crypto_pay_airtime_plans__label_select_amount" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="@dimen/spacing_32dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_normal">
+            <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginRight="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_12" android:foreground="?selectableItemBackground" android:layout_weight="1.0">
+                <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" app:cardBackgroundColor="#ff626972" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="@dimen/spacing_12" android:foreground="?selectableItemBackground" android:layout_weight="1.0">
+                <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" app:cardBackgroundColor="#ff626972" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_normal">
+            <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginRight="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_12" android:foreground="?selectableItemBackground" android:layout_weight="1.0">
+                <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" app:cardBackgroundColor="#ff626972" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="wrap_content" android:layout_height="80.0dip" android:layout_marginBottom="@dimen/spacing_12" android:foreground="?selectableItemBackground" android:layout_weight="1.0">
+                <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" app:cardBackgroundColor="#ff626972" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp">
+            <View android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey50" android:background="#ff626972" android:layout_width="120.0dip" android:layout_height="14.0dip" android:layout_marginLeft="@dimen/spacing_micro" />
+        </LinearLayout>
+        <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/round_corner_button_primary_blue" android:padding="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:foreground="?selectableItemBackground" android:backgroundTint="#ff626972">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_monaco_logo_24" />
+            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="@string/pay" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

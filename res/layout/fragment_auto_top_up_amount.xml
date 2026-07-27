@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/fragment_auto_top_up_amount_0" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip" app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_size_16" android:textColor="@color/content_primary" android:id="@id/tvTitle" android:tag="binding_1" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_40dp" android:textFontWeight="600" app:layout_constraintEnd_toStartOf="@id/ivClose" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_arrow_back_white_24dp" />
+            <ImageView android:id="@id/ivClose" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_16dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_close_grey_24dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/llInput" app:layout_constraintTop_toBottomOf="@id/appbar">
+        <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/rowAutoTopUpAmount" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_80dp" app:layout_constraintBottom_toTopOf="@id/rowAutoTopUpThreshold" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" layout="@layout/row_auto_top_up_amount" />
+            <include android:id="@id/rowAutoTopUpThreshold" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/rowAutoTopUpAmount" layout="@layout/row_auto_top_up_amount" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/llInput" android:tag="binding_3" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/clButton">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/content_active" android:layout_gravity="end" android:id="@id/tvClose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auto_topup_amount__button_close" style="@style/ButtonFlatStyle" />
+        <View android:background="?cdcBorderSurfaceDefault" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/llSuggestedValue" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textSize="@dimen/font_size_14" android:textColor="@color/content_active" android:id="@id/btnAmount1" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+            <View android:background="?cdcBorderSurfaceDefault" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+            <Button android:textSize="@dimen/font_size_14" android:textColor="@color/content_active" android:id="@id/btnAmount2" android:tag="binding_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+            <View android:background="?cdcBorderSurfaceDefault" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+            <Button android:textSize="@dimen/font_size_14" android:textColor="@color/content_active" android:id="@id/btnAmount3" android:tag="binding_6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/ButtonFlatStyle" />
+        </LinearLayout>
+        <include android:id="@id/includeKeyboard" layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clButton" android:background="?cdcBackgroundSurfaceSecondary" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <Button android:id="@id/btnNext" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/ButtonPrimaryStyle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

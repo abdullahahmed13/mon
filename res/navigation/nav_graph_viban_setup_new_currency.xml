@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphVibanSetupNewCurrency" app:startDestination="@id/fSetupNewCurrency"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_viban_setup_new_currency_list" android:name="co.mona.android.viban.VibanSetupNewCurrencyListFragment" android:id="@id/fSetupNewCurrency">
+        <argument android:name="layout" android:defaultValue="DEFAULT" app:argType="co.mona.android.viban.model.VibanSetupNewCurrencyListLayout" />
+        <action android:id="@id/actionToSwiftTC" app:destination="@id/navGraphVibanSetupNewCurrencySwift" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out">
+            <argument android:name="entry_channel" app:argType="string" />
+        </action>
+        <action android:id="@id/actionToEurDepositOptions" app:destination="@id/navGraphVibanSetupNewCurrencyEur" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToEurIbanDepositOptions" app:destination="@id/fEurIbanTC" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToUsdAchTC" app:destination="@id/fUsdAchTC" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToAudTC" app:destination="@id/fAudTC" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToCadTC" app:destination="@id/navGraphVibanSetupNewCurrencyCad" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out">
+            <argument android:name="entry_channel" app:argType="string" />
+            <argument android:name="is_publish_result" android:defaultValue="false" app:argType="boolean" />
+        </action>
+    </fragment>
+    <include app:graph="@navigation/nav_graph_viban_setup_new_currency_swift" />
+    <include app:graph="@navigation/nav_graph_viban_setup_new_currency_eur" />
+    <include app:graph="@navigation/nav_graph_viban_setup_new_currency_cad" />
+    <fragment android:label="fragment_van_create_agree" android:name="co.mona.android.features.fiat_wallet.legacy.viban.van.VanCreateAgreeFragment" android:id="@id/fUsdAchTC">
+        <argument android:name="entry_channel" app:argType="string" />
+    </fragment>
+    <fragment android:label="fragment_aud_create_agree" android:name="co.mona.android.viban.aud.AudCreateAgreeFragment" android:id="@id/fAudTC">
+        <argument android:name="entry_channel" app:argType="string" />
+        <argument android:name="is_publish_result" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:label="fragment_viban_create_agree" android:name="co.mona.android.viban.iban.IbanCreateAgreeFragment" android:id="@id/fEurIbanTC">
+        <argument android:name="entry_channel" app:argType="string" />
+    </fragment>
+</navigation>

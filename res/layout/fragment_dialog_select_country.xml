@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.mona.android.core.componentView.searchCountryList.SearchCountryListView android:id="@id/searchCountryListView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:hintText="@string/select_country_dialog_hint" app:hintTextColor="@color/colorGrey10" app:searchBarBackground="@drawable/select_country_dialog_search_bg" app:textColor="@color/colorTextBlack" />
+    <Button android:layout_gravity="right" android:id="@id/btnCancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" style="@style/ButtonFlatStyle" />
+</LinearLayout>

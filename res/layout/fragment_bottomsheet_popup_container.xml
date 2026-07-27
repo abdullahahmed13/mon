@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_bottomsheet_popup_container_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:textAppearance="@style/TextAppearance.Inter.Medium" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fragment_popup_title_bar_linear" />
+    <FrameLayout android:id="@id/childFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

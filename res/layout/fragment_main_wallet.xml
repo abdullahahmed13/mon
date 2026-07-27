@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/walletBalanceLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/balanceLayout" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextLight60" android:layout_gravity="center" android:id="@id/totalValueTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOTAL VALUE" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/totalBalanceLayout" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorTextLight60" android:id="@id/totalBalanceCurrencySymbolTv" android:paddingRight="@dimen/spacing_micro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/font_size_32" android:textColor="@color/colorText" android:id="@id/totalBalanceTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.00" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorTextLight60" android:id="@id/totalBalanceCurrencyTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="USD" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/percentageChangeLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0dip" android:textColor="@color/colorSecondaryGreen" android:id="@id/totalBalancePercentageChangeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+0.00%" android:layout_weight="1.0" />
+                <View android:background="@color/colorSecondaryGreenLight" android:layout_width="1.0px" android:layout_height="fill_parent" android:layout_marginHorizontal="@dimen/spacing_small" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/colorSecondaryGreen" android:id="@id/totalBalanceAmountChangeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+$0.00" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/mainWalletView" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/walletRecyclerView" android:paddingLeft="@dimen/spacing_small" android:paddingRight="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

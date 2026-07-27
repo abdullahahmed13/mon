@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/backgroundShape">
+        <shape>
+            <solid android:color="@color/colorSecondaryGreen" />
+            <corners android:radius="@dimen/spacing_normal" />
+        </shape>
+    </item>
+</layer-list>

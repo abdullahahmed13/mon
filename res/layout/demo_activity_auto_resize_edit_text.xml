@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="#ffff0000" android:layout_width="100.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/editText1" app:layout_constraintLeft_toLeftOf="@id/editText1" app:layout_constraintTop_toTopOf="parent" />
+        <EditText android:id="@id/editText1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:hint="EditText1" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/contentContainer" android:background="@color/white30_transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="100.0dip" android:layout_marginRight="100.0dip">
+        <TextView android:textColor="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Edit Text 2 container" />
+        <EditText android:id="@id/editText2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:hint="EditText2" app:layout_constraintTop_toBottomOf="@id/editText1" />
+    </LinearLayout>
+</LinearLayout>

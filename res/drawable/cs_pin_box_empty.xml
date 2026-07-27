@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/cs_pin_box_indicator_border" android:color="@color/cs_pin_pad_circle_empty_border" />
+</shape>

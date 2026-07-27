@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_lock_and_unlock" app:startDestination="@id/lockedAccountFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="LockedAccountFragment" android:name="co.mona.android.feature_login.ui.unlock.LockedAndUnlockAccountFragment" android:id="@id/lockedAccountFragment">
+        <argument android:name="canUnlockAccount" app:argType="boolean" />
+        <action android:id="@id/actionToLockedReasonSelection" app:destination="@id/lockedReasonSelectionFragment" />
+    </fragment>
+    <fragment android:label="LockedReasonSelectionFragment" android:name="co.mona.android.feature_login.ui.unlock.LockedAccountReasonSelectionFragment" android:id="@id/lockedReasonSelectionFragment">
+        <action android:id="@id/actionToManualUnlockAccount" app:destination="@id/manualUnlockAccountRequiredFragment">
+            <argument android:name="entryChannel" app:argType="string" />
+        </action>
+        <action android:id="@id/actionToUnlockSuccess" app:destination="@id/lockedAccountFragment" app:popUpTo="@id/lockedAccountFragment" app:popUpToInclusive="true">
+            <argument android:name="canUnlockAccount" app:argType="boolean" />
+        </action>
+    </fragment>
+    <fragment android:label="ManualUnlockAccountRequiredFragment" android:name="co.mona.android.feature_login.ui.unlock.ManualUnlockAccountRequiredFragment" android:id="@id/manualUnlockAccountRequiredFragment">
+        <argument android:name="entryChannel" app:argType="string" />
+    </fragment>
+</navigation>

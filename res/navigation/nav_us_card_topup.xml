@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_us_card_topup" app:startDestination="@id/usCardTopUpZ"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.viban.usd.UsCardTopUpPopupFragment" android:id="@id/usCardTopUpZ" />
+</navigation>

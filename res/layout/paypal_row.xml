@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.daimajia.swipe.SwipeLayout android:id="@id/slPaypalSwipeLayout" android:tag="layout/paypal_row_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llDeleteCreditCard" android:background="@color/colorWarning" android:layout_width="120.0dip" android:layout_height="fill_parent" android:weightSum="1.0">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/credit_card_button_remove" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llPaypalBottomWrapper" android:tag="heapIgnore" android:background="?selectableItemBackground" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="48.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ivPaypalLogo" android:layout_width="24.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:src="@null" />
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/font_size_16" android:id="@id/tvPaypalEmail" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/ivPaypalSelected" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_check_success_24dp" app:tint="@color/colorPrimaryBlue" />
+                <TextView android:textSize="@dimen/font_size_16" android:id="@id/tvPaypalPending" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crypto_buy_tabs_label_paypal_pending" android:drawablePadding="@dimen/spacing_4dp" app:drawableLeftCompat="@drawable/ic_clock" app:drawableTint="@color/colorGrey10" />
+            </LinearLayout>
+            <View android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</com.daimajia.swipe.SwipeLayout>

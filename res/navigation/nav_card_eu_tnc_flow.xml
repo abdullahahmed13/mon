@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_eu_tnc_flow" app:startDestination="@id/fEuCardTncConfirm"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.tnc.eu.ui.EuCardTncConfirmFragment" android:id="@id/fEuCardTncConfirm">
+        <action android:id="@id/actionToEuCardTncComplete" app:destination="@id/fEuCardTncComplete" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.tnc.eu.ui.EuCardTncCompleteFragment" android:id="@id/fEuCardTncComplete" />
+</navigation>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_stock_trading"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.priceinput.PriceInputFragment" android:id="@id/fPriceInput">
+        <argument android:name="assetId" app:argType="string" app:nullable="false" />
+        <argument android:name="tradeSide" app:argType="co.mona.android.features.equity.api.data.model.TradeSideEnum" app:nullable="false" />
+        <argument android:name="priceInputOrderType" app:argType="co.mona.android.features.equity.api.data.model.PriceInputOrderType" app:nullable="false" />
+        <argument android:name="equityAccount" android:defaultValue="@null" app:argType="co.mona.android.features.equity.api.data.model.EquityAccount" app:nullable="true" />
+        <action android:id="@id/actionToCryptoWalletList" app:destination="@id/fCryptoWalletList">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+            <argument android:name="cryptoWalletBundle" app:argType="co.mona.android.features.equity_trade.impl.data.usecase.PaymentMethodBundle$CryptoWalletBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToConfirmation" app:destination="@id/fConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.SingleTradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToRecurringBuyConfirmation" app:destination="@id/fRecurringBuyConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.RecurringTradingBundle" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.cryptowallet.CryptoWalletListingFragment" android:id="@id/fCryptoWalletList">
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+        <argument android:name="cryptoWalletBundle" app:argType="co.mona.android.features.equity_trade.impl.data.usecase.PaymentMethodBundle$CryptoWalletBundle" app:nullable="false" />
+        <action android:id="@id/actionToIntroduction" app:destination="@id/fReactIntroduction">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToConfirmation" app:destination="@id/fConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.SingleTradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToBasketConfirmation" app:destination="@id/fEquityBasketConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.BasketTradingBundle" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.introduction.IntroductionFragment" android:id="@id/fIntroduction">
+        <action android:id="@id/actionToConfirmation" app:destination="@id/fConfirmation" app:popUpTo="@id/fIntroduction" app:popUpToInclusive="true">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.SingleTradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToBasketConfirmation" app:destination="@id/fEquityBasketConfirmation" app:popUpTo="@id/fIntroduction" app:popUpToInclusive="true">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.BasketTradingBundle" app:nullable="false" />
+        </action>
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.introduction.ReactIntroductionFragment" android:id="@id/fReactIntroduction">
+        <action android:id="@id/actionToConfirmation" app:destination="@id/fConfirmation" app:popUpTo="@id/fReactIntroduction" app:popUpToInclusive="true">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.SingleTradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToBasketConfirmation" app:destination="@id/fEquityBasketConfirmation" app:popUpTo="@id/fReactIntroduction" app:popUpToInclusive="true">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.BasketTradingBundle" app:nullable="false" />
+        </action>
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.confirmation.StockTradeConfirmationFragment" android:id="@id/fConfirmation">
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.SingleTradingBundle" app:nullable="false" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.basket.EquityBasketInputFragment" android:id="@id/fEquityBasketInput">
+        <argument android:name="basketId" app:argType="string" app:nullable="false" />
+        <argument android:name="actionType" app:argType="co.mona.android.features.equity.api.data.model.BasketActionType" app:nullable="false" />
+        <argument android:name="basketOrderType" android:defaultValue="@null" app:argType="co.mona.android.features.equity.api.data.model.BasketInputOrderType" app:nullable="true" />
+        <argument android:name="equityAccount" android:defaultValue="@null" app:argType="co.mona.android.features.equity.api.data.model.EquityAccount" app:nullable="true" />
+        <action android:id="@id/actionToCryptoWalletList" app:destination="@id/fCryptoWalletList">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.ITradingBundle" app:nullable="false" />
+            <argument android:name="cryptoWalletBundle" app:argType="co.mona.android.features.equity_trade.impl.data.usecase.PaymentMethodBundle$CryptoWalletBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToConfirmation" app:destination="@id/fEquityBasketConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.BasketTradingBundle" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionToRecurringBuyConfirmation" app:destination="@id/fRecurringBuyConfirmation">
+            <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.RecurringTradingBundle" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.basket.EquityBasketConfirmationFragment" android:id="@id/fEquityBasketConfirmation">
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.BasketTradingBundle" app:nullable="false" />
+        <action android:id="@id/actionToResult" app:destination="@id/fEquityBasketResult">
+            <argument android:name="resultState" app:argType="co.mona.android.features.equity_trade.impl.data.model.uio.basket.EquityBasketTradingResultState" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.basket.EquityBasketResultFragment" android:id="@id/fEquityBasketResult">
+        <argument android:name="resultState" app:argType="co.mona.android.features.equity_trade.impl.data.model.uio.basket.EquityBasketTradingResultState" app:nullable="false" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.recurring.RecurringBuyConfirmationFragment" android:id="@id/fRecurringBuyConfirmation">
+        <argument android:name="tradingBundle" app:argType="co.mona.android.features.equity_trade.impl.data.model.RecurringTradingBundle" app:nullable="false" />
+        <action android:id="@id/actionToResult" app:destination="@id/fRecurringBuyResult">
+            <argument android:name="resultState" app:argType="co.mona.android.features.equity_trade.impl.data.model.uio.recurring.EquityRecurringBuyResultState" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_trade.impl.ui.recurring.RecurringBuyResultFragment" android:id="@id/fRecurringBuyResult">
+        <argument android:name="resultState" app:argType="co.mona.android.features.equity_trade.impl.data.model.uio.recurring.EquityRecurringBuyResultState" app:nullable="false" />
+    </fragment>
+</navigation>

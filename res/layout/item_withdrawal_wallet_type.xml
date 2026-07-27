@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_withdrawal_wallet_type_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tvWalletType" android:paddingTop="@dimen/spacing_12dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="textStart" android:paddingStart="@dimen/spacing_16dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/ivChecked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_checkmark_green" android:layout_marginEnd="@dimen/spacing_16dp" app:layout_constraintBottom_toBottomOf="@id/tvWalletType" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tvWalletType" />
+    <View android:background="@color/colorDivider3" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvWalletType" />
+</androidx.constraintlayout.widget.ConstraintLayout>

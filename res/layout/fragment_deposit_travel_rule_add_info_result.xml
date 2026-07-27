@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_deposit_travel_rule_add_info_result_0" android:background="@color/colorPrimary" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_doc_icon" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" />
+        <TextView android:textSize="@dimen/font_size_28" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" android:textAlignment="center" android:paddingStart="@dimen/spacing_16dp" android:paddingEnd="@dimen/spacing_16dp" android:lineHeight="@dimen/spacing_36dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_24dp" android:textAlignment="center" android:lineHeight="@dimen/spacing_36dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

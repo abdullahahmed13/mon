@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_trade_popup_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:binding="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fragment_popup_title_bar_linear" />
+    <include android:id="@id/buySellOption" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fragment_buy_sell_option" />
+</LinearLayout>

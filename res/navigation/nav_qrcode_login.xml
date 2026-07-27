@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navQrcodeLogin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <fragment android:label="profileQrcodeScanFragment" android:name="co.mona.android.profile_qrcode.ui.ProfileQrcodeScanFragment" android:id="@id/fProfileQrcodeScanFragment" />
+    <fragment android:label="applinkLoadingFragment" android:name="co.mona.android.profile_qrcode.ui.ApplinkLoadingFragment" android:id="@id/fApplinkLoadingFragment" />
+    <fragment android:label="profileConfirmSignInFragment" android:name="co.mona.android.profile_qrcode.ui.ProfileConfirmSignInFragment" android:id="@id/fProfileConfirmSignInFragment" />
+    <fragment android:label="ssoProfileConfirmSignInFragment" android:name="co.mona.android.profile_qrcode.ui.SsoProfileConfirmSignInFragment" android:id="@id/fSsoProfileConfirmSignInFragment" />
+</navigation>

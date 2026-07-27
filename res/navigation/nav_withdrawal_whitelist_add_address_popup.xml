@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_withdrawal_whitelist_add_address_popup.xml" app:startDestination="@id/fCurrencyListContainerFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.transfer.popup.WithdrawalWhitelistAddAddressFragment" android:id="@id/fWithdrawalWhitelistAddAddressFragment">
+        <action android:id="@id/actionToTravelRuleWalletTypeSearchFragment" app:destination="@id/fTravelRuleWalletTypeSearchFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fWithdrawalWhitelistAddAddressFragment" />
+        <action android:id="@id/actionToTravelRuleSelectCountryFragment" app:destination="@id/fTravelRuleSelectCountryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fWithdrawalWhitelistAddAddressFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.currencylist.CurrencyListContainerFragment" android:id="@id/fCurrencyListContainerFragment">
+        <action android:id="@id/actionToWithdrawalWhitelistAddAddressFragment" app:destination="@id/fWithdrawalWhitelistAddAddressFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fCurrencyListContainerFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.withdrawal.TravelRuleWalletTypeSearchFragment" android:id="@id/fTravelRuleWalletTypeSearchFragment">
+        <argument android:name="travelRuleScene" android:defaultValue="WITHDRAWAL" app:argType="co.mona.android.transfer.model.travelRule.TravelRuleScene" />
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.travelRule.ui.TravelRuleSelectCountryFragment" android:id="@id/fTravelRuleSelectCountryFragment" />
+</navigation>

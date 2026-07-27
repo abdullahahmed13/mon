@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/row_vendor_item_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:layout_marginBottom="@dimen/spacing_12dp">
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/text_row_header" android:id="@id/tvVendorLabel" android:paddingLeft="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/font_size_4" android:letterSpacing="0.04" />
+        <androidx.compose.ui.platform.ComposeView android:id="@id/cvInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_micro" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vgVendorItemValue" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tvVendorItemValue" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_8" android:layout_marginHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_12" />
+        <ImageView android:id="@id/ivSelectVendor" android:layout_width="@dimen/spacing_24dp" android:layout_height="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_12dp" app:srcCompat="@drawable/chevron_down" app:tint="@color/banner_black" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

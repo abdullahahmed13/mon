@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title_bar" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageButton android:id="@id/cancelBtn" android:padding="0.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:tint="@color/colorGrey30" android:minWidth="0.0dip" android:minHeight="0.0dip" app:srcCompat="@drawable/ic_arrow_back_white_24dp" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/colorTextBlack" android:gravity="left" android:id="@id/transferTitleTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_centerVertical="true" />
+        <ImageButton android:id="@id/popupCloseBtn" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="fill_parent" android:tint="@color/colorGrey30" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@drawable/ic_close_black_24dp" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+</LinearLayout>

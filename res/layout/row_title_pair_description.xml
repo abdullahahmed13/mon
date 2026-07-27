@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/topFullWidthDivider" android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/layoutContent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layoutTitleGroup" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/ivTitleLeftSymbolBg" android:layout_width="24.0dip" android:layout_height="24.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/round_corner_text_primary_blue" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:id="@id/tvTitleLeftSymbol" android:padding="@dimen/spacing_micro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="B" app:layout_constraintBottom_toBottomOf="@id/ivTitleLeftSymbolBg" app:layout_constraintLeft_toLeftOf="@id/ivTitleLeftSymbolBg" app:layout_constraintRight_toRightOf="@id/ivTitleLeftSymbolBg" app:layout_constraintTop_toTopOf="@id/ivTitleLeftSymbolBg" />
+                <androidx.constraintlayout.widget.Group android:id="@id/groupTitleLeftSymbol" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="tvTitleLeftSymbol,ivTitleLeftSymbolBg" />
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:id="@id/titleTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" app:layout_constraintBottom_toTopOf="@id/subTitleTextView" app:layout_constraintLeft_toRightOf="@id/tvTitleLeftSymbol" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" app:layout_goneMarginLeft="0.0dip" />
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_14" android:textColor="@color/passcode_desc_sub_title" android:gravity="bottom" android:id="@id/subTitleTextView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="@id/titleTextView" app:layout_constraintTop_toBottomOf="@id/titleTextView" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/layoutDescriptionGroup" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/desLeftImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey30" android:gravity="right" android:id="@id/descriptionTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="10" />
+                    <ImageView android:id="@id/desRightImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <View android:id="@id/fullWidthDivider" android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <View android:id="@id/marginDivider" android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/spacing_normal" />
+    </LinearLayout>
+</LinearLayout>

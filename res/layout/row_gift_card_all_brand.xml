@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/itemLayout" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal" android:foreground="?selectableItemBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:id="@id/brandBackgroundLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:cardBackgroundColor="@color/colorPrimary" app:cardCornerRadius="6.0dip" app:cardElevation="0.0dip">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="10.0dip" android:paddingVertical="@dimen/spacing_normal">
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorText" android:id="@id/brandNameValueTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

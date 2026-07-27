@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_pay_airtime_plans_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:tag="binding_1" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:layout_scrollFlags="enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/llMainLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_12">
+            <ImageView android:id="@id/ivPhoneCountry" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:id="@id/tvPhoneNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_weight="1.0" />
+            <ImageView android:id="@id/ivPhoneCarrier" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginRight="4.0dip" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:id="@id/tvPhoneCarrier" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" />
+            <ImageView android:id="@id/ivOperator" android:layout_width="wrap_content" android:layout_height="24.0dip" android:src="@drawable/ic_keyboard_arrow_down_blue_24dp" />
+        </LinearLayout>
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="2.0px" />
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:layout_marginBottom="@dimen/spacing_small" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_32dp">
+                    <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountSymbol" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/tvPlanAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                    <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/tvPlanAmountCurrencyCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rvAirtimePlans" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:nestedScrollingEnabled="false" android:layout_marginHorizontal="@dimen/spacing_small" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/llRewardInfo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" app:layout_constraintBottom_toTopOf="@id/llPayBtn" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/rvAirtimePlans">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_blue_info" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:id="@id/tvCashback" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llPayBtn" android:background="@drawable/round_corner_button_primary_blue" android:padding="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:foreground="?selectableItemBackground" app:layout_constraintBottom_toBottomOf="parent">
+            <ImageView android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_monaco_logo_24" />
+            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorText" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/placeholder_crypto_pay_airtime_plans" />
+</LinearLayout>

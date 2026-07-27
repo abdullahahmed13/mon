@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_upgrade_sg_card_shipping_address.xml" app:startDestination="@id/fShippingConfirm"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.shippingAddress.ui.SgCardShippingAddressConfirmationFragment" android:id="@id/fShippingConfirm">
+        <action android:id="@id/action_fShippingConfirm_to_fShippingEdit" app:destination="@id/fShippingEdit" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.shippingAddress.ui.SgCardShippingAddressEditFragment" android:id="@id/fShippingEdit" />
+</navigation>

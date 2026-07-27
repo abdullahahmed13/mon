@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:tag="layout/activity_transfer_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbarLayout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingLayout" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent" app:contentScrim="@color/colorPrimary" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:scrimAnimationDuration="0" app:statusBarScrim="@color/colorAccent" app:titleEnabled="false">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/coverLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="?actionBarSize" android:layout_marginBottom="@dimen/spacing_normal" app:layout_collapseMode="parallax">
+                <RelativeLayout android:id="@id/rlPendingDepositTransaction" android:background="@color/app_ca_entity_migration_pending_background" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_size_12" android:textColor="@color/white100" android:id="@id/actvCadProvideInformation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:layout_marginBottom="@dimen/spacing_8dp" android:lineSpacingExtra="@dimen/spacing_6dp" android:layout_marginStart="@dimen/spacing_16dp" android:layout_marginEnd="@dimen/spacing_16dp" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorText" android:gravity="center" android:id="@id/coverTitleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" />
+                <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:gravity="center" android:id="@id/coverTitleNoteTv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal" android:text="@string/transfer_home_max_per_month" />
+                <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_pay_friends_cover" />
+            </LinearLayout>
+            <androidx.appcompat.widget.Toolbar android:gravity="center" android:id="@id/toolbar" android:background="@drawable/toolbar_background_gradient" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:minHeight="?actionBarSize" app:layout_collapseMode="pin" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:titleTextColor="@color/colorText">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" app:srcCompat="@null" />
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/crypto_pay_gift_card_home__label_pay" />
+                </LinearLayout>
+                <ImageView android:layout_gravity="right" android:id="@id/infoBtn" android:paddingTop="@dimen/spacing_micro" android:paddingBottom="@dimen/spacing_micro" android:layout_width="32.0dip" android:layout_height="32.0dip" android:foreground="?actionBarItemBackground" app:srcCompat="@drawable/ic_info_white" />
+            </androidx.appcompat.widget.Toolbar>
+            <com.miguelcatalan.materialsearchview.MaterialSearchView android:id="@id/searchView" android:focusable="false" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <include android:id="@id/content_transfer_layout" layout="@layout/content_transfer" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

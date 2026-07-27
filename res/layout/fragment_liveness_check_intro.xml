@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/fragment_liveness_check_intro_0" android:background="@color/colorPrimaryLight" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:bind="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/colorPrimaryLight" android:layout_width="fill_parent" android:layout_height="wrap_content" bind:elevation="0.0dip" bind:layout_constraintLeft_toLeftOf="parent" bind:layout_constraintRight_toRightOf="parent" bind:layout_constraintTop_toTopOf="parent" bind:theme="@style/ToolbarColoredBackArrow" />
+    <ProgressBar android:id="@id/loadingView" android:layout_width="wrap_content" android:layout_height="wrap_content" bind:layout_constraintBottom_toTopOf="@id/startBtn" bind:layout_constraintLeft_toLeftOf="parent" bind:layout_constraintRight_toRightOf="parent" bind:layout_constraintTop_toBottomOf="@id/toolbar" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/spacing_normal" android:fillViewport="true" bind:layout_constraintBottom_toTopOf="@id/startBtn" bind:layout_constraintLeft_toLeftOf="parent" bind:layout_constraintRight_toRightOf="parent" bind:layout_constraintTop_toBottomOf="@id/toolbar">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <co.mona.android.feature_onboarding.legacy.jumioHelper.manualUpload.livenessCheckIntro.LivenessCheckIntroView android:id="@id/introView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" />
+            <FrameLayout android:tag="binding_1" android:background="@color/white100" android:paddingLeft="@dimen/spacing_40dp" android:paddingTop="@dimen/spacing_24dp" android:paddingRight="@dimen/spacing_40dp" android:paddingBottom="@dimen/spacing_32dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+                <include layout="@layout/view_scan_tips" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <Button android:id="@id/startBtn" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" bind:layout_constraintBottom_toBottomOf="parent" style="@style/ButtonPrimaryStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

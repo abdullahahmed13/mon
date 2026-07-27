@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="136.0dip" android:width="96.0dip" android:viewportWidth="96.0" android:viewportHeight="136.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?jumio_nfc_passport_page_light" android:pathData="M0,0H88C92.418,0 96,3.582 96,8V128C96,132.418 92.418,136 88,136H0V0Z" />
+</vector>

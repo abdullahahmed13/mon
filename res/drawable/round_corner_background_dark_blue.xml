@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <solid android:color="@color/round_card_blue_background" />
+            <corners android:topLeftRadius="@dimen/spacing_micro" android:topRightRadius="@dimen/spacing_micro" android:bottomLeftRadius="@dimen/spacing_micro" android:bottomRightRadius="@dimen/spacing_micro" />
+        </shape>
+    </item>
+</layer-list>

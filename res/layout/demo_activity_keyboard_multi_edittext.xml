@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/demo_activity_keyboard_multi_edittext_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bottomLayout" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/view_custom_keyboard" />
+    </FrameLayout>
+    <Button android:id="@id/addEditTextBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add EditText" android:layout_above="@id/bottomLayout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/addEditTextBtn" android:layout_alignParentTop="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/editTextContainer" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <EditText android:textColor="@color/white" android:id="@id/editText1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="EditText 1" style="@style/UnderlineEditTextStyle" />
+            <EditText android:textColor="@color/white" android:id="@id/editText2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="EditText 2" style="@style/UnderlineEditTextStyle" />
+            <EditText android:textColor="@color/white" android:id="@id/editText3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="EditText 3" style="@style/UnderlineEditTextStyle" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

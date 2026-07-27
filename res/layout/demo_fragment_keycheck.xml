@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:padding="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/bottomLayout" android:layout_alignParentTop="true">
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white" android:id="@id/infoTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/bottomLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/genRSAKeyBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GenRSA Key" />
+            <Button android:id="@id/publicKeyBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Public Key" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <EditText android:textColor="@color/white" android:id="@id/encryptInputEditText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Hello" android:layout_weight="1.0" style="@style/UnderlineEditTextStyle" />
+            <Button android:id="@id/encryptBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Encrypt" />
+            <Button android:id="@id/decrypttBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Decrypt" />
+        </LinearLayout>
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/fingerprintListenSwitch" android:padding="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Listen Fingerprint" />
+    </LinearLayout>
+</RelativeLayout>

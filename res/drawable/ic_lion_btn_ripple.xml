@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/colorTextLight25"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <item android:left="4.0dip" android:top="3.0dip" android:right="4.0dip" android:bottom="3.0dip">
+                <shape android:shape="oval">
+                    <gradient android:startColor="#40000000" android:endColor="#66ffffff" android:angle="0.0" android:type="radial" android:gradientRadius="250.0" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/ic_lion_btn" />
+        </layer-list>
+    </item>
+</ripple>

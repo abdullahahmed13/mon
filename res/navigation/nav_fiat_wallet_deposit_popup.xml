@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_fiat_wallet_deposit_popup.xml" app:startDestination="@id/fFiatWalletDepositRequestFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.depositRequest.DepositRequestFragment" android:id="@id/fFiatWalletDepositRequestFragment">
+        <action android:id="@id/actionToFiatWalletDepositFeeFragment" app:destination="@id/fFiatWalletDepositFeeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.depositFeeAcceptance.DepositFeeFragment" android:id="@id/fFiatWalletDepositFeeFragment">
+        <argument android:name="deposit_fee" app:argType="string" />
+    </fragment>
+</navigation>

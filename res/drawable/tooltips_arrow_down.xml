@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="bottom" android:height="10.0dip" android:left="1.0dip" android:right="1.0dip">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#40000000" android:endColor="#00ffffff" android:angle="270.0" />
+        </shape>
+    </item>
+    <item android:gravity="left" android:width="6.0dip" android:top="3.0dip" android:bottom="8.0dip">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#ff000000" android:endColor="#00ffffff" android:angle="180.0" />
+        </shape>
+    </item>
+    <item android:gravity="right" android:width="6.0dip" android:top="3.0dip" android:bottom="8.0dip">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#ff000000" android:endColor="#00ffffff" android:angle="0.0" />
+        </shape>
+    </item>
+    <item android:left="2.0dip" android:right="2.0dip" android:bottom="8.0dip">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="@dimen/spacing_4dp" />
+        </shape>
+    </item>
+    <item android:gravity="center|bottom" android:left="@dimen/spacing_12dp" android:bottom="@dimen/spacing_6dp">
+        <rotate android:fromDegrees="45.0" android:pivotX="0.0%" android:pivotY="0.0%">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/white" />
+                <size android:height="@dimen/spacing_12dp" android:width="@dimen/spacing_12dp" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

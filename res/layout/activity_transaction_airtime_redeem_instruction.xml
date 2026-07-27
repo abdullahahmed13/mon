@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_transaction_airtime_redeem_instruction_0" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:layout_scrollFlags="enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarBlueColoredBackArrow" app:title="@string/crypto_pay_transaction_airtime_redeem_instruction__label_redemption_instructions" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinCodeLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinInfo1Layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinInfo1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinInfo2Layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinInfo2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinInfo3Layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinInfo3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinInfoIvrLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinIvr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinSerialLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinInfoSerial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llPinValidityLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:lineSpacingExtra="2.0sp" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:id="@id/tvPinInfoValidity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginVertical="@dimen/spacing_12" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:lineSpacingExtra="6.0sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

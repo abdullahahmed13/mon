@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_pay_airtime_transaction_detail_breakdown_0" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="2.0dip" />
+        <LinearLayout android:gravity="right" android:orientation="horizontal" android:id="@id/llredeemLayout" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ic_info_grey_12" android:tint="@color/colorGrey50" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey50" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:lineSpacingExtra="2.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/tvMobileNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="left" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:gravity="right" android:id="@id/tvMobileAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

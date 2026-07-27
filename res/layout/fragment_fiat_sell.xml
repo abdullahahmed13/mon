@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_fiat_sell_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/inputFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+            <FrameLayout android:id="@id/cryptoWalletListFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+            <FrameLayout android:id="@id/fiatWalletListFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        <include layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+</LinearLayout>

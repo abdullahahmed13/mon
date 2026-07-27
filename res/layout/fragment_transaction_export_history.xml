@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:orientation="vertical" android:id="@id/swipeRefreshLayout" android:tag="layout/fragment_transaction_export_history_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/llContainer" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:tag="binding_1" android:paddingTop="@dimen/spacing_24dp" android:paddingBottom="@dimen/spacing_40dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/spacing_16dp" android:paddingEnd="@dimen/spacing_16dp" android:lineHeight="@dimen/font_size_20" />
+            <com.airbnb.epoxy.EpoxyRecyclerView android:id="@id/rvExportHistory" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/font_size_16" android:textStyle="bold" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:id="@id/emptyTips" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

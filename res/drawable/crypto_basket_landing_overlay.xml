@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="211.0dip" android:width="375.0dip" android:viewportWidth="375.0" android:viewportHeight="211.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$crypto_basket_landing_overlay__0" android:pathData="M375,211L0,211L0,0L375,0L375,211Z" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <rotate android:fromDegrees="0.0" android:toDegrees="720.0" android:pivotX="50.0%" android:pivotY="50.0%">
+            <shape android:shape="ring" android:innerRadiusRatio="2.2" android:useLevel="false" android:thickness="4.0dip">
+                <gradient android:startColor="@android:color/transparent" android:endColor="@color/colorPrimaryBlue" android:useLevel="false" android:angle="0.0" android:type="sweep" android:centerY="0.4" android:centerColor="@android:color/transparent" />
+            </shape>
+        </rotate>
+    </item>
+    <item>
+        <shape android:shape="ring" android:innerRadiusRatio="2.2" android:useLevel="false" android:thickness="5.0dip">
+            <solid android:color="@color/colorPrimaryBlue15" />
+        </shape>
+    </item>
+</layer-list>

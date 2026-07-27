@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/containerSuperchargerEventDetailRewards" android:tag="layout/fragment_supercharger_reward_transaction_detail_0" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_16dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ivRewardStatusIcon" android:tag="binding_2" android:layout_width="@dimen/spacing_8dp" android:layout_height="@dimen/spacing_8dp" android:layout_marginRight="@dimen/spacing_4dp" app:srcCompat="@drawable/circle_bg_primary" app:tint="@color/colorSecondaryGreen" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorSecondaryGreen" android:id="@id/tvRewardStatusLabel" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dip" />
+    </LinearLayout>
+    <View android:id="@id/viewDivider" android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_1dp" android:layout_marginTop="@dimen/spacing_16dp" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_8" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_10" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:layout_gravity="center_vertical" android:tag="binding_13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/greyTextColor" android:tag="binding_14" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_4dp" android:layout_marginBottom="@dimen/spacing_24dp" android:lineSpacingExtra="4.0sp" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+</LinearLayout>

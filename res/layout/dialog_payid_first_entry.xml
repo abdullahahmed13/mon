@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_payid_first_entry_0" android:background="@drawable/background_gradient" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivClose" android:layout_width="24.0dip" android:layout_height="24.0dip" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_close_white_24dp" />
+        <ImageView android:id="@id/ivInfo" android:layout_width="206.0dip" android:layout_height="126.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/ivClose" app:srcCompat="@null" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="24.0sp" android:textColor="@color/white" android:gravity="center_horizontal" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" />
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0sp" android:textColor="@color/white50_transparent" android:gravity="center_horizontal" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:lineSpacingExtra="10.0sp" />
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0sp" android:textColor="@color/colorPrimaryBlue" android:gravity="center_horizontal" android:id="@id/tvLearnMore" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:lineSpacingExtra="10.0sp" />
+</LinearLayout>

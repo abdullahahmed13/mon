@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_bank_info_default_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" app:srcCompat="@drawable/ic_arrow_back_black_24dp" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_18" android:textColor="@color/colorTextBlack" android:gravity="center" android:id="@id/tvTitle" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <ImageView android:id="@id/ivClose" android:padding="@dimen/spacing_16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_close_black_24dp" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" app:srcCompat="@drawable/ic_bank" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvBankNote" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" android:paddingHorizontal="@dimen/spacing_16dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_8dp" android:lineSpacingExtra="@dimen/font_size_8" android:paddingHorizontal="@dimen/spacing_16dp" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvBankInfoItem" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:layout_marginBottom="@dimen/spacing_16dp" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <TextView android:textSize="@dimen/font_size_10" android:textColor="@color/greyTextColor" android:id="@id/tvFootNote" android:tag="binding_5" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/font_size_4" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llVerificationCode" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/banner_black" android:layout_gravity="center" android:tag="binding_7" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_10dp" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/font_size_4" />
+        <LinearLayout android:background="@null" android:layout_width="@dimen/view_verification_code_width" android:layout_height="@dimen/view_verification_code_height">
+            <TextView android:textSize="@dimen/font_size_16" android:textStyle="bold" android:textColor="@color/banner_black" android:gravity="center" android:layout_gravity="center" android:tag="binding_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:letterSpacing="0.5" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:id="@id/btnSendEmail" android:tag="binding_9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

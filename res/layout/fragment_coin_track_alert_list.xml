@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_coin_track_alert_list_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.compose.ui.platform.ComposeView android:id="@id/cvTopbar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:id="@id/contentView" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:foregroundGravity="center">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/emptyView" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="160.0dip" android:layout_height="160.0dip" app:srcCompat="@mipmap/no_alerts" />
+                <TextView android:textSize="@dimen/font_size_20" android:textColor="@color/colorText" android:layout_gravity="center_horizontal" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:gravity="center" android:layout_gravity="center_horizontal" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="@dimen/spacing_48dp" android:layout_marginEnd="@dimen/spacing_48dp" />
+                <Button android:textSize="16.0sp" android:layout_gravity="center_horizontal" android:id="@id/createAlertBtn" android:tag="binding_3" android:layout_width="184.0dip" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" style="@style/ButtonPrimaryStyle" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/alertListRv" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <co.mona.android.core.design.ui.notification.CdcNotificationSnackBarView android:id="@id/nsbvAlertNotification" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginHorizontal="@dimen/spacing_normal" />
+</FrameLayout>

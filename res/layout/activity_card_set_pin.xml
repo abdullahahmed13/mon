@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_card_set_pin_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:tag="binding_1" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" app:titleTextColor="@color/colorText" />
+        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorText" android:id="@id/pinTitle" android:tag="binding_2" android:paddingBottom="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_24dp" app:layout_constraintBottom_toTopOf="@id/pinSubTitle" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextLight60" android:id="@id/pinSubTitle" android:tag="binding_3" android:paddingBottom="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/midLine" app:layout_constraintLeft_toLeftOf="@id/pinTitle" app:layout_constraintRight_toRightOf="@id/pinTitle" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/midLine" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/pinFragmentContainer" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="@id/pinTitle" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/midLine" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include layout="@layout/view_custom_keyboard" />
+</LinearLayout>

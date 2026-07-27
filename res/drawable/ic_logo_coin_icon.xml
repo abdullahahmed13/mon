@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dip" android:width="32.0dip" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ffffffff" android:pathData="M18.29 16.22l1.12-2.99h-6.8l1.15 2.99-0.35 3.35H16l2.61-0.01-0.32-3.34Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M22.52 14.23l-3.07 2v3.56l-2.35 2.25v1.06l2.26 2.09h1.9l4.76-8.32-3.5-2.64Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M21.23 7.07h-10.5l-1.21 5.35h12.97l-1.26-5.35Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M12.6 16.23l-3.1-1.97-3.52 2.61 4.8 8.34h1.9l2.27-2.11v-1.06l-2.35-2.25v-3.56Z" />
+    <path android:fillColor="#ff003688" android:pathData="M16 0.6L2.67 8.3v15.4L16 31.4l13.33-7.7V8.3L16 0.6Zm-5.26 6.47h10.49l1.26 5.35H9.52l1.22-5.35Zm4.21 16.03l-2.26 2.1h-1.92l-4.8-8.33 3.52-2.61 3.11 1.97v3.56l2.35 2.25v1.06Zm-1.54-3.53l0.35-3.35-1.15-2.99h6.8l-1.12 2.99 0.32 3.34h-2.6-2.6Zm7.84 5.61h-1.89L17.1 23.1v-1.06l2.35-2.25v-3.56l3.07-2 3.5 2.64-4.77 8.31Z" />
+    <path android:fillColor="@drawable/$ic_logo_coin_icon__0" android:pathData="M16 0.6v6.47h5.23l1.26 5.35H16v0.81h3.41l-1.12 2.99 0.32 3.34h-2.6V31.4l13.32-7.7V8.3L16 0.6Zm5.25 24.59h-1.89L17.1 23.1v-1.06l2.35-2.25v-3.56l3.07-2 3.5 2.64-4.77 8.32Z" />
+    <path android:fillColor="@drawable/$ic_logo_coin_icon__1" android:pathData="M13.4 19.57l0.36-3.35-1.15-2.99H16v-0.8H9.52l1.22-5.36H16V0.6L2.67 8.3v15.4L16 31.4V19.56h-2.6Zm1.55 3.53l-2.26 2.11h-1.92l-4.8-8.34 3.52-2.61 3.11 1.97v3.56l2.35 2.25v1.06Z" />
+</vector>

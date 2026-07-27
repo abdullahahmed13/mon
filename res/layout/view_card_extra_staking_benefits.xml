@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/view_card_extra_staking_benefits_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_12" android:id="@id/cardBenefitsTv" android:tag="binding_1" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/cardBenefitsDivider0" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="@dimen/divider_height" />
+    <co.mona.android.feature.card_legacy.cardDetailInfo.views.CardInfoRowView android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <co.mona.android.feature.card_legacy.cardDetailInfo.views.CardInfoRowView android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" app:content="" />
+    <co.mona.android.feature.card_legacy.cardDetailInfo.views.CardInfoRowView android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" app:content="" app:fullDivider="true" />
+</LinearLayout>

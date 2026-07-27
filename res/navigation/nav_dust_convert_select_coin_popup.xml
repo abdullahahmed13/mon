@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_dust_convert_select_coin_popup" app:startDestination="@id/fDustConvertSelectCoin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.dust_conversion.selectCoinPopup.DustConvertSelectCoinFragment" android:id="@id/fDustConvertSelectCoin" />
+</navigation>

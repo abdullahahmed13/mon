@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_payid_register_form_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toTopOf="@id/rlCTA">
+        <LinearLayout android:orientation="horizontal" android:background="@color/white" android:paddingLeft="@dimen/spacing_16dp" android:paddingTop="@dimen/spacing_12dp" android:paddingRight="@dimen/spacing_16dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp">
+            <EditText android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:textColorHint="@color/grey10" android:layout_gravity="end|center" android:id="@id/etPayId" android:tag="binding_1" android:background="@color/white" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLength="128" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:gravity="end" android:layout_gravity="center_vertical" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" />
+        </LinearLayout>
+        <View android:background="@color/colorDivider3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginTop="@dimen/spacing_16dp" android:layout_marginRight="16.0dip" android:lineSpacingExtra="6.0sp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorWarning" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginTop="@dimen/spacing_20" android:lineSpacingExtra="10.0sp" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rlCTA" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <Button android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:foreground="?selectableItemBackground" style="@style/ButtonPrimaryStyle" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

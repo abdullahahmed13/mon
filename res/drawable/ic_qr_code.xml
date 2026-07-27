@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff1199fa" android:pathData="M0,20L9.333,20L9.333,10.667L0,10.667L0,20ZM1.867,12.533L7.467,12.533L7.467,18.119L1.867,18.119L1.867,12.533Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M3.333,14.667h2v2h-2z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M14.667,18h2v2h-2z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M18,18h2v2h-2z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M18.133,12.533l-1.867,0l0,-1.867l-5.6,0l0,9.333l1.867,0l0,-5.6l1.866,0l0,1.867l5.6,0l0,-5.6l0,0l-1.867,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M0,9.333L9.333,9.333L9.333,0L0,0L0,9.333ZM1.867,1.866L7.467,1.866L7.467,7.466L1.867,7.466L1.867,1.866Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M3.333,3.333h2v2h-2z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M10.667,0L10.667,9.333L20,9.333L20,0L10.667,0ZM18.133,7.466L12.533,7.466L12.533,1.866L18.133,1.866L18.133,7.466Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+    <path android:fillColor="#ff1199fa" android:pathData="M14.667,3.333h2v2h-2z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+</vector>

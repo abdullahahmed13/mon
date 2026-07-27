@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_supercharger_deposit_tnc_0" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="?cdcBackgroundSurfacePrimary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_32" android:textColor="?cdcContentPrimary" android:layout_gravity="center" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/spacing_24dp" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/termsAndConditionLayout" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <CheckBox android:gravity="center" android:layout_gravity="center" android:id="@id/termsAndConditionCheckBox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/checkbox_in_dark_mode" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="6.0">
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="?cdcContentPrimary" android:id="@id/tncTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/font_size_16" android:layout_marginBottom="@dimen/spacing_normal" android:lineSpacingExtra="@dimen/spacing_micro" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/continueBtn" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

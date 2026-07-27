@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/mainView" android:tag="layout/fragment_indi_wallet_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/refreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:background="?cdcBackgroundApp" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <androidx.compose.ui.platform.ComposeView android:id="@id/cvTopbar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <androidx.compose.ui.platform.ComposeView android:id="@id/cvTradingWarning" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                    <FrameLayout android:id="@id/totalBalanceContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                    <FrameLayout android:id="@id/actionButtonsContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                    <androidx.compose.ui.platform.ComposeView android:id="@id/cvCdcethBanner" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <FrameLayout android:id="@id/graphContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/allMarketDataBtn" android:background="@color/colorPrimaryBlue5" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_12" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground">
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_keyboard_arrow_right_white" />
+                    </LinearLayout>
+                    <FrameLayout android:id="@id/mcoLockInfoContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" />
+                    <FrameLayout android:id="@id/cryptoEarnInfoContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <include android:id="@id/viewTravelRuleUnavailableAmountRow" layout="@layout/view_travel_rule_unavailable_amount" />
+                    <FrameLayout android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <FrameLayout android:id="@id/transactionListContainer" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/spacing_small" android:minHeight="50.0dip" android:animateLayoutChanges="true" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

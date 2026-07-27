@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:tag="layout/view_coin_track_graph_live_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:background="@drawable/circle_blue_small_live_chart" android:layout_width="@dimen/icon_xs" android:layout_height="@dimen/icon_xs" />
+    <TextView android:textSize="@dimen/text_s" android:textColor="@color/custom_tab_label_color" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" android:layout_marginStart="@dimen/spacing_4dp" />
+</LinearLayout>

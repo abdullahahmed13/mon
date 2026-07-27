@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="88.0dip" android:width="88.0dip" android:viewportWidth="88.0" android:viewportHeight="88.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h88v88h-88z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__0" android:pathData="M44.05,86.58C67.025,86.58 85.65,67.955 85.65,44.98C85.65,22.005 67.025,3.38 44.05,3.38C21.075,3.38 2.45,22.005 2.45,44.98C2.45,67.955 21.075,86.58 44.05,86.58Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__1" android:pathData="M12.1,36.79H13.18V15.17L12.1,17.78V36.78V36.79Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="#ffffffff" android:pathData="M12.64,37.28C12.94,37.28 13.18,37.04 13.18,36.74C13.18,36.44 12.94,36.2 12.64,36.2C12.34,36.2 12.1,36.44 12.1,36.74C12.1,37.04 12.34,37.28 12.64,37.28Z" />
+        <path android:fillColor="#00000000" android:pathData="M91.94,60.23C48.42,78.86 33.46,11.91 -2.18,52.61" android:strokeColor="@drawable/$ic_enable_derivatives__2" android:strokeWidth="0.72" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__3" android:pathData="M26.77,59.51L27.96,61.2C28.76,62.44 30.15,63.29 31.84,63.38L54.31,64.59C57.24,64.75 59.96,62.55 60.37,59.68L63.51,37.69C63.7,36.36 63.36,35.11 62.65,34.15L61.37,32.33L26.78,59.52L26.77,59.51Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__4" android:pathData="M26.77,59.51L27.96,61.2C28.76,62.44 30.15,63.29 31.84,63.38L54.31,64.59C57.24,64.75 59.96,62.55 60.37,59.68L63.51,37.69C63.7,36.36 63.36,35.11 62.65,34.15L61.37,32.33L26.78,59.52L26.77,59.51Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__5" android:pathData="M26.77,59.51L27.96,61.2C28.76,62.44 30.15,63.29 31.84,63.38L54.31,64.59C57.24,64.75 59.96,62.55 60.37,59.68L63.51,37.69C63.7,36.36 63.36,35.11 62.65,34.15L61.37,32.33L26.78,59.52L26.77,59.51Z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__6" android:pathData="M26.77,59.51L27.96,61.2C28.76,62.44 30.15,63.29 31.84,63.38L54.31,64.59C57.24,64.75 59.96,62.55 60.37,59.68L63.51,37.69C63.7,36.36 63.36,35.11 62.65,34.15L61.37,32.33L26.78,59.52L26.77,59.51Z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__7" android:pathData="M57.6,30.31C60.53,30.47 62.58,32.92 62.17,35.79L59.03,57.78C58.62,60.65 55.91,62.85 52.97,62.69L30.5,61.48C27.56,61.32 25.52,58.87 25.93,55.99L29.07,34C29.48,31.13 32.19,28.93 35.13,29.09L57.6,30.3V30.31Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__8" android:pathData="M57.6,30.31C60.53,30.47 62.58,32.92 62.17,35.79L59.03,57.78C58.62,60.65 55.91,62.85 52.97,62.69L30.5,61.48C27.56,61.32 25.52,58.87 25.93,55.99L29.07,34C29.48,31.13 32.19,28.93 35.13,29.09L57.6,30.3V30.31Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__9" android:pathData="M57.6,30.31C60.53,30.47 62.58,32.92 62.17,35.79L59.03,57.78C58.62,60.65 55.91,62.85 52.97,62.69L30.5,61.48C27.56,61.32 25.52,58.87 25.93,55.99L29.07,34C29.48,31.13 32.19,28.93 35.13,29.09L57.6,30.3V30.31Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M52.37,38.58L54.41,41.03L42.49,50.78L39.89,52.9L33.54,45.32L36.25,43.11L40.53,48.23L52.37,38.58Z" />
+        <path android:fillColor="#ff7191af" android:pathData="M54.41,41.03L42.49,50.78L39.89,52.9L40.59,53.88L43.18,51.76L55.11,42L54.41,41.03Z" />
+        <path android:fillColor="#ff2b4060" android:pathData="M39.89,52.9L40.59,53.88L34.24,46.3L33.54,45.32L39.89,52.9Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__10" android:pathData="M54.41,41.03L42.49,50.78L39.89,52.9L40.59,53.88L43.18,51.76L55.11,42L54.41,41.03Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__11" android:pathData="M54.41,41.03L42.49,50.78L39.89,52.9L40.59,53.88L43.18,51.76L55.11,42L54.41,41.03Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__12" android:pathData="M54.41,41.03L42.49,50.78L39.89,52.9L40.59,53.88L43.18,51.76L55.11,42L54.41,41.03Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__13" android:pathData="M60.23,48.11L48.31,57.87L45.71,59.99L40.59,53.88L43.18,51.76L55.11,42L60.23,48.11Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__14" android:pathData="M60.23,48.11L48.31,57.87L45.71,59.99L40.59,53.88L43.18,51.76L55.11,42L60.23,48.11Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__15" android:pathData="M60.23,48.11L48.31,57.87L45.71,59.99L40.59,53.88L43.18,51.76L55.11,42L60.23,48.11Z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__16" android:pathData="M46.223,45.802C50.456,42.685 53.577,39.735 53.194,39.215C52.811,38.695 49.069,40.8 44.835,43.918C40.601,47.036 37.48,49.985 37.863,50.506C38.246,51.026 41.989,48.92 46.223,45.802Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__17" android:pathData="M47.74,47.321C51.973,44.203 55.095,41.254 54.711,40.733C54.328,40.213 50.586,42.319 46.352,45.437C42.118,48.555 38.997,51.504 39.38,52.024C39.764,52.544 43.506,50.439 47.74,47.321Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__18" android:pathData="M41.972,50.512C42.458,50.086 41.388,48.066 39.581,46C37.774,43.934 35.915,42.604 35.429,43.029C34.942,43.454 36.013,45.474 37.82,47.541C39.626,49.607 41.486,50.937 41.972,50.512Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__19" android:pathData="M73.05,56.45L72.62,56.16L66.87,63.93L67.29,64.2L70.5,64.05L67.77,69.24L68.21,69.54L74.31,62.67L73.88,62.38L71.26,62.06L72.97,56.69L73.05,56.45Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M72.62,56.15L66.87,63.91L70.07,63.75L67.78,69.24L73.88,62.38L70.83,61.77L72.62,56.15Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__20" android:pathData="M72.62,56.15L66.87,63.91L70.07,63.75L67.78,69.24L73.88,62.38L70.83,61.77L72.62,56.15Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__21" android:pathData="M72.62,56.15L66.87,63.91L70.07,63.75L67.78,69.24L73.88,62.38L70.83,61.77L72.62,56.15Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__22" android:pathData="M70.37,71.91C75.092,71.91 78.92,68.082 78.92,63.36C78.92,58.638 75.092,54.81 70.37,54.81C65.648,54.81 61.82,58.638 61.82,63.36C61.82,68.082 65.648,71.91 70.37,71.91Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__23" android:pathData="M19.4,44.54H17.9V66.86L19.4,64.15V44.53V44.54Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="#ffffffff" android:pathData="M18.65,45.3C19.07,45.3 19.4,44.96 19.4,44.55C19.4,44.14 19.06,43.8 18.65,43.8C18.24,43.8 17.9,44.14 17.9,44.55C17.9,44.96 18.24,45.3 18.65,45.3Z" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__24" android:pathData="M18.62,47.06C19.99,47.06 21.1,45.95 21.1,44.58C21.1,43.21 19.99,42.1 18.62,42.1C17.25,42.1 16.14,43.21 16.14,44.58C16.14,45.95 17.25,47.06 18.62,47.06Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="@drawable/$ic_enable_derivatives__25" android:pathData="M12.53,39.12C13.806,39.12 14.84,38.086 14.84,36.81C14.84,35.534 13.806,34.5 12.53,34.5C11.254,34.5 10.22,35.534 10.22,36.81C10.22,38.086 11.254,39.12 12.53,39.12Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    </group>
+</vector>

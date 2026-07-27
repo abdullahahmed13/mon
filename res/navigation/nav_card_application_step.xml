@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_application_step" app:startDestination="@id/loadingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="LoadingFragment" android:name="co.mona.android.feature.card.common.ui.LoadingFragment" android:id="@id/loadingFragment">
+        <action android:id="@id/actionToCardApplicationTnc" app:destination="@id/fCardApplicationTncFragment" app:enterAnim="@anim/move_up_fade_in" app:exitAnim="@anim/move_down_fade_out" app:popEnterAnim="@anim/move_up_fade_in" app:popExitAnim="@anim/move_down_fade_out" app:popUpTo="@id/nav_card_application_step" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardApplicationNameOnCard" app:destination="@id/fCardApplicationNameOnCardFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="CardApplicationTncFragment" android:name="co.mona.android.feature.card.application.tnc.ui.CardApplicationTncFragment" android:id="@id/fCardApplicationTncFragment">
+        <argument android:name="card_application_tnc_payload" app:argType="co.mona.android.feature.card.api.data.model.CardApplicationTncPayload" />
+    </fragment>
+    <fragment android:label="CardApplicationNameOnCardFragment" android:name="co.mona.android.feature.card.application.nameoncard.ui.CardApplicationNameOnCardFragment" android:id="@id/fCardApplicationNameOnCardFragment">
+        <argument android:name="card_application_name_on_card_payload" app:argType="co.mona.android.feature.card.api.data.model.CardApplicationNameOnCardPayload" />
+    </fragment>
+</navigation>

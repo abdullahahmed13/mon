@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_sell_view_tab_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/tabLayout" android:background="@color/white100" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/buy_tab_label_color" android:gravity="center" android:id="@id/cryptoWalletTabTv" android:tag="binding_1" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/buy_tab_label_color" android:gravity="center" android:id="@id/cardWallerTabTv" android:tag="binding_2" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/buy_tab_label_color" android:gravity="center" android:id="@id/fiatTabTv" android:tag="binding_3" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="0.0dip" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

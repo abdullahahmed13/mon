@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_bottomsheet_popup_navigation_container_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/llTitleBar" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageButton android:layout_gravity="center" android:id="@id/ibBack" android:tag="binding_2" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="@dimen/spacing_normal" style="@style/Base.Widget.AppCompat.Button.Borderless" />
+        <ImageView android:layout_gravity="center" android:id="@id/titleIconImgView" android:tag="binding_3" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginEnd="@dimen/spacing_small" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="18.0dip" android:gravity="left" android:layout_gravity="center" android:id="@id/tvTitle" android:tag="binding_4" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_normal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_centerVertical="true" app:layout_goneMarginLeft="@dimen/spacing_normal" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rvToolbarIconBtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        <ImageButton android:layout_gravity="center" android:id="@id/ibClose" android:tag="binding_5" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:foreground="?selectableItemBackground" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ProgressBar android:layout_gravity="center" android:id="@id/loadingView" android:padding="@dimen/spacing_x_large" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <fragment android:name="androidx.navigation.fragment.NavHostFragment" android:id="@id/flNavHost" android:layout_width="fill_parent" android:layout_height="wrap_content" app:defaultNavHost="false" />
+    </FrameLayout>
+</LinearLayout>

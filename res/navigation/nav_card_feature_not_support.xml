@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_feature_not_support" app:startDestination="@id/cardFeatureNotSupportedFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="CardFeatureNotSupportedFragment" android:name="co.mona.android.feature.card_legacy.not_support.ui.CardFeatureNotSupportedFragment" android:id="@id/cardFeatureNotSupportedFragment">
+        <argument android:name="card_feature_not_support_payload" app:argType="co.mona.android.feature.card_legacy.not_support.model.CardFeatureNotSupportedPayload" />
+    </fragment>
+</navigation>

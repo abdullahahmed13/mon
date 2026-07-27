@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_travel_rule_deposit_transfer_0" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:id="@id/tvDate" android:paddingTop="@dimen/spacing_12dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textStart" android:paddingStart="@dimen/spacing_16dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:gravity="end" android:id="@id/tvAmount" android:paddingTop="@dimen/spacing_12dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/spacing_16dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:background="@color/colorDivider3" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvDate" />
+</androidx.constraintlayout.widget.ConstraintLayout>

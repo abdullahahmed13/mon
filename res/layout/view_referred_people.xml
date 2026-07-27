@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/view_referred_people_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/people1IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_ppl" />
+    <ImageView android:id="@id/people2IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toRightOf="@id/people1IV" app:layout_constraintRight_toLeftOf="@id/people3IV" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_ppl" />
+    <ImageView android:id="@id/people3IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toRightOf="@id/people2IV" app:layout_constraintRight_toLeftOf="@id/people4IV" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_ppl" />
+    <ImageView android:id="@id/people4IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toRightOf="@id/people3IV" app:layout_constraintRight_toLeftOf="@id/people5IV" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_ppl" />
+    <ImageView android:id="@id/people5IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toRightOf="@id/people4IV" app:layout_constraintRight_toLeftOf="@id/people6IV" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_ppl" />
+    <ImageView android:id="@id/people6IV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_referred_multi_ppl" />
+</androidx.constraintlayout.widget.ConstraintLayout>

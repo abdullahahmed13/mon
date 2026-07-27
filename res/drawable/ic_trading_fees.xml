@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dip" android:width="20.0dip" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h20v20h-20z" />
+        <path android:fillColor="@drawable/$ic_trading_fees__0" android:pathData="M7.608,1.75C10.617,1.75 13.058,4.2 13.058,7.2C13.058,10.2 10.608,12.65 7.608,12.65V14.317C11.533,14.317 14.725,11.125 14.725,7.2C14.725,3.275 11.533,0.083 7.608,0.083" />
+        <path android:fillColor="@drawable/$ic_trading_fees__1" android:pathData="M7.608,1.75C10.617,1.75 13.058,4.2 13.058,7.2C13.058,10.2 10.608,12.65 7.608,12.65V14.317C11.533,14.317 14.725,11.125 14.725,7.2C14.725,3.275 11.533,0.083 7.608,0.083" />
+        <path android:fillColor="@drawable/$ic_trading_fees__2" android:pathData="M12.392,17.9C9.583,17.9 7.292,15.608 7.292,12.8C7.292,9.992 9.575,7.7 12.392,7.7V6.142C8.717,6.142 5.733,9.125 5.733,12.8C5.733,16.475 8.717,19.458 12.392,19.458" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="#ff000000" android:pathData="M12.392,7.7C15.2,7.7 17.492,9.992 17.492,12.8C17.492,15.608 15.2,17.9 12.392,17.9V19.458C16.067,19.458 19.05,16.475 19.05,12.8C19.05,9.125 16.067,6.142 12.392,6.142" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="@drawable/$ic_trading_fees__3" android:pathData="M12.392,18.25C9.384,18.25 6.942,15.8 6.942,12.8C6.942,9.8 9.392,7.35 12.392,7.35V5.683C8.467,5.683 5.275,8.875 5.275,12.8C5.275,16.725 8.467,19.917 12.392,19.917" />
+        <path android:fillColor="#ffa3b2c2" android:pathData="M12.392,7.342C15.4,7.342 17.842,9.792 17.842,12.792C17.842,15.792 15.392,18.242 12.392,18.242V19.908C16.317,19.908 19.508,16.717 19.508,12.792C19.508,8.867 16.317,5.675 12.392,5.675" />
+        <path android:fillColor="@drawable/$ic_trading_fees__4" android:pathData="M12.392,18.25C9.384,18.25 6.942,15.8 6.942,12.8C6.942,9.8 9.392,7.35 12.392,7.35V5.683C8.467,5.683 5.275,8.875 5.275,12.8C5.275,16.725 8.467,19.917 12.392,19.917" />
+        <path android:fillColor="#ffffffff" android:pathData="M7.608,12.658C4.6,12.658 2.158,10.208 2.158,7.208C2.158,4.208 4.608,1.758 7.608,1.758V0.083C3.683,0.083 0.491,3.275 0.491,7.2C0.491,11.125 3.683,14.317 7.608,14.317" />
+        <path android:fillColor="@drawable/$ic_trading_fees__5" android:pathData="M12.392,7.342C15.4,7.342 17.842,9.792 17.842,12.792C17.842,15.792 15.392,18.242 12.392,18.242V19.908C16.317,19.908 19.508,16.717 19.508,12.792C19.508,8.867 16.317,5.675 12.392,5.675" />
+        <path android:fillColor="@drawable/$ic_trading_fees__6" android:pathData="M7.608,12.658C4.6,12.658 2.158,10.208 2.158,7.208C2.158,4.208 4.608,1.758 7.608,1.758V0.083C3.683,0.083 0.491,3.275 0.491,7.2C0.491,11.125 3.683,14.317 7.608,14.317" />
+        <path android:fillColor="@drawable/$ic_trading_fees__7" android:pathData="M12.392,7.342C15.4,7.342 17.842,9.792 17.842,12.792C17.842,15.792 15.392,18.242 12.392,18.242V19.908C16.317,19.908 19.508,16.717 19.508,12.792C19.508,8.867 16.317,5.675 12.392,5.675" />
+    </group>
+</vector>

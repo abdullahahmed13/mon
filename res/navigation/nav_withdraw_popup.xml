@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navWithdrawPopup" app:startDestination="@id/fWithdrawRequestContainerFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.withdrawal.ui.withdrawRequest.WithdrawRequestContainerFragment" android:id="@id/fWithdrawRequestContainerFragment">
+        <argument android:name="currency" app:argType="string" />
+        <action android:id="@id/actionToWithdrawFeeFragment" app:destination="@id/fWithdrawFeeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.withdrawal.ui.withdrawFee.WithdrawFeeFragment" android:id="@id/fWithdrawFeeFragment">
+        <argument android:name="withdrawal_fee" app:argType="string" />
+        <argument android:name="currency" app:argType="string" />
+    </fragment>
+</navigation>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarBlueColoredBackArrow" app:titleTextColor="@color/colorTextBlack" />
+    <TextView android:textColor="@color/colorGrey50" android:paddingTop="@dimen/margin_large" android:paddingBottom="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Enter Wallet Address" android:paddingHorizontal="@dimen/spacing_normal" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:theme="@style/App_EditTextStyle_Legacy" android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:textColorHint="@color/colorGrey30" android:id="@id/walletAddressEt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="Address" android:maxLines="5" android:layout_weight="1.0" android:inputType="textMultiLine" />
+        <ImageButton android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/qrScanBtn" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:onClick="scanQrCode" app:srcCompat="@drawable/ic_qr_code" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/colorGrey30" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Please verify the wallet address. We cannot refund an incorrect transfer." />
+    <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/withdrawBtn" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:text="Transfer" android:onClick="showConfirm" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+</LinearLayout>

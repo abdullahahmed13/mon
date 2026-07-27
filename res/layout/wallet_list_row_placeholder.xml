@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:filterTouchesWhenObscured="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/spacing_12dp"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <TextView android:textSize="16.0dip" android:textColor="@color/colorText" android:gravity="center" android:id="@id/currency_list_symbol" android:background="@drawable/round_corner_text_grey" android:layout_width="24.0dip" android:layout_height="24.0dip" android:text="" android:includeFontPadding="false" android:backgroundTint="@color/colorGrey30" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_weight="1.0">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_18" android:textColor="@color/colorGrey30" android:id="@id/currency_list_currency" android:background="@color/colorGrey30" android:layout_width="80.0dip" android:layout_height="wrap_content" android:includeFontPadding="false" app:layout_constraintBottom_toTopOf="@id/currency_exchange_rate" app:layout_constraintLeft_toRightOf="@id/currency_list_symbol" app:layout_constraintRight_toLeftOf="@id/currency_list_selected" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_size_14" android:background="@color/colorGrey30" android:layout_width="60.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_micro" android:text="" />
+        <TextView android:textSize="@dimen/font_size_14" android:background="@color/colorGrey30" android:layout_width="30.0dip" android:layout_height="wrap_content" android:layout_marginRight="48.0dip" android:text="" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="56.0dip" app:layout_constraintLeft_toLeftOf="@id/currency_list_currency" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/currency_exchange_rate" />
+</LinearLayout>

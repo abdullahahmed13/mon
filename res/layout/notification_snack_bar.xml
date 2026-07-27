@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/notificationSnackBarLayout" android:background="@drawable/above_shadow" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/top_shadow" android:layout_width="wrap_content" android:layout_height="2.0dip" />
+    <LinearLayout android:orientation="horizontal" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/notificationIcon" android:layout_width="24.0dip" android:layout_height="24.0dip" app:srcCompat="@drawable/ic_success" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/colorText" android:gravity="center" android:id="@id/receiveNumberTv" android:background="@drawable/round_corner_text_green_2" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_normal" android:text="1" android:includeFontPadding="false" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/colorTextBlack" android:id="@id/notificationDescriptionTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_weight="1.0" />
+        <Button android:textSize="14.0dip" android:textColor="@color/colorPrimaryBlue" android:id="@id/notificationActionButton" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Open" />
+    </LinearLayout>
+</LinearLayout>

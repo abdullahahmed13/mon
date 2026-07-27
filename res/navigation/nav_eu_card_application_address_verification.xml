@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_eu_card_application" app:startDestination="@id/fEuCardApplicationProofOfAddress"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardProofOfAddressFragment" android:id="@id/fEuCardApplicationProofOfAddress">
+        <action android:id="@id/actionToEuCardApplicationEuCardInfo" app:destination="@id/fEuCardApplicationEuCardInfo" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/startEuCardApplicationScanAddressProof" app:destination="@id/fEuCardApplicationScanAddressProof" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fEuCardApplicationProofOfAddress" app:popUpToInclusive="true" />
+        <action android:id="@id/startEuCardApplicationAddressForm" app:destination="@id/fEuCardApplicationAddressForm" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fEuCardApplicationProofOfAddress" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardInfoFragment" android:id="@id/fEuCardApplicationEuCardInfo">
+        <action android:id="@id/actionToEuCardApplicationSelectCountry" app:destination="@id/fEuCardApplicationSelectCountryOfResidence" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionTofEuCardReadyToShip" app:destination="@id/fEuCardApplicationSelectCountryOfResidence" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardSelectCountryOfResidenceFragment" android:id="@id/fEuCardApplicationSelectCountryOfResidence">
+        <action android:id="@id/actionTofEuCardApplicationAddressForm" app:destination="@id/fEuCardApplicationAddressForm" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionTofEuCardApplicationCountryNotAvailableFragment" app:destination="@id/fEuCardApplicationCountryNotAvailable" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardAddressInputFormFragment" android:id="@id/fEuCardApplicationAddressForm">
+        <action android:id="@id/actionToEuCardApplicationAddressVerified" app:destination="@id/fEuCardApplicationAddressVerified" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToEuCardApplicationAddressReSubmit" app:destination="@id/fEuCardApplicationAddressReSubmit" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToEuCardApplicationAddressPendingReSubmit" app:destination="@id/fEuCardApplicationAddressPendingReSubmit" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToEuCardApplicationScanAddressProof" app:destination="@id/fEuCardApplicationScanAddressProof" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToEuCardApplicationAddressSubmitting" app:destination="@id/fEuCardApplicationAddressSubmitting" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationAddressVerifiedFragment" android:id="@id/fEuCardApplicationAddressVerified" />
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationVerificationPendingFragment" android:id="@id/fEuCardApplicationVerificationPending" />
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationCountryNotAvailableFragment" android:id="@id/fEuCardApplicationCountryNotAvailable" />
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationScanAddressProofFragment" android:id="@id/fEuCardApplicationScanAddressProof" />
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationAddressIncompleteFragment" android:id="@id/fEuCardApplicationAddressPendingReSubmit">
+        <action android:id="@id/action_fEuCardApplicationAddressPendingReSubmit_to_fEuCardApplicationScanAddressProof" app:destination="@id/fEuCardApplicationScanAddressProof" app:popUpTo="@id/fEuCardApplicationScanAddressProof" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationAddressIncompleteFragment" android:id="@id/fEuCardApplicationAddressReSubmit">
+        <action android:id="@id/action_fEuCardApplicationAddressReSubmit_to_fEuCardApplicationAddressForm" app:destination="@id/fEuCardApplicationAddressForm" app:popUpTo="@id/fEuCardApplicationAddressForm" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardApplicationAddressSubmittingFragment" android:id="@id/fEuCardApplicationAddressSubmitting" />
+</navigation>

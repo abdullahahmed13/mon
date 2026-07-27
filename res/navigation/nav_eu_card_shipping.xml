@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_eu_card_shipping.xml" app:startDestination="@id/fShippingConfirm"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.eushipping.ui.EuCardShippingAddressConfirmationFragment" android:id="@id/fShippingConfirm">
+        <action android:id="@id/action_fShippingConfirm_to_euSelectShippingCountryFragment" app:destination="@id/euSelectShippingCountryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.eushipping.ui.EuCardShippingAddressEditFragment" android:id="@id/fShippingEdit">
+        <action android:id="@id/action_fShippingEdit_to_fShippingConfirm" app:destination="@id/fShippingConfirm" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/nav_eu_card_shipping" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.eushipping.ui.EuCardSelectShippingCountryFragment" android:id="@id/euSelectShippingCountryFragment">
+        <action android:id="@id/action_euSelectShippingCountryFragment_to_fShippingEdit" app:destination="@id/fShippingEdit" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+</navigation>

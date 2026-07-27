@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_fiat_wallet_tnc_container_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/llTitleBar" android:background="@color/content_primary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivBack" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_margin="@dimen/spacing_normal" android:tint="@color/content_contrast_primary" app:srcCompat="@drawable/arrow_backward" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="18.0dip" android:textColor="@color/content_contrast_primary" android:gravity="center" android:layout_gravity="center" android:id="@id/tvTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" android:layout_marginEnd="@dimen/spacing_56dp" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fcvTnc" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

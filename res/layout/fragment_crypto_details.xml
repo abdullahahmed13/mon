@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_details_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/spendRateLayout" android:background="@drawable/round_corner_outline_text_grey" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/spendRateCurrencySymbolTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/spendRateCurrencyAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/spendRateCurrencyCodeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/fiatAmountLayout" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro">
+        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/fiatCurrencySymbolTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/fiatCurrencyAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_marginRight="@dimen/spacing_micro" />
+        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/fiatCurrencyCodeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_gravity="center" android:id="@id/payToStoreTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

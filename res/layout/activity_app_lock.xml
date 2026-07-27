@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:tag="layout/activity_app_lock_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:tag="binding_2" android:background="@color/colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" app:titleTextColor="@color/colorText" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ivAppLock" android:tag="binding_4" android:layout_width="@dimen/spacing_xxx_large" android:layout_height="@dimen/spacing_xxx_large" android:layout_marginTop="@dimen/spacing_xx_large" />
+            <TextView android:textSize="@dimen/font_size_16" android:id="@id/tvAppLockedTitle" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" />
+            <TextView android:textSize="@dimen/font_size_14" android:gravity="center" android:id="@id/appLockSubCaption" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:lineSpacingExtra="8.0dip" android:layout_marginHorizontal="@dimen/spacing_56" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

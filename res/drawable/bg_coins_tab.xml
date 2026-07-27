@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/spacing_nano" android:insetRight="@dimen/spacing_nano"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/colorPrimaryBlue" />
+        <corners android:radius="@dimen/corner_radius_s" />
+    </shape>
+</inset>

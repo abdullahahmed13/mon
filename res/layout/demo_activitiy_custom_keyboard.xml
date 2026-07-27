@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/demo_activitiy_custom_keyboard_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditText android:textColor="@color/white" android:id="@id/demoEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:hint="demo edit text" app:layout_constraintTop_toTopOf="parent" style="@style/UnderlineEditTextStyle" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/bottomLayout" app:layout_constraintTop_toBottomOf="@id/demoEditText">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <Button android:id="@id/justKeyboardBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="just keboard" />
+            <Button android:id="@id/clearAndDoneBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear and Done" />
+            <Button android:id="@id/clearAndBtcAndCurrencyBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear and btc and currency" />
+            <Button android:id="@id/clearAndCurrencyBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear And Currency" />
+            <Button android:id="@id/showKeyboardBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Show Keyboard" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <androidx.appcompat.widget.SwitchCompat android:textColor="@color/white" android:id="@id/overrideActionSwitch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Override Action" />
+            <androidx.appcompat.widget.SwitchCompat android:textColor="@color/white" android:id="@id/toggleMoneyWatcherSwitch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Money Watcher" />
+            <Button android:id="@id/bindViewBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bind View" />
+            <Button android:id="@id/unbindBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Unbind" />
+            <Button android:id="@id/multiEditTextTestBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Multi Edit Text" />
+            <androidx.appcompat.widget.SwitchCompat android:textColor="@color/white" android:id="@id/backCloseKeyboardSwitch" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="back close keyboard" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/bottomLayout" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <include layout="@layout/view_custom_keyboard" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

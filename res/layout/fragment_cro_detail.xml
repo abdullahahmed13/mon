@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_cro_detail_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="top" android:id="@id/currencyNameTv" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="40.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="right|top" android:id="@id/cryptoAmountTv" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white50" android:gravity="right|top" android:id="@id/fiatAmountTv" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/croAirdropLayout" android:tag="binding_4" android:background="@drawable/home_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small">
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="40.0">
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="center_vertical" android:id="@id/lockedNameTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lockedRemindLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/lockIv" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_mco_locked" />
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white50" android:id="@id/lockedPeriodTv" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="right|center" android:id="@id/lockedAmountTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_nano" android:text="@string/keyboard_button_empty" android:layout_weight="30.0" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white50" android:gravity="right|center" android:id="@id/lockedFiatAmountTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_nano" android:text="@string/keyboard_button_empty" android:layout_weight="30.0" />
+        </LinearLayout>
+        <View android:background="@drawable/divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_normal" />
+        <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_12">
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50" android:id="@id/croDetailHereTv" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="@dimen/spacing_normal" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/airdropToExchangeWalletLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50" android:id="@id/croAirdropUnlockedTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cro_airdrop_unlocked" android:layout_weight="1.0" />
+                <Button android:id="@id/exchangeWalletBtn" android:tag="binding_6" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" style="@style/ButtonPrimaryDarkStyle" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/airdropToExchangeWebLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50" android:id="@id/croAirdropRedeemTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cro_airdrop_redeem" android:layout_weight="1.0" />
+                <Button android:id="@id/exchangeWebBtn" android:tag="binding_7" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" style="@style/ButtonPrimaryDarkStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/cardLockedRowLayout" android:tag="binding_8" android:background="@drawable/home_card_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small">
+        <include android:id="@id/viewWalletCardReservationLock" layout="@layout/view_wallet_card_reservation_lock" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llUnbonding" android:tag="binding_9" android:background="@drawable/home_card_bg" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="top" android:id="@id/tvUnbondingTitle" android:tag="binding_10" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="40.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="right|top" android:id="@id/tvUnbondingCryptoAmount" android:tag="binding_11" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white50" android:gravity="right|top" android:id="@id/tvUnbondingFiatAmount" android:tag="binding_12" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+    </LinearLayout>
+    <FrameLayout android:tag="binding_13" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/spacing_small">
+        <include layout="@layout/layout_target_price_wallet_break_down" />
+    </FrameLayout>
+    <FrameLayout android:tag="binding_14" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/viewSignUpBonus" layout="@layout/view_wallet_sign_up_bonus" />
+    </FrameLayout>
+</LinearLayout>

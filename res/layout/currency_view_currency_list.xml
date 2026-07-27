@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/currency_view_currency_list_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/flSearchBar" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <include android:id="@id/includeSearch" layout="@layout/currency_row_drawer_currency_search" />
+    </FrameLayout>
+    <ProgressBar android:id="@id/pbLoading" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/rvCurrencyList" app:layout_constraintLeft_toLeftOf="@id/rvCurrencyList" app:layout_constraintRight_toRightOf="@id/rvCurrencyList" app:layout_constraintTop_toTopOf="@id/rvCurrencyList" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvCurrencyList" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/flSearchBar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

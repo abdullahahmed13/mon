@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/layout_target_price_wallet_break_down_0" android:background="@drawable/home_card_bg" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="top" android:id="@id/currencyNameTv" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="40.0" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="right|top" android:id="@id/cryptoAmountTv" android:tag="binding_2" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white50" android:gravity="right|top" android:id="@id/fiatAmountTv" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_nano" android:layout_weight="30.0" />
+</LinearLayout>

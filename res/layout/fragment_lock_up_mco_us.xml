@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lockUpMcoColumn" android:background="@drawable/overview_dialog_background" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_micro" android:layout_marginRight="@dimen/spacing_small" android:layout_marginBottom="@dimen/spacing_micro" android:foreground="?selectableItemBackground">
+        <fragment android:name="co.mona.android.componentFragment.HalfCardFragment" android:id="@id/halfCardFragment" android:layout_width="139.0dip" android:layout_height="124.0dip" android:layout_marginTop="@dimen/margin_large" android:layout_marginBottom="@dimen/margin_large" />
+        <LinearLayout android:gravity="left" android:orientation="vertical" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorText" android:gravity="left" android:id="@id/lockUpMcoColumnTitleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/us_card_account_label_get_your_metal_mco" android:lineSpacingExtra="6.0sp" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/mainBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:text="@string/apply_now" android:lineSpacingExtra="8.0sp" android:filterTouchesWhenObscured="true" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

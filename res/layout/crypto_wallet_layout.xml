@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/cryptoWalletAddressLayout" android:background="@color/colorFormBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ProgressBar android:id="@id/progressBar" android:padding="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:progressTint="@color/colorPrimaryBlue" />
+            <ImageView android:layout_gravity="center" android:id="@id/cryptoQrCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <TextView android:textSize="16.0dip" android:textColor="@color/colorTextBlack" android:id="@id/cryptoAddressTv" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginBottom="@dimen/spacing_normal" />
+        <View android:background="@drawable/light_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_micro" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/buttonsLayout" android:background="@color/colorText" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+            <Button android:textColor="@color/colorPrimaryBlue" android:id="@id/shareAddressBtn" android:background="@drawable/round_corner_button_primary_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" android:text="Share" android:layout_weight="0.2" style="@style/ButtonPrimaryStyle" />
+            <Button android:id="@id/copyAddressBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Copy Wallet Address" android:layout_weight="0.8" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

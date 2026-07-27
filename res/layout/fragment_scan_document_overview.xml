@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_scan_document_overview_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_28" android:textColor="@color/colorText" android:id="@id/tvScanDocHeader" android:tag="binding_1" android:paddingLeft="@dimen/spacing_16dp" android:paddingRight="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_55dp" android:lineSpacingExtra="@dimen/spacing_12dp" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:id="@id/tvScanDocDescription" android:tag="binding_2" android:paddingLeft="@dimen/spacing_16dp" android:paddingRight="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:lineSpacingExtra="@dimen/spacing_6dp" />
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/lock_up_color" android:id="@id/tvScanDocSection" android:tag="binding_3" android:paddingLeft="@dimen/spacing_16dp" android:paddingRight="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp" android:alpha="0.5" android:letterSpacing="0.08" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp">
+        <ImageView android:id="@id/ivDoc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_doc" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_18" android:textColor="@color/white100" android:id="@id/tvDocTitle" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_8dp" android:layout_marginStart="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <Button android:id="@id/btnScanDocument" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

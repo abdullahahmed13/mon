@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/fragment_buy_fee_confirm_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/llBuyFeeConfirmContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.compose.ui.platform.ComposeView android:id="@id/cvTradingWarning" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorGrey30" android:id="@id/topDescTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" />
+        <View android:id="@id/dividerTop" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:orientation="vertical" android:id="@id/llConfirmBoxContainer" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <CheckBox android:theme="@style/CheckBoxTheme.Light" android:textSize="@dimen/font_size_16" android:id="@id/confirmCheckbox" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" />
+        </LinearLayout>
+        <View android:id="@id/dividerBottom" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <View android:background="@drawable/light_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_small" android:layout_marginTop="@dimen/spacing_normal" />
+        <LinearLayout android:orientation="vertical" android:id="@id/llButtonContainer" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/continueBtn" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

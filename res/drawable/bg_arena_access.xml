@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="200.0dip" android:width="351.0dip" android:viewportWidth="351.0" android:viewportHeight="200.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ff1e1e1e" android:pathData="M0,0h351v200h-351z" />
+    <group>
+        <clip-path android:pathData="M-12,-1696h375v2523h-375z" />
+        <path android:fillColor="#ff0b1426" android:pathData="M-12,-1696h375v2523h-375z" />
+        <path android:fillColor="#ff151d32" android:pathData="M8,0L343,0A8,8 0,0 1,351 8L351,192A8,8 0,0 1,343 200L8,200A8,8 0,0 1,0 192L0,8A8,8 0,0 1,8 0z" android:fillAlpha="0.4" />
+        <path android:fillColor="#00000000" android:pathData="M8,0.75L343,0.75A7.25,7.25 0,0 1,350.25 8L350.25,192A7.25,7.25 0,0 1,343 199.25L8,199.25A7.25,7.25 0,0 1,0.75 192L0.75,8A7.25,7.25 0,0 1,8 0.75z" android:strokeColor="@drawable/$bg_arena_access__0" android:strokeWidth="1.5" />
+    </group>
+</vector>

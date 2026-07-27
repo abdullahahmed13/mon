@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="@drawable/$ic_stake_and_earn_colorful__0" android:pathData="M11.177,0.292L1.992,5.71C1.687,5.89 1.5,6.217 1.5,6.571V17.27C1.5,17.62 1.683,17.944 1.982,18.125L11.167,23.693C11.479,23.882 11.869,23.887 12.185,23.704L21.854,18.122C22.164,17.943 22.354,17.613 22.354,17.256V6.585C22.354,6.224 22.159,5.89 21.844,5.713L12.175,0.282C11.864,0.107 11.484,0.111 11.177,0.292Z" />
+        <path android:fillColor="@drawable/$ic_stake_and_earn_colorful__1" android:pathData="M11.381,5.969L7.241,8.459C6.94,8.64 6.756,8.965 6.756,9.316V14.274C6.756,14.62 6.935,14.942 7.23,15.124L11.37,17.683C11.686,17.878 12.084,17.882 12.403,17.694L16.775,15.121C17.08,14.941 17.268,14.614 17.268,14.259V9.33C17.268,8.971 17.076,8.64 16.765,8.462L12.393,5.959C12.078,5.778 11.691,5.783 11.381,5.969Z" />
+        <path android:fillColor="@drawable/$ic_stake_and_earn_colorful__2" android:pathData="M11.842,12L7.053,14.668C6.92,14.742 6.756,14.646 6.756,14.493V8.781C6.756,8.71 6.793,8.645 6.854,8.609L11.842,5.667L17.164,8.61C17.228,8.645 17.268,8.712 17.268,8.785V14.503C17.268,14.654 17.108,14.75 16.975,14.681L11.842,12Z" />
+    </group>
+</vector>

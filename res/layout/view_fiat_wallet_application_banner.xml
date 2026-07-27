@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/llFiatWalletBanner" android:tag="layout/view_fiat_wallet_application_banner_0" android:background="@drawable/home_card_bg" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_8dp" android:layout_marginVertical="@dimen/spacing_16dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/spacing_16dp">
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Bold" android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:id="@id/tvTitle" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_4dp" />
+        <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:id="@id/tvDescription" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_8dp" android:lineSpacingExtra="@dimen/spacing_4dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorPrimaryBlue" android:id="@id/tvContinue" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_4dp" />
+    </LinearLayout>
+    <ImageView android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" app:srcCompat="@drawable/ic_fiat_wallet_application_banner" />
+</LinearLayout>

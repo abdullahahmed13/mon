@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_trading_campaign_opt_in" app:startDestination="@id/emptyFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="emptyFragment" android:name="co.mona.android.features.trading_campaign.ui.detail.entry.CampaignDetailEntryLayoutFragment" android:id="@id/emptyFragment">
+        <action android:id="@id/action_emptyFragment_to_detailsNativeFragment" app:destination="@id/detailsNativeFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_emptyFragment_to_detailsWebviewFragment" app:destination="@id/detailsWebviewFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.trading_campaign.ui.optin.OptInDetailFragment" android:id="@id/detailsWebviewFragment">
+        <action android:id="@id/showTsAndCs" app:destination="@id/fTsAndCs" />
+        <argument android:name="optInDetailArgs" app:argType="co.mona.android.features.trading_campaign.data.model.uio.OptInDetailArgs" app:nullable="false" />
+    </fragment>
+    <dialog android:name="co.mona.android.features.trading_campaign.ui.tnc.OptInTncFragment" android:id="@id/fTsAndCs" />
+    <fragment android:label="CampaignDetailsFragment" android:name="co.mona.android.features.trading_campaign.ui.detail.CampaignDetailsFragment" android:id="@id/detailsNativeFragment">
+        <argument android:name="optInDetailArgs" app:argType="co.mona.android.features.trading_campaign.data.model.uio.OptInDetailArgs" />
+    </fragment>
+</navigation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_au_address_verification" app:startDestination="@id/fAuFiatIdentityVerification"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.viban.aud.setup.address.AuAddressNavRoutingFragment" android:id="@id/fAustraliaNavRouting">
+        <action android:id="@id/actionFiatIdentityVerification" app:destination="@id/fAuFiatIdentityVerification" app:popUpTo="@id/nav_au_address_verification" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToAuAddressProof" app:destination="@id/fAuAddressProof" app:popUpTo="@id/nav_au_address_verification" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToAuAddressForm" app:destination="@id/fAuAddressForm" app:popUpTo="@id/nav_au_address_verification" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.aud.setup.AuIdentityVerificationStepsFragment" android:id="@id/fAuFiatIdentityVerification">
+        <action android:id="@id/actionToAddressForm" app:destination="@id/fAuAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/fAuFiatIdentityVerification" />
+        <action android:id="@id/actionToNzAddressForm" app:destination="@id/fAuNzAddressForm" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/fAuFiatIdentityVerification" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.aud.setup.addressForm.AuAddressFormFragment" android:id="@id/fAuAddressForm">
+        <action android:id="@id/actionAddressFormToSubmitAddressProof" app:destination="@id/fAuAddressProof" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/actionAddressFormToSelectCountry" app:destination="@id/fAuSelectCountry" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.aud.setup.addressForm.AuNzAddressFormFragment" android:id="@id/fAuNzAddressForm">
+        <action android:id="@id/actionAddressFormToSubmitAddressProof" app:destination="@id/fAuAddressProof" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.aud.setup.addressProof.AuAddressProofIntroFragment" android:id="@id/fAuAddressProof" />
+    <fragment android:name="co.mona.android.viban.aud.setup.addressForm.AuSelectCountryFragment" android:id="@id/fAuSelectCountry" />
+</navigation>

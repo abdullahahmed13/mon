@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/cs_background_dim" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/cs_progress_indicator" android:padding="@dimen/cs_progress_dialog_padding" android:layout_width="@dimen/cs_progress_dialog_size" android:layout_height="@dimen/cs_progress_dialog_size" android:layout_marginBottom="@dimen/cs_progress_dialog_bottom_margin" android:contentDescription="@string/cs_progress_indicator_description" style="@style/Callsign.ProgressBar" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/progress_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/background_surface_secondary" android:paddingLeft="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/list_item_vertical_padding">
+        <TextView android:textColor="@color/content_primary" android:id="@id/sort_coin_by_option" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:includeFontPadding="false" android:layout_weight="1.0" app:layout_constraintBottom_toTopOf="@id/currency_exchange_rate" app:layout_constraintLeft_toRightOf="@id/currency_list_symbol" app:layout_constraintRight_toLeftOf="@id/currency_list_selected" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/BodyMedium" />
+        <ImageView android:id="@id/option_selected" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_check_success_24dp" app:tint="@color/content_active" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/border_surface_default" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintTop_toBottomOf="@id/currency_exchange_rate" />
+</LinearLayout>

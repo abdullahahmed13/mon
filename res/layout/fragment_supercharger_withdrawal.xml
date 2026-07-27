@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_supercharger_withdrawal_0" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/cryptoBuyScrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@color/border_surface_default" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:orientation="horizontal" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_12dp">
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="?cdcContentSecondary" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/font_size_14" android:textColor="?cdcContentSecondary" android:gravity="right" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View android:background="@color/border_surface_default" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <FrameLayout android:id="@id/inputFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" android:minHeight="50.0dip" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="?cdcContentSecondary" android:gravity="center" android:id="@id/tvSuperChargerDesc" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_32dp" android:lineSpacingExtra="@dimen/spacing_micro" />
+            <FrameLayout android:id="@id/walletListFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:tag="binding_4" android:background="?cdcBackgroundSurfaceSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+        <include layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/x_dialog_background" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_24dp" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:gravity="center" android:id="@id/a" android:layout_width="80.0dip" android:layout_height="80.0dip" android:scaleType="fitCenter" app:srcCompat="@drawable/ic_error" />
+    <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorTextBlack" android:gravity="center" android:layout_gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:lineSpacingExtra="4.0dip" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey80" android:gravity="center" android:layout_gravity="center" android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:lineSpacingExtra="4.0dip" />
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clContainer" android:tag="layout/fragment_enter_passcode_0" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/content_primary" android:gravity="center" android:id="@id/mainCaptionTextView" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="@dimen/spacing_24dp" app:layout_constraintEnd_toEndOf="@id/passcodeDotContainer" app:layout_constraintStart_toStartOf="@id/passcodeDotContainer" app:layout_constraintTop_toTopOf="parent" style="@style/Heading1" />
+    <TextView android:textColor="@color/content_secondary" android:gravity="center" android:id="@id/forgotPasswordTextView" android:tag="binding_2" android:paddingTop="@dimen/spacing_24dp" android:paddingBottom="@dimen/spacing_20dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/mainCaptionTextView" style="@style/SubtitleEmphasis" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/passcodeDotContainer" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layoutDirection="ltr" android:paddingHorizontal="@dimen/spacing_normal" app:layout_constraintBottom_toTopOf="@id/keyboardView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/subCaptionTextView">
+        <View android:id="@id/passcodeDot0" android:tag="binding_4" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+        <Space android:layout_width="18.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/passcodeDot1" android:tag="binding_5" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+        <Space android:layout_width="18.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/passcodeDot2" android:tag="binding_6" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+        <Space android:layout_width="18.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/passcodeDot3" android:tag="binding_7" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+        <Space android:layout_width="18.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/passcodeDot4" android:tag="binding_8" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+        <Space android:layout_width="18.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/passcodeDot5" android:tag="binding_9" android:layout_width="@dimen/passcode_dot_size" android:layout_height="@dimen/passcode_dot_size" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/subCaptionTextView" android:tag="binding_10" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:layout_constraintLeft_toLeftOf="@id/passcodeDotContainer" app:layout_constraintRight_toRightOf="@id/passcodeDotContainer" app:layout_constraintTop_toBottomOf="@id/forgotPasswordTextView" style="@style/SubtitleParagraph" />
+    <include android:id="@id/keyboardView" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" layout="@layout/view_large_custom_keyboard" />
+</androidx.constraintlayout.widget.ConstraintLayout>

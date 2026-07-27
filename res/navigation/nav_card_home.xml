@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_home_card_tab" app:startDestination="@id/fCardNavRouting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="HomeCardTabNavRoutingFragment" android:name="co.mona.android.feature.card_legacy.homeCardTabNavRouting.HomeCardTabNavRoutingFragment" android:id="@id/fCardNavRouting">
+        <action android:id="@id/actionToSgCardApplication" app:destination="@id/fSgCardFlow" app:popUpTo="@id/fCardNavRouting" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToEuCardApplication" app:destination="@id/nav_graph_eu_card_application_flow" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCaApplication" app:destination="@id/nav_graph_ca_card_application_flow" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardV2" app:destination="@id/nav_card_v2_flow" app:popUpToInclusive="true">
+            <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+        </action>
+        <action android:id="@id/actionToCardApplicationLanding" app:destination="@id/fCardApplicationPreview" app:popUpToInclusive="true">
+            <argument android:name="card_application_landing_payload" app:argType="co.mona.android.feature.card.api.data.model.CardApplicationLandingPayload" />
+        </action>
+        <action android:id="@id/actionToMultiCardHome" app:destination="@id/fMultiCardHome" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.application.landing.ui.CardApplicationLandingFragment" android:id="@id/fCardApplicationPreview">
+        <action android:id="@id/actionToSgCardApplication" app:destination="@id/fSgCardFlow" app:popUpTo="@id/fCardNavRouting" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToEuCardApplication" app:destination="@id/nav_graph_eu_card_application_flow" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCaApplication" app:destination="@id/nav_graph_ca_card_application_flow" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardV2" app:destination="@id/nav_card_v2_flow" app:popUpToInclusive="true" />
+    </fragment>
+    <action android:id="@id/actionToCardFeatureNotSupported" app:destination="@id/nav_card_feature_not_support" app:popUpToInclusive="true">
+        <argument android:name="card_feature_not_support_payload" app:argType="co.mona.android.feature.card_legacy.not_support.model.CardFeatureNotSupportedPayload" />
+    </action>
+    <fragment android:name="co.mona.android.feature.card_legacy.regCard.HomeCardFragment" android:id="@id/fSgCardFlow" />
+    <include app:graph="@navigation/nav_card_eu_application_flow" />
+    <include app:graph="@navigation/nav_card_ca_application_flow" />
+    <include app:graph="@navigation/nav_card_v2_flow" />
+    <include app:graph="@navigation/nav_card_feature_not_support" />
+</navigation>

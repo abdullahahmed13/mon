@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/cameraViewFragmentLayout" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/camera_mask_overlay" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:theme="@style/ToolbarColoredBackArrow" />
+    <co.mona.android.camera.view.CameraOverlayMaskedView android:id="@id/maskView" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar" app:maskHoleDrawable="@drawable/manual_kyc_selfie_mask" app:topMaskSpace="@dimen/spacing_normal">
+        <include android:id="@id/subContentView" layout="@layout/view_jumio_capture_kyc_document_sub_content" />
+    </co.mona.android.camera.view.CameraOverlayMaskedView>
+</androidx.constraintlayout.widget.ConstraintLayout>

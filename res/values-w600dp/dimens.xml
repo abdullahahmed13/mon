@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="home_crypto_news_item_width">296.0dip</dimen>
+    <dimen name="home_quick_action_margin">100.0dip</dimen>
+    <item type="dimen" name="super_menu_card_height_size">@dimen/spacing_112dp</item>
+    <item type="dimen" name="super_menu_index_size">@dimen/spacing_24dp</item>
+    <item type="dimen" name="super_menu_name_text_size">@dimen/font_size_14</item>
+    <item type="dimen" name="top_up_image_ratio">2.0</item>
+</resources>

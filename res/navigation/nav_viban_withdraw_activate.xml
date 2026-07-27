@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navVibanWithdrawActivate" app:startDestination="@id/fVibanWithdrawActivateInfo"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_viban_withdraw_activate" android:name="co.mona.android.viban.withdraw.activatePopup.VibanWithdrawActivateInfoFragment" android:id="@id/fVibanWithdrawActivateInfo">
+        <action android:id="@id/actionToSetupIban" app:destination="@id/fEurIbanTC" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToSetupSwift" app:destination="@id/navGraphVibanSetupNewCurrencySwift" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToSwiftInfo" app:destination="@id/fSwiftInfo" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="fragment_viban_create_agree" android:name="co.mona.android.viban.iban.IbanCreateAgreeFragment" android:id="@id/fEurIbanTC" />
+    <fragment android:label="fragment_viban_swift_info" android:name="co.mona.android.viban.swift.SwiftBankInfoContentFragment" android:id="@id/fSwiftInfo" />
+    <include app:graph="@navigation/nav_graph_viban_setup_new_currency_swift" />
+</navigation>

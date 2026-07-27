@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:autoMirrored="true" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffffff" android:pathData="M 6.5,4.5 H 9.5 C 10.5972,4.5,11.5,5.4028,11.5,6.5 V 9.5 C 11.5,10.5972,10.5972,11.5,9.5,11.5 H 6.5 C 5.4028,11.5,4.5,10.5972,4.5,9.5 V 6.5 C 4.5,5.4028,5.4028,4.5,6.5,4.5 Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M 14.5,4.5 H 17.5 C 18.5972,4.5,19.5,5.4028,19.5,6.5 V 9.5 C 19.5,10.5972,18.5972,11.5,17.5,11.5 H 14.5 C 13.4028,11.5,12.5,10.5972,12.5,9.5 V 6.5 C 12.5,5.4028,13.4028,4.5,14.5,4.5 Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M 6.5,12.5 H 9.5 C 10.5972,12.5,11.5,13.4028,11.5,14.5 V 17.5 C 11.5,18.5972,10.5972,19.5,9.5,19.5 H 6.5 C 5.4028,19.5,4.5,18.5972,4.5,17.5 V 14.5 C 4.5,13.4028,5.4028,12.5,6.5,12.5 Z" />
+    <path android:fillColor="#ffffffff" android:pathData="M 14.5,12.5 H 17.5 C 18.5972,12.5,19.5,13.4028,19.5,14.5 V 17.5 C 19.5,18.5972,18.5972,19.5,17.5,19.5 H 14.5 C 13.4028,19.5,12.5,18.5972,12.5,17.5 V 14.5 C 12.5,13.4028,13.4028,12.5,14.5,12.5 Z" />
+</vector>

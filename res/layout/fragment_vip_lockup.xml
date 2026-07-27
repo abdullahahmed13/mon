@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/fragment_vip_lockup_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/loadingLayout" android:background="@drawable/background_gradient" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ProgressBar android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/contentLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/topLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/appbar">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_28" android:textColor="@color/colorText" android:gravity="center" android:id="@id/cardNameTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Ruby Steel" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lockAmountLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_12dp">
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:gravity="center" android:id="@id/getting_card_confirm_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="@string/card_view_details" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/cardImageView" android:tag="binding_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_32dp" android:layout_marginTop="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_32dp" android:src="@mipmap/ruby_steel_au_2021" android:scaleType="fitCenter" android:adjustViewBounds="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/topLayout" app:layout_constraintWidth_max="@dimen/width_max_card_image_size" />
+        <androidx.core.widget.NestedScrollView android:background="@color/colorFormBackground" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="80.0dip" android:fillViewport="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/cardImageView">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/upgradeCardVipDetailsLayout" android:paddingBottom="@dimen/spacing_micro" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/lockContentLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey30" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal" android:text="@string/lockup_upgrade_message" android:lineSpacingExtra="4.0dip" />
+                        <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/locked_up" android:layout_weight="1.0" />
+                            <TextView android:textSize="@dimen/font_size_16" android:id="@id/lockedUpAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="500 MCO" />
+                        </LinearLayout>
+                        <View android:layout_gravity="bottom" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sg_card_stake_mco_label_holding_period" android:layout_weight="1.0" />
+                            <TextView android:textSize="@dimen/font_size_16" android:id="@id/periodLeftTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4mo, 12d Left" />
+                        </LinearLayout>
+                        <View android:layout_gravity="bottom" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:minHeight="@dimen/spacing_32dp" android:layout_weight="1.0" />
+                <fragment android:name="co.mona.android.feature.card_legacy.component.CardBottomLicenseTncFragment" android:id="@id/usCardBottomLicenseTncFragment" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

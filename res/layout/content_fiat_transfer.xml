@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:tag="layout/content_fiat_transfer_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/getContactLayout" android:padding="@dimen/spacing_normal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="72.0dip" android:layout_height="72.0dip" app:srcCompat="@drawable/ic_transfer_phone_contact" />
+            <TextView android:textSize="24.0dip" android:textColor="@color/colorTextBlack" android:gravity="center" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" />
+            <TextView android:textSize="16.0dip" android:gravity="center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_large" android:lineSpacingExtra="4.0dip" />
+        </LinearLayout>
+        <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:onClick="getContact" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/contactContainer" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/contactLayout" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0"
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/contactsView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" />
+                <ProgressBar android:id="@id/contactProgressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/contactEmptyView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <ImageView android:layout_width="80.0dip" android:layout_height="80.0dip" app:srcCompat="@drawable/ic_contact_empty" />
+                    <TextView android:textSize="@dimen/font_size_28" android:textColor="@color/colorTextBlack" android:gravity="center" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <TextView android:gravity="center" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="16.0dip" android:gravity="center" android:id="@id/noResultTv" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_large" />
+    </LinearLayout>
+</LinearLayout>

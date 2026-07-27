@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.mona.android.core.ui.view.CenteredTitleToolbar android:id="@id/toolbar" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:elevation="0.0dip" app:layout_constraintTop_toTopOf="parent" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" app:titleTextColor="@color/colorText">
+        <ImageView android:layout_gravity="end" android:id="@id/questionBtn" android:focusable="true" android:clickable="true" android:layout_width="@dimen/spacing_28dp" android:layout_height="@dimen/spacing_28dp" android:layout_marginRight="@dimen/spacing_20" android:foreground="?selectableItemBackground" android:scaleType="centerCrop" android:onClick="onInfoClick" app:srcCompat="@drawable/ic_info_white" />
+    </co.mona.android.core.ui.view.CenteredTitleToolbar>
+    <FrameLayout android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

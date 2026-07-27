@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/fragment_usd_deposit_updated_tnc_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginTop="@dimen/spacing_40dp" app:srcCompat="@drawable/ic_tnc" />
+    <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/white100" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp" android:textAlignment="center" android:layout_marginHorizontal="@dimen/spacing_large" />
+    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white100" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_large" android:textAlignment="center" android:layout_marginHorizontal="@dimen/spacing_large" />
+    <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/spacing_normal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_12dp">
+        <CheckBox android:id="@id/cbTnc" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_10dp" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white100" android:id="@id/tvTnc" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_6dp" android:layout_weight="1.0" android:layout_marginEnd="@dimen/spacing_normal" />
+    </LinearLayout>
+    <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/spacing_12dp" />
+    <Button android:id="@id/bConfirm" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

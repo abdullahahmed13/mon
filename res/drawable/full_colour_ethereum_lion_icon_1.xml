@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="27.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="27.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0.792,0.516h22.917v26.462h-22.917z" />
+        <path android:fillColor="#ffffffff" android:pathData="M14.218,13.939L15.18,11.372H9.341L10.325,13.939L10.024,16.819H12.25L14.497,16.808L14.218,13.939Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M17.852,12.231L15.211,13.95V17.005L13.193,18.941V19.852L15.139,21.644H16.764L20.865,14.499L17.852,12.231Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M16.744,6.079H7.726L6.68,10.677H17.831L16.744,6.079Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M9.331,13.95L6.659,12.251L3.636,14.499L7.756,21.664H9.404L11.349,19.852V18.941L9.331,17.005V13.95Z" />
+        <path android:fillColor="#ff003688" android:pathData="M12.25,0.516L0.792,7.13V20.362L12.25,26.978L23.708,20.362V7.13L12.25,0.516ZM7.726,6.079H16.744L17.831,10.677H6.68L7.726,6.079ZM11.349,19.852L9.404,21.664H7.757L3.636,14.499L6.659,12.251L9.33,13.949V17.004L11.348,18.941V19.852H11.349ZM10.024,16.817L10.325,13.939L9.341,11.371H15.18L14.218,13.939L14.497,16.807L12.251,16.817H10.025H10.024ZM16.764,21.643H15.139L13.193,19.852V18.941L15.211,17.004V13.949L17.852,12.23L20.865,14.498L16.764,21.643Z" />
+        <path android:fillColor="@drawable/$full_colour_ethereum_lion_icon_1__0" android:pathData="M12.25,0.516V6.079H16.744L17.831,10.677H12.25V11.371H15.18L14.218,13.939L14.497,16.808L12.251,16.818V26.978L23.709,20.362V7.13L12.25,0.516ZM16.764,21.644H15.139L13.193,19.853V18.942L15.211,17.005V13.95L17.852,12.231L20.865,14.499L16.764,21.644Z" />
+        <path android:fillColor="@drawable/$full_colour_ethereum_lion_icon_1__1" android:pathData="M10.024,16.819L10.325,13.94L9.341,11.372H12.25V10.678H6.68L7.726,6.08H12.25V0.516L0.792,7.13V20.362L12.25,26.978V16.817H10.024V16.819ZM11.349,19.853L9.404,21.665H7.757L3.636,14.499L6.659,12.251L9.33,13.949V17.004L11.348,18.941V19.852L11.349,19.853Z" />
+    </group>
+</vector>

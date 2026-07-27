@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navAddWithdrawalWhitelistPayId" app:startDestination="@id/fAddWithdrawalWhitelistPayidFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.transfer.withdrawal.AddWithdrawalWhitelistPayidFragment" android:id="@id/fAddWithdrawalWhitelistPayidFragment" />
+    <fragment android:name="co.mona.android.transfer.withdrawal.TravelRuleWalletTypeSearchFragment" android:id="@id/fPayIdTravelRuleWalletTypeSearchFragment">
+        <argument android:name="travelRuleScene" android:defaultValue="WITHDRAWAL" app:argType="co.mona.android.transfer.model.travelRule.TravelRuleScene" />
+        <action android:id="@id/actionToCryptoWithdrawalBottomSheetFragment" app:destination="@id/navAddWithdrawalWhitelistPayId" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+</navigation>

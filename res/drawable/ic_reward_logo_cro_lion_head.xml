@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="240.0dip" android:width="240.0dip" android:viewportWidth="240.0" android:viewportHeight="240.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_reward_logo_cro_lion_head__0" android:pathData="M120,120m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" android:fillAlpha="0.5" />
+    <path android:fillColor="@drawable/$ic_reward_logo_cro_lion_head__1" android:pathData="M121.176,120m-91.765,0a91.765,91.765 0,1 1,183.529 0a91.765,91.765 0,1 1,-183.529 0" />
+    <path android:fillColor="@drawable/$ic_reward_logo_cro_lion_head__2" android:pathData="M122.353,120m-89.412,0a89.412,89.412 0,1 1,178.824 0a89.412,89.412 0,1 1,-178.824 0" />
+    <path android:fillColor="#ffffffff" android:pathData="M122.463,78.647L85.788,99.474V141.124L122.463,161.953L159.131,141.124V99.474L122.463,78.647ZM89.016,139.298V101.308L122.463,82.303L155.913,101.308V139.298L122.463,158.295L89.016,139.298Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M136.399,96.63H107.583L104.241,111.081H139.872L136.399,96.63Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M112.694,130.97V121.367L104.158,116.028L94.498,123.091L107.665,145.617H112.925L119.144,139.919V137.056L112.694,130.97Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M131.387,113.262H112.726L115.871,121.335L114.912,130.382H122.024L129.204,130.351L128.311,121.335L131.387,113.262Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M139.924,115.964L131.488,121.367V130.97L125.035,137.058V139.919L131.254,145.553H136.448L149.552,123.094L139.924,115.964Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+</vector>

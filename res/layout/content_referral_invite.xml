@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/getContactLayout" android:padding="@dimen/spacing_normal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="72.0dip" android:layout_height="72.0dip" app:srcCompat="@drawable/ic_transfer_phone_contact" />
+                <TextView android:textSize="24.0dip" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:text="Import Phone Contacts" />
+                <TextView android:textSize="16.0dip" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_large" android:text="Start inviting your contacts to the app\nright away." android:lineSpacingExtra="4.0dip" />
+            </LinearLayout>
+            <Button android:textAppearance="@style/TextAppearance.Inter.Medium" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Allow access to contacts" android:onClick="getContact" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/contactContainer" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/referralContactListFrameLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

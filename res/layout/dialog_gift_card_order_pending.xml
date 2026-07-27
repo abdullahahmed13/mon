@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_gift_card_order_pending_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_verification_pending_confirm" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:text="@string/crypto_pay_gift_card_processing__title_order_processing" />
+    <TextView android:textSize="@dimen/font_size_22" android:textColor="@color/colorText" android:gravity="center" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" android:lineSpacingExtra="@dimen/spacing_6dp" android:paddingHorizontal="@dimen/spacing_24dp" />
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:gravity="center|bottom" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/core_confrim_tap_any_where" android:layout_weight="1.0" app:layout_constraintBottom_toBottomOf="parent" />
+</LinearLayout>

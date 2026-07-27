@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_withdrawal_exist_wallet_travel_rule_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_14" android:id="@id/tvDescription" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp" android:lineSpacingExtra="@dimen/spacing_micro" android:lineHeight="@dimen/spacing_22dp" />
+            <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:tag="binding_3" android:background="@color/yellow_100" android:padding="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_16dp">
+                <ImageView android:layout_width="@dimen/spacing_16dp" android:layout_height="@dimen/spacing_20" android:src="@drawable/ic_red_warning" />
+                <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_8dp">
+                    <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/yellow_700" android:id="@id/tvKrTravelRuleAmountDisclaimer" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </androidx.appcompat.widget.LinearLayoutCompat>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+            <include android:id="@id/checkbox" layout="@layout/row_withdrawal_whitelist_checkbox" />
+            <include android:id="@id/recipientName" layout="@layout/row_travel_rule_name" />
+            <include android:id="@id/ukRecipientName" layout="@layout/row_travel_rule_uk_name" />
+            <include android:id="@id/senderCountryLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/row_travel_rule_select_country" />
+            <include android:id="@id/withdrawalWalletType" layout="@layout/row_travel_rule_wallet_type" />
+            <include android:id="@id/beneficiaryCryptoassetBusinessLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/walletTypeLayout" layout="@layout/row_travel_rule_name" />
+            <TextView android:textSize="@dimen/font_size_14" android:id="@id/tvUnderDisclaimer" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_12dp" android:layout_marginStart="@dimen/spacing_16dp" android:layout_marginEnd="@dimen/spacing_16dp" />
+            <Button android:id="@id/btnAction" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" android:foreground="?selectableItemBackground" android:layout_marginStart="@dimen/spacing_normal" android:layout_marginEnd="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </ScrollView>
+    <androidx.compose.ui.platform.ComposeView android:id="@id/composeView" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vProgressLine" android:background="@drawable/ic_gradient_line" android:layout_width="30.0dip" android:layout_height="2.0dip" android:layout_marginEnd="@dimen/spacing_4dp" app:layout_constraintBottom_toBottomOf="@id/ivBadgeIcon" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/ivBadgeIcon" />
+    <ImageView android:id="@id/ivBadgeIcon" android:padding="@dimen/spacing_4dp" android:layout_width="50.0dip" android:layout_height="50.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/vProgressLine" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

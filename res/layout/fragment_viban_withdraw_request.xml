@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_viban_withdraw_request_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:background="@color/colorFormBackground" android:paddingBottom="@dimen/spacing_large" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/getCurrencyLayout" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_large" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="24.0dip" android:textColor="@color/colorPrimaryBlue40" android:layout_gravity="center" android:id="@id/getCurrencySymbolTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" android:text="$" />
+                <co.mona.android.core.utils.AmountInputEditText android:theme="@style/App_EditTextStyle_COLOR" android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="48.0dip" android:textColor="@color/colorPrimaryBlue" android:id="@id/getAmountEt" android:background="@drawable/border_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/spacing_xx_large" android:singleLine="true" android:selectAllOnFocus="true" android:digits="0123456789.," android:inputType="numberDecimal" android:backgroundTint="@color/colorPrimaryBlue" />
+                <TextView android:textSize="24.0dip" android:textColor="@color/colorPrimaryBlue40" android:layout_gravity="center" android:id="@id/getCurrencyCodeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:text="" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_x_large">
+                <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+                <LinearLayout android:orientation="vertical" android:id="@id/vgMonthlyLimit" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal">
+                        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorTextBlack" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" />
+                        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:id="@id/tvMonthlyLimit" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_weight="1.0" />
+                    </LinearLayout>
+                    <ProgressBar android:id="@id/progressBarMonthlyLimit" android:layout_width="fill_parent" android:layout_height="8.0dip" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal" android:progress="20" android:indeterminate="false" android:progressDrawable="@drawable/progress" style="?android:progressBarStyleHorizontal" />
+                    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="@dimen/spacing_normal" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/colorFormBackground" android:paddingTop="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/greyTextColor" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" />
+                    <ImageView android:id="@id/ivMonthlyLimitQuestion" android:padding="@dimen/spacing_micro" android:focusable="true" android:clickable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_normal" android:foreground="?selectableItemBackground" android:tint="@color/colorPrimaryBlue" app:srcCompat="@drawable/ic_exclamation_mark" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rvBankList" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:id="@id/tvSetupMaxBankAccounts" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginHorizontal="@dimen/spacing_normal" />
+            <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:id="@id/tvFeeAmountFooter" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginHorizontal="@dimen/spacing_normal" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/layoutBot" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btnRequestWithdraw" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+    </LinearLayout>
+    <include android:id="@id/keyboardView" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/view_custom_keyboard" />
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/topUpAutoEditLayout" android:background="@color/colorFormBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <View android:layout_width="fill_parent" android:layout_height="@dimen/spacing_24dp" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Top Up" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$" />
+        <EditText android:theme="@style/App_EditTextStyle_COLOR" android:textSize="@dimen/font_size_18" android:textColor="@color/colorPrimaryBlue" android:id="@id/autoTopUpAmountEt" android:background="@drawable/border_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100" android:maxLength="10" android:digits="0123456789.," android:inputType="numberDecimal" android:backgroundTint="@color/colorPrimaryBlue" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="USD" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/spacing_normal" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/if_balance_gores_below" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$" />
+        <EditText android:theme="@style/App_EditTextStyle_COLOR" android:textSize="@dimen/font_size_18" android:textColor="@color/colorPrimaryBlue" android:id="@id/goesBelowAmountEt" android:background="@drawable/border_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100" android:maxLength="10" android:digits="0123456789.," android:inputType="numberDecimal" android:backgroundTint="@color/colorPrimaryBlue" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="USD" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorGrey30" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="FROM CRYPTO WALLETS" android:letterSpacing="0.08" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/autoTopUpSelectCryptoWalletsView" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <View android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="@dimen/spacing_24dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/autoTopUpButtonLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="@drawable/light_shadow" android:layout_width="fill_parent" android:layout_height="4.0dip" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/colorText" android:padding="@dimen/spacing_small" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="1.0">
+            <Button android:textColor="@color/colorWarning" android:id="@id/deleteAutoTopUpBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" android:text="Deactivate" android:layout_weight="0.3" style="@style/ButtonRedOutlineStyle" />
+            <Button android:id="@id/saveAutoTopUpBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Save" android:layout_weight="0.7" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

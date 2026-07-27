@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_fiat_wallet_tnc_0" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/tnc_icon_width" android:layout_height="@dimen/tnc_icon_height" android:layout_marginTop="@dimen/spacing_50dp" android:layout_marginBottom="@dimen/spacing_20dp" app:srcCompat="@drawable/ic_tnc" />
+        <TextView android:textSize="@dimen/font_size_28" android:textColor="@color/colorText" android:gravity="center" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_16dp" android:lineSpacingExtra="@dimen/spacing_12dp" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:gravity="center" android:id="@id/tvTncDescription" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_8dp" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <View android:background="@color/colorGrey30" android:layout_width="fill_parent" android:layout_height="@dimen/view_divider_height" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/llTnc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/spacing_12dp">
+        <CheckBox android:theme="@style/CheckBoxTheme" android:layout_gravity="center" android:id="@id/cbTnc" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="@dimen/spacing_8dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:layout_gravity="center" android:id="@id/tvTnc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_4dp" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+    </LinearLayout>
+    <View android:background="@color/colorGrey30" android:layout_width="fill_parent" android:layout_height="@dimen/view_divider_height" />
+    <Button android:id="@id/btnContinue" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+</LinearLayout>

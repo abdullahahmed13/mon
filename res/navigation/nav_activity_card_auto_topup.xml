@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_activity_card_auto_topup" app:startDestination="@id/fragmentNavigation"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragmentNavigation" android:name="co.mona.android.feature.card_legacy.autotopup.activityNavigation.CardAutoTopupActivityNavigationFragment" android:id="@id/fragmentNavigation">
+        <action android:id="@id/action_fragmentNavigation_to_fragmentEnable" app:destination="@id/fragmentEnable" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" app:popUpTo="@id/nav_activity_card_auto_topup" app:popUpToInclusive="true" />
+        <action android:id="@id/action_fragmentNavigation_to_fragmentSetup" app:destination="@id/fragmentSetup" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" app:popUpTo="@id/nav_activity_card_auto_topup" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.EnableAutoTopupFragment" android:id="@id/fragmentEnable">
+        <action android:id="@id/action_fragmentEnable_to_fragmentAmount" app:destination="@id/fragmentAmount" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.SetupAutoTopupFragment" android:id="@id/fragmentSetup">
+        <action android:id="@id/action_fragmentSetup_to_fragmentEnable" app:destination="@id/fragmentEnable" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" app:popUpTo="@id/nav_activity_card_auto_topup" app:popUpToInclusive="true" />
+        <action android:id="@id/action_fragmentSetUp_to_fragmentAmount" app:destination="@id/fragmentAmount" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.AutoTopupAmountFragment" android:id="@id/fragmentAmount">
+        <action android:id="@id/action_fragmentAmount_to_fragmentMethod" app:destination="@id/fragmentMethod" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/action_fragmentAmount_to_fragmentAmountEdit" app:destination="@id/fragmentAmountEdit" />
+        <action android:id="@id/action_fragmentAmount_to_fragmentThresholdEdit" app:destination="@id/fragmentThresholdEdit" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.AutoTopupMethodFragment" android:id="@id/fragmentMethod">
+        <action android:id="@id/action_fragmentMethod_to_fragmentSetup" app:destination="@id/fragmentSetup" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.AutoTopupAmountEditFragment" android:id="@id/fragmentAmountEdit" />
+    <fragment android:name="co.mona.android.feature.card_legacy.autotopup.setup.AutoTopupThresholdEditFragment" android:id="@id/fragmentThresholdEdit" />
+</navigation>

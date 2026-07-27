@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_graph_transfer_to_ncw_fragment" app:startDestination="@id/transferToNcwStartFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="TransferToNcwStartFragment" android:name="co.mona.android.ncw.views.popup.TransferToNcwStartFragment" android:id="@id/transferToNcwStartFragment">
+        <action android:id="@id/action_set_start_transferToNcwCurrencyFragment" app:destination="@id/transferToNcwCurrencyFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/transferToNcwStartFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_set_start_to_transferToNcwInputFragment" app:destination="@id/transferToNcwInputFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/transferToNcwStartFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="TransferToNcwCurrencyFragment" android:name="co.mona.android.ncw.views.popup.TransferToNcwCurrencyFragment" android:id="@id/transferToNcwCurrencyFragment">
+        <action android:id="@id/action_transferToNcwCurrencyFragment_to_transferToNcwInputFragment" app:destination="@id/transferToNcwInputFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <argument android:name="model_key" android:defaultValue="currencyListViewModel_TransferToNcwBottomSheetFragment" app:argType="string" />
+        <argument android:name="ARG_FEATURE" app:argType="string" />
+    </fragment>
+    <fragment android:label="TransferToNcwInputFragment" android:name="co.mona.android.ncw.views.popup.TransferToNcwInputFragment" android:id="@id/transferToNcwInputFragment">
+        <argument android:name="model_key" android:defaultValue="transferToNcwInputViewModel_transferToNcwInputFragment" app:argType="string" />
+    </fragment>
+</navigation>

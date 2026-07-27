@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="182.0dip" android:width="164.0dip" android:viewportWidth="164.0" android:viewportHeight="182.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_card__0" android:pathData="M8,0L156,0A8,8 0,0 1,164 8L164,174A8,8 0,0 1,156 182L8,182A8,8 0,0 1,0 174L0,8A8,8 0,0 1,8 0z" />
+    <path android:fillColor="@drawable/$bg_card__1" android:pathData="M8,0L156,0A8,8 0,0 1,164 8L164,174A8,8 0,0 1,156 182L8,182A8,8 0,0 1,0 174L0,8A8,8 0,0 1,8 0z" />
+    <path android:fillColor="#00000000" android:pathData="M8,0.5L156,0.5A7.5,7.5 0,0 1,163.5 8L163.5,174A7.5,7.5 0,0 1,156 181.5L8,181.5A7.5,7.5 0,0 1,0.5 174L0.5,8A7.5,7.5 0,0 1,8 0.5z" android:strokeColor="@drawable/$bg_card__2" android:strokeWidth="1.0" android:strokeAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M8,0.5L156,0.5A7.5,7.5 0,0 1,163.5 8L163.5,174A7.5,7.5 0,0 1,156 181.5L8,181.5A7.5,7.5 0,0 1,0.5 174L0.5,8A7.5,7.5 0,0 1,8 0.5z" android:strokeColor="@drawable/$bg_card__3" android:strokeWidth="1.0" android:strokeAlpha="0.6" />
+</vector>

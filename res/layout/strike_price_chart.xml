@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.mona.android.strike_options.ui.trading_screen.component.StrikePriceChart android:id="@id/strikePriceChart" android:layout_width="fill_parent" android:layout_height="fill_parent" app:currentLabelColor="@color/white" app:currentLineColor="@color/waterloo2" app:labelColor="@color/white" app:textSize="@dimen/text_10sp" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/walletListLayout" android:background="#fff2f5f7" android:paddingBottom="@dimen/spacing_normal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <TextView android:id="@id/selectWalletTitleTv" android:background="@color/colorFormBackground" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="YOUR WALLETS" android:letterSpacing="0.08" android:paddingHorizontal="@dimen/spacing_normal" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/selectWalletRecycleView" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginBottom="@dimen/spacing_normal" />
+</LinearLayout>

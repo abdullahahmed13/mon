@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_crypto_credit_select_credit_deposit_currency_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:textSize="@dimen/font_size_28" android:textColor="@color/colorTextBlack" android:gravity="center" android:id="@id/titleTv" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/crypto_credit_deposit_select_currency_desc" android:gravity="center" android:id="@id/descTv" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_small" />
+    <FrameLayout android:id="@id/currencyListLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

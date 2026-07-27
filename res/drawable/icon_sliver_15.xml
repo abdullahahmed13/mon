@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__0" android:pathData="M23.422,15.4C23.422,10.98 19.822,7.38 15.402,7.38C14.802,7.38 14.232,7.45 13.672,7.58L14.182,9.39C14.582,9.31 14.992,9.26 15.402,9.26C18.792,9.26 21.542,12.02 21.542,15.4H23.422Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__1" android:pathData="M15.399,21.54C12.009,21.54 9.259,18.78 9.259,15.4C9.259,14.76 9.359,14.15 9.539,13.57L7.729,13.07C7.509,13.81 7.379,14.59 7.379,15.4C7.379,19.82 10.979,23.42 15.399,23.42V21.54Z" />
+        <path android:fillColor="#ff000000" android:pathData="M15.398,21.54L21.538,21.55V15.4H23.418V23.43L15.398,23.42V21.54Z" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+        <path android:fillColor="#00000000" android:pathData="M288.631,-185.94L7.621,186.08" android:strokeColor="@drawable/$icon_sliver_15__2" android:strokeWidth="10.0" />
+        <path android:fillColor="@drawable/$icon_sliver_15__3" android:pathData="M18.86,13.66H11.93V14.66H18.86V13.66Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__4" android:pathData="M18.86,16.43H11.93V17.43H18.86V16.43Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__5" android:pathData="M18.86,13.52H11.93V14.52H18.86V13.52Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__6" android:pathData="M18.86,16.29H11.93V17.29H18.86V16.29Z" />
+        <path android:fillColor="#ffa3b2c2" android:pathData="M15.398,21.94L21.938,21.95V15.4H23.938V23.95L15.398,23.94V21.94Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__7" android:pathData="M23.939,15.4C23.939,10.69 20.109,6.86 15.399,6.86C14.769,6.86 14.149,6.94 13.559,7.07L14.099,9C14.519,8.91 14.959,8.86 15.399,8.86C19.009,8.86 21.939,11.8 21.939,15.4H23.939Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M2.059,8.59C2.059,4.98 4.999,2.05 8.599,2.05C12.199,2.05 15.139,4.99 15.139,8.59H17.139C17.139,3.88 13.309,0.05 8.599,0.05C3.889,0.05 0.059,3.88 0.059,8.59" />
+        <path android:fillColor="@drawable/$icon_sliver_15__8" android:pathData="M15.139,8.59C15.139,12.2 12.199,15.13 8.599,15.13H2.059V8.59H0.059V17.14H8.599C13.309,17.14 17.139,13.3 17.139,8.59H15.139Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__9" android:pathData="M12.071,6.71H5.141V7.71H12.071V6.71Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__10" android:pathData="M12.071,9.48H5.141V10.48H12.071V9.48Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__11" android:pathData="M15.399,21.94C11.789,21.94 8.859,19 8.859,15.4C8.859,14.72 8.959,14.07 9.159,13.46L7.229,12.93C6.989,13.71 6.859,14.55 6.859,15.41C6.859,20.12 10.689,23.95 15.399,23.95V21.95V21.94Z" />
+        <path android:fillColor="@drawable/$icon_sliver_15__12" android:pathData="M15.398,21.94L21.938,21.95V15.4H23.938V23.95L15.398,23.94V21.94Z" />
+    </group>
+</vector>

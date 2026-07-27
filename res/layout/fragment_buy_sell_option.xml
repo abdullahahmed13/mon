@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:gravity="center" android:orientation="horizontal" android:tag="layout/fragment_buy_sell_option_0" android:paddingTop="@dimen/spacing_40dp" android:paddingBottom="@dimen/spacing_40dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:justifyContent="space_evenly" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="84.0dip" android:layout_height="wrap_content" android:filterTouchesWhenObscured="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ivBuy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro" app:srcCompat="@drawable/ic_trade_buy" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0dip" android:textColor="@color/colorTextBlack" android:gravity="center" android:tag="binding_1" android:background="@android:color/transparent" android:padding="@dimen/spacing_micro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="@dimen/spacing_small" android:paddingBottom="@dimen/spacing_small" android:focusable="true" android:clickable="true" android:layout_width="84.0dip" android:layout_height="wrap_content" android:filterTouchesWhenObscured="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ivSell" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro" app:srcCompat="@drawable/ic_trade_sell" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0dip" android:textColor="@color/colorTextBlack" android:gravity="center" android:tag="binding_2" android:background="@android:color/transparent" android:padding="@dimen/spacing_micro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dip" />
+    </LinearLayout>
+</com.google.android.flexbox.FlexboxLayout>

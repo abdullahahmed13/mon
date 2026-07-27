@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_fiat_buy_tab_0" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.tabs.TabLayout android:id="@id/cardWalletBuyTabLayout" android:background="@color/colorFormBackground" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabIndicatorHeight="0.0dip" app:tabPaddingEnd="0.0dip" style="@style/budget.tabLayout">
+        <com.google.android.material.tabs.TabItem android:icon="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.google.android.material.tabs.TabItem android:icon="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.google.android.material.tabs.TabLayout>
+    <View android:id="@id/divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <co.mona.android.core.ui.view.NonScrollableViewPager android:id="@id/fragmentViewPager" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+</LinearLayout>

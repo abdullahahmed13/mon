@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/crypto_purchase_credit_card_row_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.daimajia.swipe.SwipeLayout android:id="@id/slCreditCard" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llDeleteCreditCard" android:background="@color/colorWarning" android:layout_width="120.0dip" android:layout_height="fill_parent" android:weightSum="1.0">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/llCreditCardLayout" android:tag="heapIgnore" android:background="@color/colorText" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground">
+            <ImageView android:id="@id/ivCreditCardLogo" android:layout_width="24.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" android:layout_marginRight="@dimen/spacing_normal" />
+            <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/spacing_16dp" android:paddingBottom="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/tvCreditCardNumber" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="@dimen/spacing_24dp" android:layout_weight="1.0" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/ivCreditCardSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_check_success_24dp" app:tint="@color/colorPrimaryBlue" />
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarningText" android:layout_gravity="center_vertical" android:id="@id/tvExpired" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white" android:id="@id/tvFeeWaived" android:background="@drawable/crypto_purchase_credit_card_fee_waived" android:paddingLeft="@dimen/spacing_8dp" android:paddingTop="@dimen/spacing_4dp" android:paddingRight="@dimen/spacing_8dp" android:paddingBottom="@dimen/spacing_4dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:textAlignment="center" />
+                <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/grey_500" android:id="@id/tvUnavailableMsg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:paddingEnd="@dimen/spacing_32dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.daimajia.swipe.SwipeLayout>
+    <View android:layout_gravity="bottom" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="@dimen/divider_height" android:layout_marginLeft="@dimen/spacing_56" />
+</LinearLayout>

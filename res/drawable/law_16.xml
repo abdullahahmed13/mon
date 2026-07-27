@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="16.0dip" android:width="16.0dip" android:autoMirrored="true" android:viewportWidth="16.0" android:viewportHeight="16.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00000000" android:pathData="M 5.9585,13.375 L 10.0418,13.375" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 2.625,4.0415 L 13.375,4.0415" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 7.9751,13.375 L 7.9751,2.625" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 6,8.6665 C 6,9.7711,5.1046,10.6665,4,10.6665 C 2.8954,10.6665,2,9.7711,2,8.6665 L 4,8.6665 L 6,8.6665 Z" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 14,8.6665 C 14,9.7711,13.1046,10.6665,12,10.6665 C 10.8954,10.6665,10,9.7711,10,8.6665 L 12,8.6665 L 14,8.6665 Z" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 5.3332,8.6665 L 3.9998,4.6665 L 2.6665,8.6665" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M 13.3332,8.6665 L 11.9998,4.6665 L 10.6665,8.6665" android:strokeColor="#fff7f9fa" android:strokeWidth="1.25" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#fff7f9fa" android:pathData="M 7,3.6665 C 7,4.2151,7.4514,4.6665,8,4.6665 C 8.5486,4.6665,9,4.2151,9,3.6665 C 9,3.1179,8.5486,2.6665,8,2.6665 C 7.4514,2.6665,7,3.1179,7,3.6665 Z" />
+</vector>

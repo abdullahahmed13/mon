@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_trading_campaign_list" app:startDestination="@id/campaignListFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="CampaignListFragment" android:name="co.mona.android.features.trading_campaign.ui.list.CampaignListFragment" android:id="@id/campaignListFragment">
+        <argument android:name="entry_channel" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/action_campaignListFragment_to_rewardHistoryFragment" app:destination="@id/rewardHistoryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/campaignListFragment" />
+    </fragment>
+    <dialog android:label="RewardHistoryFragment" android:name="co.mona.android.features.trading_campaign.ui.reward.RewardHistoryFragment" android:id="@id/rewardHistoryFragment" />
+</navigation>

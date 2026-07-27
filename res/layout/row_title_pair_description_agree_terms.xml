@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_normal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:theme="@style/CheckBoxTheme.Light" android:id="@id/cbAgreeTerms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_normal" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:layout_gravity="left" android:id="@id/tvAgreeTerms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+</LinearLayout>

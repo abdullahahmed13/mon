@@ -1,0 +1,1083 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="co.mona.android" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <queries>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.twitter.android"/>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="org.chromium.intent.action.PAY"/>
+        </intent>
+        <intent>
+            <action android:name="org.chromium.intent.action.IS_READY_TO_PAY"/>
+        </intent>
+        <intent>
+            <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+        </intent>
+        <package android:name="com.venmo"/>
+        <package android:name="com.paypal.android.p2pmobile"/>
+        <intent>
+            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.facebook.lite"/>
+        <package android:name="com.samsung.android.mapsagent"/>
+        <package android:name="com.google.android.webview"/>
+        <package android:name="com.android.webview"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="mailto"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:maxSdkVersion="29" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <permission android:label="Permission to launch CoreActivity which is only used for mainapp" android:name="co.mona.android.OnfidoPermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch Plaid Activity which is only used for mainapp" android:name="co.mona.android.PlaidPermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch Instrumentation Activity which is only used for mainapp" android:name="co.mona.android.InstrumentationPermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch GmsTagManager Activity which is only used for mainapp" android:name="co.mona.android.GmsTagManagerPermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch Compose Activity which is only used for mainapp" android:name="co.mona.android.ComposePermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch Aibnb Activity which is only used for mainapp" android:name="co.mona.android.AirbnbPermission" android:protectionLevel="signature"/>
+    <permission android:label="Permission to launch Facebook Activity which is only used for mainapp" android:name="co.mona.android.FacebookPermission" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.camera" android:required="true"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.any"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <permission android:name="co.mona.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="co.mona.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
+    <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/appsflyer_data_extraction_rules" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:fullBackupContent="@xml/mybackupscheme" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:localeConfig="@xml/locales_config" android:name="co.mona.android.app.MonacoApplication" android:networkSecurityConfig="@null" android:resizeableActivity="true" android:roundIcon="@mipmap/ic_launcher" android:supportsPictureInPicture="false" android:supportsRtl="true" android:theme="@style/AppTheme_Legacy">
+        <activity android:exported="true" android:launchMode="singleTask" android:name="co.mona.android.splash.ui.SplashActivity" android:screenOrientation="portrait" android:theme="@style/EmptySplashTheme" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="monaco"/>
+                <data android:host="coin"/>
+                <data android:host="confirm-pay-id"/>
+                <data android:host="confirm-withdrawal-address"/>
+                <data android:host="crm"/>
+                <data android:host="magic"/>
+                <data android:host="ncw"/>
+                <data android:host="open-app"/>
+                <data android:host="pay"/>
+                <data android:host="referral"/>
+                <data android:host="shortcuts"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="crypto.onelink.me"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="crypto.com" android:pathPrefix="/crm"/>
+                <data android:host="pay-connect.crypto.com" android:pathPrefix="/connect"/>
+                <data android:host="crypto.com" android:pathPrefix="/app/login"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|layoutDirection" android:hardwareAccelerated="true" android:name="com.jumio.nv.NetverifyActivity" android:theme="@style/Theme.Netverify" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|layoutDirection" android:hardwareAccelerated="true" android:name="com.jumio.dv.DocumentVerificationActivity" android:theme="@style/Theme.DocumentVerification" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/title_login" android:name="co.mona.android.feature_login.LoginActivity" android:parentActivityName="co.mona.android.start.ui.StartActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature_login.emailConfirm.LoginEmailConfirmActivity" android:parentActivityName="co.mona.android.feature_login.LoginActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_login.ui.lock.LockedAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_login.ui.unlock.LockedAndUnlockAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.loginSmsOtp.LoginOtpVerifySmsActivity" android:parentActivityName="co.mona.android.start.ui.StartActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.start.ui.StartActivity" android:screenOrientation="portrait" android:theme="@style/SplashTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.landing.ui.ReactLandingActivity" android:screenOrientation="portrait" android:theme="@style/SplashTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.versionUpdate.ui.VersionUpdateActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.wallet.TransactionDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.core.activity.webview.WebViewActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.core.activity.webview.ReactWebViewActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.transfer.TransferActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme_Legacy" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:exported="false" android:label="@string/crypto_send_contact_list_header_send" android:name="co.mona.android.transfer.cardFiat.FiatTransferActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme_Legacy" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.transfer.TransferSuccessActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:name="co.mona.android.topup.TransactionSuccessActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:label="@string/title_activity_transfer_pending" android:name="co.mona.android.transfer.TransferPendingActivity" android:parentActivityName="co.mona.android.transfer.TransferActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme_Legacy"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.transfer.WithdrawalWalletAddressActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.transfer.verification.ui.WalletVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.transfer.WithdrawalScanQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/set_passcode_title" android:name="co.mona.android.feature_passcode.view.SetPasscodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_passcode.view.enterPasscode.EnterPasscodeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_passcode.view.AppLockActivity" android:noHistory="true" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_passcode.view.ChangePasscodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.core.activity.confirm.ConfirmActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:name="co.mona.android.core.activity.confirmrevamp.ConfirmRevampActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:label="@string/two_fa_2fa_settings_header_2_factor_authentication" android:name="co.mona.android.feature.two_fa.impl.ui.TwoFaSetupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.security.devices.DeviceRecordDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/label_withdrawal" android:name="co.mona.android.transfer.WithdrawalActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.transfer.withdrawal.AddWithdrawalWhitelistPayidConfirmEmailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="co.mona.android.feature_buy_and_sell.creditCard.Eps24WebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.payid.PayidSetupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/title_activity_vip_card_details" android:name="co.mona.android.lockup.old.vip.VipCardDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.wallet.crypto.IndiWalletActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.wallet.restake.RestakeOrUpgradeLockupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/fiat_wallet_overview_header_fiat_wallet" android:launchMode="singleTask" android:name="co.mona.android.fiat.FiatTradeWalletHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.unlock.UnlockActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.wallet.IndiFiatWalletActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.buyAndSell.buy.updateCreditCard.MigrateCreditCardActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.lockup.VipLockUpInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.CryptoTransactionHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.CardTransactionHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.VibanTransactionHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.ReactCashTransactionHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.wallet.pendingTransaction.PendingTransactionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.withdraw.info.VibanWithdrawInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.export.ExportMainActivity" android:parentActivityName="co.mona.android.feature.home_legacy.impl.home.HomeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.core.FragmentTestingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.exchange.ExchangeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.pnl.porfolioTracking.ui.PortfolioTrackingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.legacy.viban.plaid_helper.ui.PlaidAuthActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="co.mona.android.features.fiat_wallet.legacy.viban.plaid_helper.ui.relink.PlaidExplainerActivity" android:permission="co.mona.android.PlaidPermission" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="co.mona.android.features.fiat_wallet.legacy.viban.plaid_helper.ui.relink_result.PlaidRelinkResultActivity" android:permission="co.mona.android.PlaidPermission" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleInstance" android:name="com.plaid.internal.link.LinkActivity" android:permission="co.mona.android.PlaidPermission" android:theme="@style/PlaidTransparentTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.plaid.internal.link.TransparentLinkActivity" android:permission="co.mona.android.PlaidPermission"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.cad.setup.identityVerification.CadFiatIdentityVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.cad.withdrawal.info.CadFiatWithdrawalInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.cad.withdrawal.securityQuestion.CadFiatSelectSecurityQuestionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.cad.withdrawal.email.CadFiatConfirmEmailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.ncw.views.ncwSetting.NcwSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.transaction.detail.TransactionAirtimeRedeemInstructionActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Light"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.brl.setup.BrlAddressVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.aud.setup.AuAddressVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.cryptofiat.usdc.UsdcDepositProcessActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.cryptofiat.usdc.addressVerification.UsdcDepositAddressVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.VibanPurchasePendingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.target_price.TargetPriceActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.target_price.RNTargetPriceContainerActivity" android:screenOrientation="portrait" android:theme="@style/LoHomeAppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.target_price.drawer.orderSetup.createOrder.creditCard3ds.ui.TargetPriceCreditCardOrder3DSWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.cryptofiat.usdc.withdraw.UsdcWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_entity_migration.malta.riskAssessments.MaltaMigrationRiskAssessmentsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_entity_migration.malta.addressSubmission.MaltaAddressSubmissionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.two_fa.impl.ui.mandatory.MandatoryTwoFaPromptActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.two_fa.impl.ui.mandatory.MandatoryTwoFaAppLaunchPromptActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.viban.usd.deposit.ach.pull.AchPullDepositActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.LoginRejectedActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.deviceCheck.ui.EmulatorBlockingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.deviceCheck.ui.RootedDeviceBlockingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.deviceCheck.ui.RootedDeviceMessageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.transfer.DepositTravelRuleAddInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.transfer.cancelDust.ui.CancelDustActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:launchMode="singleTop" android:name="co.mona.android.fiat.navigation.ui.FiatWalletNavigationActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity" android:permission="co.mona.android.InstrumentationPermission"/>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity" android:permission="co.mona.android.InstrumentationPermission"/>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity" android:permission="co.mona.android.InstrumentationPermission"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity" android:permission="co.mona.android.FacebookPermission">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.co.mona.android" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.google.android.gms.tagmanager.TagManagerPreviewActivity" android:noHistory="true" android:permission="co.mona.android.GmsTagManagerPermission">
+            <intent-filter>
+                <data android:scheme="tagmanager.c.co.mona.android"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity" android:permission="co.mona.android.ComposePermission"/>
+        <activity android:name="com.airbnb.android.showkase.ui.ShowkaseBrowserActivity" android:permission="co.mona.android.AirbnbPermission"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="7e33ad158ea9ecf09dfadd4ded19dd66"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.android.gms.vision.DEPENDENCIES" android:value="barcode"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@mipmap/ic_launcher"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@android:color/transparent"/>
+        <meta-data android:name="firebase_performance_logcat_enabled" android:value="false"/>
+        <meta-data android:name="com.bugsnag.android.API_KEY" android:value="518ac67975880574cc77565bf19c4e13"/>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_api_key"/>
+        <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:process=":onfido_process" android:theme="@style/OnfidoLightTheme" android:value="face,ocr,barcode"/>
+        <provider android:authorities="co.mona.android.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="co.mona.android.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="com.sdk.growthbook.AppContextProvider" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <receiver android:exported="true" android:name="com.braze.BrazeBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="co.mona.android.utils.MonacoFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="false" android:exported="false" android:name="androidx.appcompat.app.AppLocalesMetadataHolderService">
+            <meta-data android:name="autoStoreLocales" android:value="true"/>
+        </service>
+        <uses-library android:name="android.test.runner"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.prime.impl.ui.main.PrimeMainActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.prime.impl.ui.rn.RNPrimeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.prime.impl.ui.referral.ReferralBonusActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.crypto_basket.impl.ui.landing.CryptoBasketLandingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.feature.crypto_basket.impl.ui.onboarding.CryptoBasketOnboardingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.details.CryptoBasketDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.portfoliodetails.CryptoBasketPortfolioDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.dca_calculator.DcaCalculatorActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.dca_calculator.RnBasketDCACalculatorActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.dca_calculator.DcaProfitActivity" android:screenOrientation="portrait"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.trading.CryptoBasketTradingActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.trading.CryptoBasketTradingErrorActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.trading.CryptoBasketTradeResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.trading.RnCryptoBasketTradingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.transactions.history.CryptoBasketTxnHistoryActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.transactions.details.CryptoBasketTxnDetailsActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.transactions.details.RnCryptoBasketTxnDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.transactions.compound.CryptoBasketCompoundHistoryActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.recurringbuy.explained.RecurringBuyExplainedActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.recurringbuy.manage.RecurringBuyManageActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.aibasket.entry_point.AiBasketEntryIntroActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.stakebasket.StakeBasketOnboardingActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.landing.RnCryptoBasketLandingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_basket.impl.ui.details.RnCryptoBasketDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.customisation.RnCryptoBasketBuilderIntroActivity" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.onboarding_story_reel.RnCryptoBasketOnboardingStoryReelActivity" android:screenOrientation="portrait"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.customisation.EditBasketResultActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.stakebasket.purchasedetail.StakeBasketDetailActivity"/>
+        <activity android:name="co.mona.android.feature.crypto_basket.impl.ui.confirm.BasketConfirmationActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.accounthub.RnAccountHubActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.transactionhistory.RnIraTransactionHistoryActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.transferintro.RnIraTransferIntroActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.iraconversion.RnIraConversionActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.cashassets.RnIraCashAssetsActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.cashcontribution.RnIraCashContributionActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.contribution.RnIraContributionInputActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.stakingtransactiondetail.RnIraStakingTransactionDetailActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.transactionhistory.RnIraTransactionDetailActivity"/>
+        <activity android:name="co.mona.android.feature.ira.impl.ui.depositdrawer.RnIraDepositDrawerActivity" android:theme="@style/Theme.TransparentActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.agent_key.impl.ui.RnAgentKeyMainActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.wallet.WalletsActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.wallet.RNWalletsActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.wallet.ReactDustConversionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.two_fa.impl.ui.TwoFaActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.firstactionguide.ui.step.FirstActionGuideStepActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.firstactionguide.ui.welcome_bonus.WelcomeBonusDashboardActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.firstactionguide.ui.welcome_bonus.WelcomeBonusOpenBoxActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.home.impl.ui.search.ReactHomeSearchActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.home.impl.ui.trending.ReactTrendingDetailActivity"/>
+        <activity android:configChanges="uiMode" android:exported="true" android:label="" android:launchMode="singleTop" android:name="co.mona.android.feature.home_legacy.impl.home.HomeActivity" android:screenOrientation="portrait" android:theme="@style/ActivityPlaceHolderTheme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:scheme="co.mona.android.braintree"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.feature.home_legacy.impl.home.promo.nyse_tnc.RnEquityNyseMarketDataTncActivity" android:screenOrientation="portrait" android:theme="@style/ActivityPlaceHolderTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.home_legacy.impl.home.promo.tokenized_stocks.RnTokenizedStocksIntroActivity" android:screenOrientation="portrait" android:theme="@style/TranslucentRnBottomSheetTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_coin_track.impl.ui.coincontainer.CoinContainerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_coin_track.impl.ui.coins.categorycoins.CategoryCoinsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="co.mona.android.feature_coin_track.impl.ui.widgetsettings.WidgetSettingsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.feature_coin_track.impl.ui.coincontainer.ReactCoinContainerActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_coin_track.impl.ui.coin.AlertListContainerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <receiver android:exported="false" android:name="co.mona.android.feature_coin_track.impl.widgets.favorites.FavoritesWidgetReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="co.mona.android.feature_coin_track.impl.widgets.favorites.FavoritesWidgetFiveReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_five_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="co.mona.android.feature_coin_track.impl.widgets.favorites.FavoritesWidgetSmallReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_small_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="co.mona.android.feature_coin_track.impl.widgets.favorites.FavoritesWidgetSingleReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_single_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="co.mona.android.feature_coin_track.impl.widgets.favorites.FavoritesWidgetSingleChartReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_single_chart_info"/>
+        </receiver>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:name="co.mona.android.feature.pix.impl.ui.PixPaymentActivity" android:screenOrientation="portrait" android:theme="@style/PixTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.crypto_earn.impl.program_detail.ui.EarnProgramDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/crypto_earn_completed_terms__title" android:name="co.mona.android.features.yield.crypto_earn.impl.history.ui.EarnCompletedTermsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.landing.ui.EarnProductLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.landing.ui.ReactCryptoEarnLandingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.deposit.ui.CryptoEarnDepositActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.deposit.ui.CryptoEarnDepositCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.search.ui.EarnSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.withdrawal.ui.EarnWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.crypto_earn.impl.withdrawal.completed.ui.EarnWithdrawCompletedActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.level_up.impl.ui.detail.LevelUpDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.level_up.impl.ui.cardstyle.CardStyleActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.lockup.LockUpActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.result.ResultActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.management.RNLevelManagementActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.unstaking.RNUnstakingActivity" android:theme="@style/Theme.TransparentActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.unstaking.confirm.UnstakeConfirmActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.explainer.ExplainerActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.subscription_plan.SubscriptionPlanActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.subscription_plan.result.BillingCycleChangeResultActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.level_up.impl.ui.payment.PaymentMethodChangeActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.level_up.impl.ui.upsell.LevelUpUpsellActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.level_up.impl.ui.upgrade.RNLevelUpUpgradeActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.level_up.impl.ui.upsell.RNLevelUpUpsellActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.FiatWalletSetupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.setup.ui.FiatWalletAddBankAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.features.fiat_wallet.impl.transaction_detail.ui.FiatTransactionDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.deposit.ui.FiatWalletDepositFlowActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.deposit_revamp.ui.DepositFlowActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.wallet_detail.ui.FiatWalletDetailActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.withdrawal.ui.FiatWalletWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.withdrawal_revamp.ui.WithdrawalFlowActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.custom.krw.add_bank_account.ui.KrwAddBankAccountActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.setup_revamp.ui.SetupFlowActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.deposit_revamp.ui.deposit_card.DepositFiatWalletTopUpActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.currency_selector.ui.FiatWalletCurrencySelectorActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.cash_balance.ui.switch_account.SwitchAccountContainerActivity" android:theme="@style/FiatActivityTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.transaction_history.ui.TransactionHistoryContainerActivity" android:theme="@style/FiatActivityTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.impl.cash_balance.ui.repayment_outstanding_balance.RepayOutstandingBalanceContainerActivity" android:theme="@style/FiatActivityTheme"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.third_party_provider.plaid.ui.activity.PlaidLinkStandaloneActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.features.fiat_wallet.impl.leantech.ui.LeanTechDeeplinkActivity" android:theme="@style/TransparentBackground">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="monaco"/>
+                <data android:host="leantech"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.oldhistory.ui.PreviousCardTransactionHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.deliveryFee.ui.CardDeliveryFeeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.autotopup.CardAutoTopupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/title_proof_of_address" android:name="co.mona.android.feature.card_legacy.gettingCard.SgGettingCardActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/sg_card_activation__header_activate_your_card" android:name="co.mona.android.feature.card_legacy.CardActivateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.application.CardPreferNameActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.pin.set_pin.ui.CardSetPinActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.CardReadyActivatedActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.pin.confirm_pin.ui.CardPinConfirmedActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.pin.confirm_pin.ui.CardConfirmPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/view_pin_identity_verification__header_identity_verification" android:name="co.mona.android.feature.card_legacy.pin.reset_pin.ui.ResetPinIdCheckActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/sg_card_reset_pin__title_reset_your_pin" android:name="co.mona.android.feature.card_legacy.pin.reset_pin.ui.ResetPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.us.submitAddressAndSSN.AddressAndSSNSubmitActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/sg_card_confirm__header_you_re_applying_for" android:name="co.mona.android.feature.card_legacy.regCard.CardConfirmSelectAndLockupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/sg_card_accept_tnc__header_terms_and_conditions" android:name="co.mona.android.feature.card_legacy.regCard.sg.tnc.CardTncConfirmActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.us2.Us2CardTncConfirmActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.us2.ui.UsShortFormAcknowledgementWebViewActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.us2.Us2CardConfirmSelectAndLockupActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.us2.Us2AddressAndSSNSubmitActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.euCardApplication.cardConfirmSelected.EuCardConfirmSelectAndStakeMcoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.tnc.eu.ui.EuCardTncActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.eushipping.ui.EuCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.euCardApplication.addressVerification.EuCardAddressVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.euCardApplication.EuCardApplicationCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.activation.eu.ui.EuCardActivationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.activation.eu.ui.EuPhysicalCardActivationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.usCard.usCardShipping.UsCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.pin.view_pin.ui.ViewPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.application.tnc.CaCardTncActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.activation.CaCardActivationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.application.shippingAddress.CaCardShippingAddressActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.application.confirmCardAndStake.CaCardConfirmSelectAndStakeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.application.cardDetail.CaCardDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.application.upgradeStake.CaUpgradeStakeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.australia.cardShipping.AuCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.australia.cardShipping.AuNzCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.australia.application.fiatTnc.AuFiatTncInCardActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.googlePay.GooglePayResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.canada.cardShipping.CaCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.shippingAddress.ui.SgCardShippingAddressConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.dispute.ui.CardDisputeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card_legacy.prime.main.ui.PrimeCardActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.CadFiatIdentityVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_credit.CryptoCreditActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_credit.depositPopup.calculateCollateral.CalculateCreditDepositCollateralActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.crypto_credit.intro.CryptoCreditIntroActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/crypto_credit_crypto_credit_balance__label_collateral_health" android:name="co.mona.android.feature.crypto_credit.health.CryptoCreditCollateralHealthActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.supercharger.views.SuperchargerDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.supercharger.views.SuperchargerPoolDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.supercharger.views.SuperchargerHomepageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.supercharger.views.SuperchargerPastEventsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.supercharger.views.SuperchargerEventDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:launchMode="singleTop" android:name="co.mona.android.feature.googlePay.ui.GooglePayPurchaseFlowActivity" android:theme="@style/GooglePayTransparentBackground"/>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:launchMode="singleTop" android:name="co.mona.android.feature.googlePay.ui.GooglePayTopUpFlowActivity" android:theme="@style/GooglePayTransparentBackground"/>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:launchMode="singleTop" android:name="co.mona.android.feature.googlePay.ui.paymentSheet.GooglePayPaymentSheetActivity" android:theme="@style/GooglePayTransparentBackground"/>
+        <meta-data android:name="com.google.android.gms.wallet.api.enabled" android:value="true"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.pay.cryptoPay.redEnvelope.openRedEnvelope.OpenRedEnvelopeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.pay.cryptoPay.redEnvelope.info.RedEnvelopeInfoPageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTop" android:name="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:parentActivityName="co.mona.android.home.HomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.shopDirectory.ui.ShopWebViewActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.shopDirectory.ui.accor.ShopAccorActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.shopDirectory.ui.accor.ShopAccorResultActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Success"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.cancelResult.GhostCardCancelResultActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.giftCard.ui.GiftCardStoreActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.pay.cryptoPay.giftCard.GiftCardDetailsActivity" android:parentActivityName="co.mona.android.feature.pay.cryptoPay.homeV2.ui.landing.CryptoPayLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="co.mona.android.features.staking.ui.StakingHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="co.mona.android.features.staking.search.ui.StakingSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.twap.transaction_detail.TwapTransactionDetailActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.orderTypeSelection.tutorial.TradeOrderTypeGuidanceActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.drawer.marketTrade.tradeFirst.ui.TradeFirstLoadingActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.payment_method.TradingPaymentMethodActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.twap.drawer.ui.TwapTradeDrawerActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.drawer2.ui.TradeDrawerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.recurring_buy.ui.ReactRecurringBuyActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.drawer.rn.RNTradeDrawerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_buy_and_sell.deposit.DepositOverviewReactActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.crypto_to_crypto.ui.MarketOrderCryptoToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.fiat_to_crypto.ui.MarketOrderFiatToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.crypto_to_fiat.ui.MarketOrderCryptoToFiatConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.crypto_to_cdc_card.ui.MarketOrderCryptoToCdcCardConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.security_cash_to_crypto.ui.MarketOrderSecurityCashToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.crypto_to_security_cash.ui.MarketOrderCryptoToSecurityCashConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.credit_card_to_crypto.ui.MarketOrderCreditCardToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.google_pay_to_crypto.ui.MarketOrderGooglePayToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.limit_order_google_pay_to_crypto.ui.LimitOrderGooglePayToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.paypal_to_crypto.ui.MarketOrderPayPalToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.pix_to_crypto.ui.MarketOrderPixToCryptoConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.crypto_to_pix.ui.MarketOrderCryptoToPixConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.recurring_buy.ui.RecurringBuyConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.limit_order.ui.LimitOrderConfirmationActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_buy_and_sell.confirm.twap.ui.TwapOrderConfirmationActivity"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.features.paypal.impl.ui.BrainTreeProxyActivity" android:screenOrientation="portrait" android:theme="@style/PayPalTransparentBackground">
+            <intent-filter>
+                <data android:scheme="co.mona.android.proxy.braintree"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.features.paypal.impl.setup_paypal.ui.PayPalSetupActivity"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.updowns.ui.KnockOutsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="co.mona.android.updowns.ui.intro.KnockOutsIntroActivity"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.strike_options.ui.StrikeOptionsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.strike_options.ui.SimulatorActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.cfd.impl.ui.wallet.CfdWalletActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.cfd.impl.ui.assets.CfdBrowseAssetActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.cfd.impl.ui.onboarding.CfdOnboardingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.cfd.impl.ui.guided_tour.CfdGuidedTourActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.cfd.impl.ui.learn_about_cfds.LearnAboutCfdsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.PredictionMarketActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.positions.ManagePositionsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.positions.OrderHistoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.positions.NadexOrderHistoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.position_detail.ReactPredictionPositionDetailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.positions.ReactPredictionPositionManagementActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.kyc.KycExplainerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.react.ReactPredictionEventListActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.react.ReactEventDetailActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.features.prediction_market.impl.ui.react.ReactOddsFormatSettingsActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equitydetails.impl.ui.asset.AssetActivity"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.nadex.ui.NadexActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.nadex.ui.tradesharing.TradeSharingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.nadex.ui.onboarding.KycLoadingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.nadex.ui.react.ReactDerivativeOrderHistoryActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.nadex.ui.react.ReactPredictionOrderHistoryActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.features.equity_trade.impl.ui.StockTradingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.ipo.ReactEquitiesIpoNavigationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.introduction.ReactIntroductionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.recurringbuy.ReactEquitiesRecurringBuyLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.recurringbuy.ReactEquitiesDcaCalculatorActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.recurringbuy.ReactEquitiesRecurringBuyDetailsActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_trade.impl.ui.recurringbuy.ReactManageRecurringBuySchedulesDrawerActivity" android:screenOrientation="portrait" android:theme="@style/RecurringBuyDatePickerTransparentBackground"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize" android:exported="false" android:name="co.mona.android.feature.pyf_revamp.impl.ui.RNPYFRevampActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.pyf_revamp.impl.ui.dispute.ui.PYFDisputeActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.gms.metadata.ModuleDependencies">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data android:name="photopicker_activity:0:required" android:value=""/>
+        </service>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.equity_account.impl.ui.home.EquityAccountHomeActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.withdraw_cash.EquityWithdrawCashActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.reward.EquityRewardActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.reward.ReactStocksRewardsClaimActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.deposit.ReactStocksCashDepositInputActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.withdraw_cash.ReactStocksCashWithdrawActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equity_account.impl.ui.home.ReactAccountDetailActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.ProfileSettingActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.account.closure.AccountClosureSuccessfulActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.notification.details.ReactProfileNotificationDetailActivity" android:screenOrientation="portrait" android:theme="@style/IraDocumentTransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.security.passkey.ReactPasskeySetupActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.security.passkey.ReactSmartWalletActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.account.ira.ReactIraDocumentsActivity" android:screenOrientation="portrait" android:theme="@style/IraDocumentTransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_setting.ui.account.taxinvoices.ReactTaxInvoicesActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_reward.ui.welcome_pack.details.WelcomePackActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_reward.ui.come_back.detail.ComeBackDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_reward.ui.rewards_hub.landing.RewardsHubActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_reward.ui.rewards_hub.onboarding.RewardsHubOnboardingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_reward.ui.rewards_hub.diamonds.DiamondsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature_onboarding.legacy.jumioHelper.manualUpload.ManualUploadKycActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.onboarding.preKyc.ui.main.PreKycMainActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.onboarding.preKyc.ui.main.LoginAuthRestrictedActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="uiMode" android:exported="false" android:name="co.mona.android.features.trading_campaign.ui.detail.entry.CampaignDetailEntryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="uiMode" android:exported="false" android:name="co.mona.android.features.trading_campaign.ui.CampaignListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|uiMode|screenSize|fontScale" android:exported="false" android:name="co.mona.android.features.trading_campaign.ui.react.ReactCampaignAnniversaryActivity" android:screenOrientation="portrait"/>
+        <activity android:name="co.mona.android.feature.location_track.impl.ui.permission.PermissionRequestActivity" android:theme="@style/Theme.TransparentActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_staking.impl.program_detail.ui.DeFiStakingProgramDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_staking.impl.landing.ui.DeFiStakingProductLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_staking.impl.landing.ui.ReactDeFiYieldLandingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_staking.impl.staking.ui.DefiStakingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_staking.impl.withdraw.ui.DefiStakingWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.features.equity.impl.ui.onboarding.EquityOnboardingActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.onboarding.customersupport.CustomerSupportTrampolineActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.onboarding.ReactEquityWelcomeRewardActivity" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.analysis.ReactEquitiesFinancialAnalysisActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.onboarding.ira.ReactEquityIraOnboardingActivity" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.tokenized.ReactEquitiesTokenizedTradeIntroActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity.impl.ui.onboarding.ReactEuOnboardingNavigationActivity" android:screenOrientation="portrait" android:theme="@style/EuOnboardingTransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.AssetListActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.basket.ReactBasketHomeActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.welcomereward.EquityWelcomeRewardAssetListActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.welcomereward.ReactEquityWelcomeRewardFavouriteListActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.category.ReactEquityCategoriesActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.program.SecuritiesLendingOptInActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.assetlist.ReactEquitiesStockListActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_home.impl.ui.assetlist.ReactEquitiesStockSearchActivity" android:screenOrientation="portrait" android:theme="@style/EquitiesTransparentBackground" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.jumio.impl.ui.kyc.LaunchJumioKycActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.jumio.impl.ui.poa.LaunchJumioPoaActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.features.kyc_form.impl.ui.KycFormActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.onboarding.kyc.ui.identityVerification.OnboardingIdentityVerificationActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.onboarding.kyc.ui.kycStatus.OnBoardingKycStatusRevampActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.margin_trading.impl.ui.setup.MarginTradingSetupActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.feature.margin_trading.impl.ui.MarginWalletActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.margin_trading.impl.ui.history.MarginHistoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.history.EquityTransactionHistoryActivity"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.history.ReactEquityTransactionHistoryActivity"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.details.EquityTransactionDeeplinkLandingActivity"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.details.EquityTransactionDetailsActivity"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.details.EquityTransactionSourceToDetailDtoLandingActivity"/>
+        <activity android:name="co.mona.android.features.equity_transaction.impl.ui.details.ReactEquityTransactionDetailActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_entity_migration.edd_dynamic_blocking.ui.EddDynamicBlockingActivity" android:theme="@style/TransparentFullScreenDialog"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.application.step.ui.CardApplicationStepActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.freezeunfreeze.rn.ui.CardFreezeUnfreezeActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.setting.ui.CardSettingActivity" android:theme="@style/Card.DatePicker.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.setting.creditcard.ui.CreditCardSettingActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.repayment.ui.CardRepaymentActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="co.mona.android.feature.card.application.form.ui.CreditCardApplicationFormActivity" android:theme="@style/Card.Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="monaco"/>
+                <data android:host="us_credit_card"/>
+                <data android:pathPrefix="/card/sms/verification"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.application.form.rn.RNCreditCardApplicationActivity" android:theme="@style/Card.DatePicker.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.application.result.ui.CreditCardApplicationResultActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.pre_qualify.ui.CardPreQualifyResultActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.multicard.ui.CreditCardSSoWebViewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme_Legacy"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.card.carddetails.ui.CardDetailsActivity" android:theme="@style/Card.Theme"/>
+        <activity android:exported="true" android:name="co.mona.android.originpay.ui.OriginPayAuthActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.transaction_list.ui.ReactCryptoTransactionDetailActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.transaction_list.notification.TransactionDetailLandingActivity" android:theme="@style/Theme.TransparentActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.profile_qrcode.ui.QrcodeLoginActivity" android:screenOrientation="portrait" android:theme="@style/QrcodeLoginTransparentBackground"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.profile_qrcode.ui.ProfileQrCodeScanActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Light"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.profile_qrcode.ui.ProfileConfirmSignInActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.profile_qrcode.sso.ui.SsoProfileConfirmSignInActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.market_feed.manage_favorite.MarketFeedManageFavoriteActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.market_feed.events.MarketFeedEventListActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.market_feed.past_events.MarketFeedPastEventsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.news.MarketNewsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.market_feed.MarketFeedSpecificCoinActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.market_feed.MarketFeedDedicatedActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.explore.impl.ui.category.MarketCategoryDedicatedActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_passcode.ui.forgot.ForgotPasscodeActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature_passcode.view.RnForgotPasscodeActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:label="@string/onboarding_referral_code__label_referral_code" android:name="co.mona.android.feature.referral.ui.signup_code.SignupCodeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.feature.referral.signupReferralCode.ReferralSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="co.mona.android.feature.referral.ui.ReferralActivity" android:screenOrientation="portrait" android:windowLayoutInDisplayCutoutMode="shortEdges" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:label="@string/rewards__title_rewards" android:name="co.mona.android.feature.referral.ReferralActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="co.mona.android.feature.referral.ui.result.ReferralResultActivity" android:screenOrientation="portrait" android:windowLayoutInDisplayCutoutMode="shortEdges" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.notification_center.impl.ui.NotificationCenterActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.home.impl.search.ui.YieldSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.home.impl.yield_home.ui.ReactHomeEarnRewardsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.home.impl.yield_home.ui.ReactEarnRewardsBreakdownByTokenActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.accredited_investor.impl.onboarding.ui.AccreditedInvestorActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.accredited_investor.impl.verify_status.ui.AccreditedInvestorStatusActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.accredited_investor.impl.consent.ui.AccreditedInvestorConsentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.accredited_investor.impl.confirm_detail.ui.AccreditedInvestorConfirmDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.accredited_investor.impl.fail_detail.ui.AccreditedInvestorFailDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.maximiser.impl.selection.ui.YieldMaximiserSelectionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.maximiser.impl.txn_status.ui.YieldMaximiserTxnStatusActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.risk.ui.CallSignResultActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.coin_balance.AirdropArenaCoinBalanceActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.point_details.AirdropArenaPointDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.landing.AirdropArenaLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.rewards_details.AirdropArenaRewardsDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.deposit.AirdropArenaDepositActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.deposit.complete.AirdropArenaDepositCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.past_events.AirdropArenaPastEventsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.feature.yield.airdrop_arena.impl.ui.withdraw.AirdropArenaWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.dual_invest.impl.landing.ui.DualInvestLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.dual_invest.impl.auto_renew.ui.ReactDualInvestAllAutoRenewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.auto_renew.ui.ReactDualInvestAutoRenewChainActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.settled_order.ui.DualInvestSettledOrderActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.order.ui.DualInvestOrderActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.yield.dual_invest.impl.order_details.ui.DualInvestOrderDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.allocation.ui.DualInvestDepositSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.intro.ui.DualInvestIntroActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.intro_result.ui.DualInvestIntroResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.intro_result.ui.DualInvestIntroWarningResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.landing.ui.ReactDualInvestLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.order.ui.ReactDualInvestOrderActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize|fontScale" android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.dual_invest.impl.order_details.ui.ReactDualInvestOrderDetailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.defi_borrow.impl.ui.ReactDeFiBorrowActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.equity_transfer.impl.ui.TransferAccountEntryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.paypal.api.ui.PaypalWebviewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme_Legacy"/>
+        <activity android:exported="false" android:name="co.mona.android.features.travel_portal.impl.ui.TravelPortalActivity" android:screenOrientation="portrait" android:theme="@style/CDC.Material.AppTheme"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.useb.impl.ui.UsebActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.onfido.impl.ui.kyc.LaunchOnfidoKycActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.onfido.impl.ui.poa.LaunchOnfidoPoaActivity"/>
+        <activity android:name="com.onfido.android.sdk.capture.core.CoreActivity" android:permission="co.mona.android.OnfidoPermission" android:process=":onfido_process" android:screenOrientation="sensorPortrait"/>
+        <activity android:exported="false" android:name="co.mona.android.singpass.impl.ui.main.SingpassActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.singpass.impl.ui.oauth.SingpassOauthActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="monaco"/>
+                <data android:host="singpass"/>
+                <data android:pathPrefix="/myinfo/callback"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="singpass.crypto.com" android:pathPrefix="/myinfo/redirect" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.feature.signicat.impl.ui.SignicatActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="monaco"/>
+                <data android:host="kyc_result"/>
+                <data android:pathPrefix="/signicat_eid"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="kyc.crypto.com" android:pathPrefix="/provider/signicat_eid/redirect" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="co.mona.android.feature.knowledge_center.impl.ui.main.KnowledgeCenterMainActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.tokenised_stock_earn.impl.ui.ReactTokenisedStockEarnActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.yield.tokenised_stock_earn.impl.ui.ReactTokenisedStockEarnDepositActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.tutorial.impl.ui.StoriesTutorialActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="co.mona.android.tutorial.impl.ui.VideoStoriesTutorialActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.features.venmo.impl.setup.ui.VenmoSetupActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="co.mona.android.braintree.venmo"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="google_analytics_default_allow_analytics_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_user_data" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_personalization_signals" android:value="true"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.passkeys.impl.ui.PasskeyCreateActivity" android:screenOrientation="portrait" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.passkeys.impl.ui.PasskeyVerifyActivity" android:screenOrientation="portrait" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.passkeys.impl.ui.PasskeySetupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.passkeys.impl.ui.PasskeySetupReminderActivity" android:screenOrientation="portrait" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.features.qr.impl.scanner.QrScannerActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equityalert.impl.ui.addpricealert.AddPriceAlertActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equityalert.impl.ui.pricealerts.PriceAlertsActivity"/>
+        <activity android:exported="false" android:name="co.mona.android.feature.equityalert.impl.ui.tokens.TokensActivity"/>
+        <activity android:exported="false" android:fitsSystemWindows="true" android:launchMode="singleTop" android:name="co.mona.android.feature.exchange_sso.ui.ExchangeSsoAccountCreationActivity" android:theme="@style/TransparentBackground"/>
+        <activity android:exported="false" android:name="co.mona.android.university.ui.UniversityWebViewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
+        <activity android:exported="false" android:label="" android:name="co.mona.android.core.activity.webview.AlfredWebViewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
+        <receiver android:exported="true" android:name="co.mona.android.core.data.sms.SmsRetrieverBroadcastReceiver" android:permission="com.google.android.gms.auth.api.phone.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="co.mona.android.core.data.locale.LocaleChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+                <action android:name="android.intent.action.APPLICATION_LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="onfido_integration_name" android:value="react-native"/>
+        <meta-data android:name="onfido_integration_version" android:value="16.0.0"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="true"/>
+        <meta-data android:name="firebase_analytics_collection_deactivated" android:value="false"/>
+        <meta-data android:name="google_analytics_adid_collection_enabled" android:value="true"/>
+        <meta-data android:name="google_analytics_ssaid_collection_enabled" android:value="true"/>
+        <meta-data android:name="google_analytics_automatic_screen_reporting_enabled" android:value="true"/>
+        <meta-data android:name="app_data_collection_default_enabled" android:value="true"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="co.mona.android.reactnativefirebaseappinitprovider" android:exported="false" android:initOrder="99" android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"/>
+        <service android:exported="false" android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"/>
+        <service android:exported="false" android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="delivery_metrics_exported_to_big_query_enabled" android:value="false"/>
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="true"/>
+        <meta-data android:name="firebase_messaging_notification_delegation_enabled" android:value="false"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value=""/>
+        <meta-data android:name="firebase_performance_collection_enabled" android:value="true"/>
+        <meta-data android:name="firebase_performance_collection_deactivated" android:value="false"/>
+        <provider android:authorities="co.mona.android.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.ReactNativeBlobUtil.Utils.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity android:name="com.masteratul.exceptionhandler.DefaultErrorScreen"/>
+        <provider android:authorities="co.mona.android.imagepickerprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.imagepicker.ImagePickerProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/imagepicker_provider_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.proyecto26.inappbrowser.ChromeTabsManagerActivity"/>
+        <meta-data android:name="com.plaid.link.react_native" android:value="12.5.3"/>
+        <provider android:authorities="co.mona.android.rnshare.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="cl.json.RNShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_download_paths"/>
+        </provider>
+        <provider android:authorities="co.mona.android.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <provider android:authorities="co.mona.android.start.time.provider" android:exported="false" android:initOrder="200" android:name="com.oblador.performance.StartTimeProvider"/>
+        <service android:exported="false" android:name="io.intercom.android.sdk.fcm.IntercomFcmMessengerService">
+            <intent-filter android:priority="-400">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="io.intercom.android.sdk.lightbox.LightBoxActivity" android:theme="@style/Intercom_LightBoxTheme" android:windowSoftInputMode="stateUnchanged|adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="io.intercom.android.sdk.activities.IntercomPostActivity" android:theme="@style/Intercom_PostTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="io.intercom.android.sdk.post.PostActivityV2" android:theme="@style/Intercom_PostTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="io.intercom.android.sdk.activities.IntercomNoteActivity" android:theme="@style/Intercom_NoteTheme" android:windowSoftInputMode="stateUnchanged|adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="io.intercom.android.sdk.activities.IntercomSheetActivity" android:theme="@style/Intercom_ModalActivityTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="io.intercom.android.sdk.activities.IntercomCarouselActivity" android:screenOrientation="portrait" android:theme="@style/Intercom_CarouselTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="io.intercom.android.sdk.helpcenter.articles.IntercomArticleActivity" android:theme="@style/Intercom_TransparentTheme_WithAnimations" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="io.intercom.android.sdk.survey.ui.IntercomSurveyActivity" android:theme="@style/Intercom.BaseMaterial.Compose" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="io.intercom.android.sdk.helpcenter.search.IntercomArticleSearchActivity" android:theme="@style/Intercom.BaseMaterial"/>
+        <activity android:name="io.intercom.android.sdk.m5.IntercomRootActivity" android:theme="@style/Intercom_TransparentTheme_WithAnimations" android:windowSoftInputMode="adjustResize"/>
+        <activity android:allowEmbedded="true" android:documentLaunchMode="always" android:exported="false" android:name="io.intercom.android.sdk.m5.bubble.IntercomBubbleActivity" android:resizeableActivity="true" android:theme="@style/Intercom_TransparentTheme_WithAnimations"/>
+        <receiver android:name="io.intercom.android.sdk.m5.push.ConversationReplyReceiver"/>
+        <provider android:authorities="co.mona.android.IntercomInitializeContentProvider" android:exported="false" android:name="io.intercom.android.sdk.IntercomInitializeContentProvider"/>
+        <provider android:authorities="co.mona.android.IntercomFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="io.intercom.android.sdk.IntercomFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/intercom_file_paths"/>
+        </provider>
+        <activity android:name="io.intercom.android.sdk.ui.preview.ui.IntercomPreviewActivity" android:theme="@android:style/Theme.Material.Light.NoActionBar"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionTrampolineActivity" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:enabled="true" android:exported="false" android:launchMode="singleInstance" android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity" android:noHistory="true" android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline" android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.MyPackageReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="androidx.glance.appwidget.GlanceRemoteViewsService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <activity android:exported="false" android:name="com.jumio.defaultui.JumioActivity" android:theme="@style/Theme.Jumio"/>
+        <activity android:exported="false" android:name="com.google.mlkit.vision.documentscanner.internal.GmsDocumentScanningDelegateActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
+        <provider android:authorities="co.mona.android.com.plaid.link.internal.PlaidFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.plaid.link.internal.PlaidFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/plaid_file_paths"/>
+        </provider>
+        <activity android:autoRemoveFromRecents="true" android:exported="true" android:name="com.plaid.internal.LinkRedirectActivity" android:theme="@style/Theme.MaterialComponents.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="plaid"/>
+                <data android:host="complete"/>
+                <data android:host="redirect"/>
+                <data android:host="resume"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/places_autocomplete_label" android:name="com.google.android.libraries.places.widget.AutocompleteActivity" android:theme="@style/PlacesAutocompleteOverlay" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.BasicPlaceAutocompleteActivity" android:theme="@style/AutocompleteFullscreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.PlaceAutocompleteActivity" android:theme="@style/AutocompleteFullscreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.internal.photoviewer.PlacesLightboxActivity" android:windowSoftInputMode="adjustResize"/>
+        <service android:enabled="true" android:name="com.onfido.android.sdk.capture.ui.CrashHandlerService"/>
+        <activity android:enableOnBackInvokedCallback="false" android:exported="false" android:hardwareAccelerated="true" android:label="ᜀ" android:launchMode="singleTask" android:name="com.onfido.android.sdk.capture.ui.OnfidoActivity" android:process=":onfido_process" android:screenOrientation="sensorPortrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.onfido.android.sdk.capture.ui.OnfidoSplashActivity" android:screenOrientation="sensorPortrait"/>
+        <activity android:exported="false" android:hardwareAccelerated="true" android:label="ᜁ" android:name="com.onfido.android.sdk.capture.ui.camera.CaptureActivity" android:process=":onfido_process" android:screenOrientation="sensorPortrait"/>
+        <provider android:authorities="co.mona.android.onfido.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.onfido.android.sdk.capture.utils.OnfidoProcessMlKitProvider" android:process=":onfido_process"/>
+        <provider android:authorities="co.mona.android.onfidomodelprovider" android:exported="false" android:initOrder="1" android:name="com.onfido.android.sdk.capture.utils.mlmodel.OnfidoMlModelDownloaderInternal" android:process=":onfido_process"/>
+        <provider android:authorities="co.mona.android.onfido.webviewdirectoryprovider" android:exported="false" android:initOrder="1" android:name="com.onfido.android.sdk.capture.utils.WebViewDirectoryProvider" android:process=":onfido_process"/>
+        <provider android:authorities="co.mona.android.onfido.take_picture.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.onfido.hosted.web.module.OnfidoFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/onfido_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="com.onfido.android.sdk.capture.token.TokenExpirationHandlerService"/>
+        <service android:exported="false" android:name="com.onfido.android.sdk.capture.ui.OnfidoStarterService" android:process=":onfido_process"/>
+        <service android:exported="false" android:name="com.onfido.android.sdk.capture.ui.MainProcessStarterService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="co.mona.android.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:exported="false" android:name="com.braze.ui.BrazeWebViewActivity"/>
+        <activity android:exported="false" android:name="com.braze.ui.activities.BrazeFeedActivity"/>
+        <activity android:exported="false" android:name="com.braze.ui.activities.ContentCardsActivity"/>
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.braze.push.NotificationTrampolineActivity" android:taskAffinity=".NotificationTrampolineActivity" android:theme="@style/Braze.PushTrampoline.Transparent"/>
+        <receiver android:exported="false" android:name="com.braze.push.BrazePushReceiver"/>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:exported="true" android:name="com.braze.location.BrazeActionReceiver"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.tagmanager.TagManagerService"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:name="com.onfido.android.sdk.capture.biometricToken.BiometricTokenRetrievalService"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
+            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="20202"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="co.mona.android.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <provider android:authorities="co.mona.android.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="androidx.core.widget.RemoteViewsCompatService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <receiver android:exported="false" android:name="com.braze.BrazeFlushPushDeliveryReceiver">
+            <intent-filter>
+                <action android:name="com.braze.FLUSH_EVENTS"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="co.mona.android.bugsnag-startup" android:exported="false" android:initOrder="9000" android:name="com.bugsnag.android.internal.BugsnagContentProvider"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="co.mona.android.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <provider android:authorities="co.mona.android.provider.datadog.rum" android:exported="false" android:name="com.datadog.android.rum.DdRumContentProvider"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:name="com.callsign.sdk.internal.bz88kI3o2DO5GmY" android:screenOrientation="portrait" android:theme="@style/Callsign.SecondaryScreen" android:windowSoftInputMode="stateVisible"/>
+        <activity android:name="com.callsign.sdk.internal.AuthUiDataBuilder" android:screenOrientation="portrait" android:theme="@style/Callsign.SecondaryScreen"/>
+        <provider android:authorities="co.mona.android.callsigninitprovider" android:exported="false" android:name="com.callsign.sdk.initialization.domain.CallsignInitProvider"/>
+        <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>
+        <meta-data android:name="com.facebook.soloader.enabled" android:value="false"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.features.nft_integration.impl.ui.nfthome.NftHomeContainerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.nft_integration.impl.ui.confirmpayment.ConfirmPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.features.nft_integration.impl.ui.nftcontainer.NftContainerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="co.mona.android.features.nft_integration.impl.ui.paymentsuccess.PaymentSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="co.mona.android.features.nft_integration.impl.ui.enterverificaitoncode.EnterVerificationCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="co.mona.android.features.nft_integration.impl.ui.nfthome.NftDedicatedHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="co.mona.android.endofyear.EndOfYearActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Story.FullScreen"/>
+        <receiver android:exported="false" android:name="co.mona.android.endofyear.receiver.StoryShareActionReceiver"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="co.mona.android.kyc.web.impl.ui.KycWebActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.sumsub.impl.ui.SumsubActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="co.mona.android.sumsub.impl.ui.SumsubRedirectActivity" android:noHistory="true" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="kyc_result" android:pathPrefix="/sumsub_eid" android:scheme="monaco"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="kyc.crypto.com" android:pathPrefix="/provider/sumsub_eid/redirect" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="co.mona.android.features.defi_vault.impl.ui.ReactDefiVaultActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:hardwareAccelerated="true" android:name="com.sumsub.sns.internal.features.presentation.main.SNSAppActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+    </application>
+</manifest>

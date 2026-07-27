@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="110.0dip" android:viewportWidth="110.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__0" android:pathData="M14.31,5.32H6.47L5.57,9.32H15.25L14.31,5.32Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__1" android:pathData="M12.95,9.93L12.11,12.15L12.35,14.64L10.4,14.65H8.47L8.73,12.15L7.87,9.93H12.95Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__2" android:pathData="M12.97,12.17L15.26,10.67L17.89,12.64L14.32,18.84H12.91L11.23,17.29V16.5L12.97,14.82V12.17Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__3" android:pathData="M5.55,10.68L7.87,12.17V14.82L9.62,16.5V17.29L7.93,18.86H6.5L2.92,12.64L5.55,10.68Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__4" android:pathData="M10.4,0L0.02,5.99H0V18.01L10.37,24H10.4L20.79,18.01V6L10.4,0ZM1.06,6.61L10.4,1.23L19.73,6.61V17.39L10.4,22.77L1.06,17.39V6.61Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__5" android:pathData="M29.4,5.03V18.74H32.13V14.23H34.65C35.7,14.23 36.59,14.05 37.33,13.65C38.08,13.26 38.63,12.72 39.02,12.03C39.4,11.34 39.6,10.55 39.6,9.64C39.6,8.74 39.41,7.95 39.03,7.25C38.64,6.56 38.1,6.02 37.37,5.62C36.64,5.22 35.75,5.03 34.71,5.03H29.4ZM32.13,12.02H34.23C34.81,12.02 35.29,11.92 35.66,11.71C36.03,11.51 36.32,11.23 36.5,10.87C36.69,10.51 36.78,10.1 36.78,9.63C36.78,9.16 36.68,8.75 36.5,8.39C36.32,8.03 36.03,7.76 35.66,7.56C35.28,7.36 34.81,7.27 34.21,7.27H32.13V12.02Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__6" android:pathData="M43.24,18.75V5.03H48.55C49.59,5.03 50.48,5.21 51.2,5.58C51.93,5.95 52.48,6.47 52.85,7.13C53.23,7.79 53.42,8.58 53.42,9.47C53.42,10.36 53.23,11.15 52.84,11.8C52.46,12.44 51.89,12.95 51.16,13.29C51.1,13.32 51.04,13.35 50.98,13.37L53.93,18.76H50.9L48.25,13.81H45.97V18.75H43.24ZM48.06,11.59H45.97V7.28H48.05C48.65,7.28 49.12,7.36 49.5,7.54C49.87,7.71 50.16,7.96 50.34,8.28C50.51,8.6 50.61,9 50.61,9.47C50.61,9.94 50.53,10.34 50.34,10.64C50.16,10.95 49.87,11.19 49.5,11.35C49.13,11.51 48.65,11.59 48.06,11.59Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__7" android:pathData="M60.28,18.75V5.03H57.54V18.75H60.28Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__8" android:pathData="M64.75,5.03H68.12L72.01,14.53H72.18L76.07,5.03H79.44V18.75H76.79V9.62H76.68L73.03,18.7H71.16L67.51,9.59H67.39V18.75H64.75V5.03Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__9" android:pathData="M83.75,5.03V18.76H92.9V16.49H86.47V13.02H92.39V10.76H86.47V7.3H92.86V5.03H83.75Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__10" android:pathData="M104.5,18.75V5.03H101.76V18.75H104.5Z" />
+    <path android:fillColor="@drawable/$ic_logo_prime_tier_2__11" android:pathData="M110,18.75V5.03H107.26V18.75H110Z" />
+</vector>

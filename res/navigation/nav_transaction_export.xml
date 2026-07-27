@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_transaction" app:startDestination="@id/export_main"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/transaction_history_header_title" android:name="co.mona.android.feature.transaction.export.TransactionExportMainFragment" android:id="@id/export_main">
+        <argument android:name="WALLET_TYPE" app:argType="string" />
+    </fragment>
+</navigation>

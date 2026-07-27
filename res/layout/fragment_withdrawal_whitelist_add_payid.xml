@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_withdrawal_whitelist_add_payid_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/rlCTA"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_16dp" android:layout_marginTop="30.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="@dimen/spacing_10dp" android:lineSpacingExtra="6.0sp" />
+    <View android:background="@color/colorDivider3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <LinearLayout android:orientation="horizontal" android:background="@color/white" android:paddingLeft="@dimen/spacing_16dp" android:paddingTop="@dimen/spacing_12dp" android:paddingRight="@dimen/spacing_16dp" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:textColorHint="@color/grey10" android:layout_gravity="end" android:id="@id/etPayId" android:tag="binding_2" android:background="@color/white" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:inputType="text" />
+    </LinearLayout>
+    <View android:background="@color/colorDivider3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <RelativeLayout android:id="@id/rlCTA" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16dp" app:layout_constraintBottom_toBottomOf="parent">
+        <Button android:id="@id/btnCreatePayString" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginBottom="@dimen/spacing_normal" android:foreground="?selectableItemBackground" android:layout_marginStart="@dimen/spacing_normal" android:layout_marginEnd="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+    </RelativeLayout>
+</LinearLayout>

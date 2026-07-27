@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.mona.android.viban.withdraw.info.VibanWithdrawInfoRowView android:id="@id/rowBankInformation" android:tag="layout/row_usdc_deposit_confirmation_item_0" android:layout_width="fill_parent" android:layout_height="wrap_content" app:isShowTopDivider="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

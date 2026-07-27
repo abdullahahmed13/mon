@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.mona.android.core.design.ui.balance.CdcBalanceView android:id="@id/balanceView" android:tag="layout/fragment_wallet_balance_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:layout_marginBottom="32.0dip" android:layout_marginHorizontal="18.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

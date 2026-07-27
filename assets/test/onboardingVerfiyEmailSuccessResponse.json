@@ -1,0 +1,19 @@
+{
+  "access_token": "d743dd5e003966e4bc89a2bb8a5f6e5c56a59b4548ef49d03cca5dd243ab143e",
+  "token_type": "bearer",
+  "created_at": 1516203056,
+  "ok": true,
+  "user": {
+      "name": null,
+      "email": "nick+333@mona.co",
+      "email_confirmed_at": "2018-01-17T15:30:56.235Z",
+      "phone": null,
+      "phone_confirmed_at": null,
+      "terms_of_service": false,
+      "jumio_scan_reference": null,
+      "referrer_id": null,
+      "referral_url": null,
+      "card_type": null,
+      "disable_card_picking": false
+  }
+}

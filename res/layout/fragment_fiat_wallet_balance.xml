@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/mainBalanceLayout" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/white60" android:id="@id/mainSymbolTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_micro" android:text="" />
+        <TextView android:textSize="@dimen/font_size_32" android:textColor="@color/white100" android:id="@id/mainBalanceTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+        <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/white60" android:id="@id/mainUnitTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="--" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/exchangeRateLayout" android:background="@drawable/round_corner_outline_text_light" android:paddingLeft="@dimen/spacing_12" android:paddingTop="@dimen/spacing_small" android:paddingRight="@dimen/spacing_12" android:paddingBottom="@dimen/spacing_normal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/mainBalanceLayout">
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:id="@id/exchangeRatelTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/dataChangeLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/font_size_14" android:gravity="right" android:id="@id/percentageChangeTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_small" android:layout_weight="1.0" />
+        <View android:background="@drawable/divider" android:layout_width="1.0px" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/font_size_14" android:gravity="left" android:id="@id/amountChangeTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_small" android:layout_weight="1.0" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

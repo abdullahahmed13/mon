@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="186.45" android:startY="246.18" android:endX="246.47" android:endY="142.3"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:color="#0054b8ff" android:offset="0.2" />
+    <item android:color="#046bc2fe" android:offset="0.23" />
+    <item android:color="#228fd2fe" android:offset="0.28" />
+    <item android:color="#4faedffe" android:offset="0.33" />
+    <item android:color="#84c7ebfe" android:offset="0.38" />
+    <item android:color="#b3dbf3fe" android:offset="0.43" />
+    <item android:color="#dce9f9fe" android:offset="0.48" />
+    <item android:color="#f4f2fdfe" android:offset="0.53" />
+    <item android:color="#fff5fffe" android:offset="0.57" />
+    <item android:color="#f9f2fefe" android:offset="0.63" />
+    <item android:color="#e6ecfbfe" android:offset="0.68" />
+    <item android:color="#c5e2f6fe" android:offset="0.72" />
+    <item android:color="#9fd3f0fe" android:offset="0.77" />
+    <item android:color="#72bfe7fe" android:offset="0.8" />
+    <item android:color="#44a7ddfe" android:offset="0.84" />
+    <item android:color="#1f8bd0fe" android:offset="0.88" />
+    <item android:color="#056bc2fe" android:offset="0.92" />
+    <item android:color="#0054b8ff" android:offset="0.94" />
+</gradient>

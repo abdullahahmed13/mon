@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_setting" app:startDestination="@id/fRNCardSettingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="RNCardSettingFragment" android:name="co.mona.android.feature.card.setting.rn.ui.RNCardSettingFragment" android:id="@id/fRNCardSettingFragment">
+        <argument android:name="argDestination" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionToCardShippingStatus" app:destination="@id/fCardShippingStatus" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/actionToCaActivateNewPinIntro" app:destination="@id/fCaActivateNewPinIntro" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.physical_card.ui.CardShippingStatusFragment" android:id="@id/fCardShippingStatus">
+        <action android:id="@id/actionToCardActivationCVV" app:destination="@id/fCardActivationCVV" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.activation.ui.CardActivationEnterCVVFragment" android:id="@id/fCardActivationCVV" />
+    <fragment android:name="co.mona.android.feature.card_legacy.canada.cardManagement.newPinIntro.CaActivateNewPinIntroFragment" android:id="@id/fCaActivateNewPinIntro" />
+</navigation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/countryLayout" android:tag="layout/fragment_gift_card_country_0" android:background="@drawable/round_corner_outline_text_light_2" android:paddingLeft="@dimen/spacing_small" android:paddingRight="6.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/spacing_micro"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/countryFlagIv" android:layout_width="16.0dip" android:layout_height="14.0dip" android:layout_marginRight="@dimen/spacing_micro" />
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:id="@id/countryNameTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_micro" />
+    <ImageView android:id="@id/iv_drop_down" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_arrow_drop_down_white_24dp" />
+</LinearLayout>

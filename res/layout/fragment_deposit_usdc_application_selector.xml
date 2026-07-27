@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/fragment_deposit_usdc_application_selector_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/spacing_large" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_26dp" app:srcCompat="@drawable/ic_deposit_btn" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_14" android:textColor="@color/greyTextColor" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_12" android:textColor="@color/text_row_header" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" android:textAllCaps="true" />
+        <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvAccountStatus" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        <View android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/tvAddBankAccount" android:tag="binding_3" android:background="@color/white100" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:drawablePadding="@dimen/spacing_16dp" app:drawableStartCompat="@drawable/ic_add_blue_24dp" />
+        <View android:tag="binding_4" android:background="@color/divider_grey" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_12" android:textColor="@color/infoTextColor" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_normal" android:layout_marginVertical="@dimen/spacing_small" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_v2_flow" app:startDestination="@id/fCardNavHost"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card.navhost.ui.CardNavHostFragment" android:id="@id/fCardNavHost">
+        <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/actionToCardApplicationProgress" app:destination="@id/fCardApplicationProgress" app:popUpTo="@id/fCardNavHost" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardHome" app:destination="@id/fCardHome" app:popUpTo="@id/fCardNavHost" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToMultiCardHome" app:destination="@id/fMultiCardHome" app:popUpTo="@id/fCardNavHost" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToRnMultiCardHome" app:destination="@id/fRnMultiCardHome" app:popUpTo="@id/fCardNavHost" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToCardTabHost" app:destination="@id/fCardTabHost" app:popUpTo="@id/fCardNavHost" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.application.progress.ui.CardApplicationProgressFragment" android:id="@id/fCardApplicationProgress">
+        <argument android:name="isAutoNextEnabled" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.home.ui.CardHomeFragment" android:id="@id/fCardHome">
+        <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.multicard.ui.MultiCardFragment" android:id="@id/fMultiCardHome">
+        <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.multicard.rn.ui.RnMultiCardFragment" android:id="@id/fRnMultiCardHome">
+        <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card.tab_host.ui.CardTabHostFragment" android:id="@id/fCardTabHost">
+        <argument android:name="is_debit_level_up_success" android:defaultValue="false" app:argType="boolean" />
+    </fragment>
+    <dialog android:name="co.mona.android.feature.card.repayment.balancedetails.ui.RepaymentBalanceDetailsFragment" android:id="@id/fRepaymentBalanceDetails">
+        <argument android:name="info" app:argType="co.mona.android.feature.card.repayment.balancedetails.data.model.RepaymentBalanceDetailsInfo" />
+    </dialog>
+    <fragment android:name="co.mona.android.feature.card.application.landing.ui.CardApplicationLandingFragment" android:id="@id/fCardApplicationLanding">
+        <argument android:name="card_application_landing_payload" app:argType="co.mona.android.feature.card.api.data.model.CardApplicationLandingPayload" />
+    </fragment>
+    <activity android:label="CardSettingActivity" android:name="co.mona.android.feature.card.setting.ui.CardSettingActivity" android:id="@id/cardSettingActivity" />
+    <activity android:label="CreditCardSettingActivity" android:name="co.mona.android.feature.card.setting.creditcard.ui.CreditCardSettingActivity" android:id="@id/creditCardSettingActivity" />
+    <activity android:label="CardRepaymentActivity" android:name="co.mona.android.feature.card.repayment.ui.CardRepaymentActivity" android:id="@id/cardRepaymentActivity" />
+</navigation>

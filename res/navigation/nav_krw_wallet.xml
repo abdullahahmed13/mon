@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navKrwWalletNew" app:startDestination="@id/fKrwInitialFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.custom.krw.setup.ui.initial.KrwInitialFragment" android:id="@id/fKrwInitialFragment" />
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.custom.krw.setup.ui.overview.KrwOverviewFragment" android:id="@id/fKrwOverviewFragment" />
+    <fragment android:name="co.mona.android.features.fiat_wallet.impl.custom.krw.setup.ui.verification.KrwArsVerificationFragment" android:id="@id/fKrwVerificationFragment" />
+    <action android:id="@id/actionToKrwOverviewFragment" app:destination="@id/fKrwOverviewFragment" />
+    <action android:id="@id/actionToKrwVerificationFragment" app:destination="@id/fKrwVerificationFragment" />
+</navigation>

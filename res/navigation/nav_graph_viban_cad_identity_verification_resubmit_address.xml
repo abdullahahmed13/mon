@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_viban_cad_identity_verification_resubmit_address.xml" app:startDestination="@id/fCadFiatSetupResidentialAddress"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fCadFiatSetupResidentialAddress" android:name="co.mona.android.features.fiat_wallet.legacy.viban.cad.setup.identityVerification.residentialAddress.CadFiatSetupResidentialAddressFragment" android:id="@id/fCadFiatSetupResidentialAddress" />
+</navigation>

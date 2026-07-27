@@ -1,0 +1,203 @@
+.class public final Lw/b1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/camera/core/impl/UseCaseConfigFactory;
+
+
+# instance fields
+.field public final a:Lw/r1;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Lw/r1;->b(Landroid/content/Context;)Lw/r1;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lw/b1;->a:Lw/r1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getConfig(Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;I)Landroidx/camera/core/impl/Config;
+    .locals 8
+
+    invoke-static {}, Landroidx/camera/core/impl/MutableOptionsBundle;->create()Landroidx/camera/core/impl/MutableOptionsBundle;
+
+    move-result-object v0
+
+    new-instance v1, Landroidx/camera/core/impl/SessionConfig$Builder;
+
+    invoke-direct {v1}, Landroidx/camera/core/impl/SessionConfig$Builder;-><init>()V
+
+    sget-object v2, Lw/r2;->a:[I
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aget v3, v2, v3
+
+    const/4 v4, 0x5
+
+    const/4 v5, 0x3
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x2
+
+    if-eq v3, v6, :cond_2
+
+    if-eq v3, v7, :cond_1
+
+    :cond_0
+    move v3, v6
+
+    goto :goto_0
+
+    :cond_1
+    move v3, v5
+
+    goto :goto_0
+
+    :cond_2
+    if-ne p2, v7, :cond_0
+
+    move v3, v4
+
+    :goto_0
+    invoke-virtual {v1, v3}, Landroidx/camera/core/impl/SessionConfig$Builder;->setTemplateType(I)Landroidx/camera/core/impl/SessionConfig$Builder;
+
+    sget-object v3, Landroidx/camera/core/impl/UseCaseConfig;->OPTION_DEFAULT_SESSION_CONFIG:Landroidx/camera/core/impl/Config$Option;
+
+    invoke-virtual {v1}, Landroidx/camera/core/impl/SessionConfig$Builder;->build()Landroidx/camera/core/impl/SessionConfig;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v3, v1}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    sget-object v1, Landroidx/camera/core/impl/UseCaseConfig;->OPTION_SESSION_CONFIG_UNPACKER:Landroidx/camera/core/impl/Config$Option;
+
+    sget-object v3, Lw/a1;->a:Lw/a1;
+
+    invoke-virtual {v0, v1, v3}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    new-instance v1, Landroidx/camera/core/impl/CaptureConfig$Builder;
+
+    invoke-direct {v1}, Landroidx/camera/core/impl/CaptureConfig$Builder;-><init>()V
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aget v2, v2, v3
+
+    if-eq v2, v6, :cond_4
+
+    if-eq v2, v7, :cond_3
+
+    move v4, v6
+
+    goto :goto_1
+
+    :cond_3
+    move v4, v5
+
+    goto :goto_1
+
+    :cond_4
+    if-ne p2, v7, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    move v4, v7
+
+    :goto_1
+    invoke-virtual {v1, v4}, Landroidx/camera/core/impl/CaptureConfig$Builder;->setTemplateType(I)V
+
+    sget-object p2, Landroidx/camera/core/impl/UseCaseConfig;->OPTION_DEFAULT_CAPTURE_CONFIG:Landroidx/camera/core/impl/Config$Option;
+
+    invoke-virtual {v1}, Landroidx/camera/core/impl/CaptureConfig$Builder;->build()Landroidx/camera/core/impl/CaptureConfig;
+
+    move-result-object v1
+
+    invoke-virtual {v0, p2, v1}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    sget-object p2, Landroidx/camera/core/impl/UseCaseConfig;->OPTION_CAPTURE_CONFIG_UNPACKER:Landroidx/camera/core/impl/Config$Option;
+
+    sget-object v1, Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;->IMAGE_CAPTURE:Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;
+
+    if-ne p1, v1, :cond_6
+
+    sget-object v1, Lw/e2;->b:Lw/e2;
+
+    goto :goto_2
+
+    :cond_6
+    sget-object v1, Lw/h0;->a:Lw/h0;
+
+    :goto_2
+    invoke-virtual {v0, p2, v1}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    sget-object p2, Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;->PREVIEW:Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;
+
+    iget-object v1, p0, Lw/b1;->a:Lw/r1;
+
+    if-ne p1, p2, :cond_7
+
+    invoke-virtual {v1}, Lw/r1;->e()Landroid/util/Size;
+
+    move-result-object p2
+
+    sget-object v2, Landroidx/camera/core/impl/ImageOutputConfig;->OPTION_MAX_RESOLUTION:Landroidx/camera/core/impl/Config$Option;
+
+    invoke-virtual {v0, v2, p2}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    :cond_7
+    invoke-virtual {v1, v6}, Lw/r1;->c(Z)Landroid/view/Display;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/view/Display;->getRotation()I
+
+    move-result p2
+
+    sget-object v1, Landroidx/camera/core/impl/ImageOutputConfig;->OPTION_TARGET_ROTATION:Landroidx/camera/core/impl/Config$Option;
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p2
+
+    invoke-virtual {v0, v1, p2}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    sget-object p2, Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;->VIDEO_CAPTURE:Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;
+
+    if-eq p1, p2, :cond_8
+
+    sget-object p2, Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;->STREAM_SHARING:Landroidx/camera/core/impl/UseCaseConfigFactory$CaptureType;
+
+    if-ne p1, p2, :cond_9
+
+    :cond_8
+    sget-object p1, Landroidx/camera/core/impl/UseCaseConfig;->OPTION_ZSL_DISABLED:Landroidx/camera/core/impl/Config$Option;
+
+    sget-object p2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v0, p1, p2}, Landroidx/camera/core/impl/MutableOptionsBundle;->insertOption(Landroidx/camera/core/impl/Config$Option;Ljava/lang/Object;)V
+
+    :cond_9
+    invoke-static {v0}, Landroidx/camera/core/impl/OptionsBundle;->from(Landroidx/camera/core/impl/Config;)Landroidx/camera/core/impl/OptionsBundle;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_calcute_credit_deposit_collateral_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@color/colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize">
+        <ImageView android:id="@id/backBtn" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="fill_parent" app:srcCompat="@drawable/ic_arrow_back_white_24dp" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/white100" android:gravity="center" android:id="@id/titleTv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <ImageView android:id="@id/closeBtn" android:paddingLeft="@dimen/spacing_normal" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="fill_parent" app:srcCompat="@drawable/ic_close_white_24dp" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/inputLayout" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/continueBtn" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+        <include layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+</LinearLayout>

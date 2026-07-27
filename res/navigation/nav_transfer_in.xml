@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_transfer_in"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.TransferIncentiveFragment" android:id="@id/transferIncentiveFragment">
+        <argument android:name="iraType" android:defaultValue="@null" app:argType="co.mona.android.feature.ira.api.IraAccountType" app:nullable="true" />
+        <action android:id="@id/action_transferIncentiveFragment_to_transferAccountFormFragment" app:destination="@id/transferAccountFormFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.TransferAccountFormFragment" android:id="@id/transferAccountFormFragment">
+        <argument android:name="plaidTransferArgument" android:defaultValue="@null" app:argType="co.mona.android.features.equity_transfer.impl.data.model.uio.plaid_transfer.PlaidTransferAccountFormArgument" app:nullable="true" />
+        <argument android:name="iraTransferArgument" android:defaultValue="@null" app:argType="co.mona.android.features.equity_transfer.impl.data.model.uio.ira.IraTransferArgument" app:nullable="true" />
+        <action android:id="@id/action_transferAccountFormFragment_to_transferConfirmationFragment" app:destination="@id/transferConfirmationFragment" />
+        <action android:id="@id/action_transferAccountFormFragment_to_assetListFragment" app:destination="@id/assetListFragment" />
+        <action android:id="@id/action_transferAccountFormFragment_to_plaidTransferIntroFragment" app:destination="@id/plaidTransferIntroFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+        <action android:id="@id/action_transferAccountFormFragment_to_transferContactSupportFragment" app:destination="@id/transferContactSupportFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.TransferContactSupportFragment" android:id="@id/transferContactSupportFragment">
+        <argument android:name="brokerageName" app:argType="string" app:nullable="true" />
+        <argument android:name="accountTypeString" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.AssetListFragment" android:id="@id/assetListFragment">
+        <argument android:name="assetIds" android:defaultValue="@null" app:argType="string[]" app:nullable="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.confirmation.TransferConfirmationFragment" android:id="@id/transferConfirmationFragment">
+        <argument android:name="transferConfirmationArg" app:argType="co.mona.android.features.equity_transfer.impl.data.model.uio.transfer.TransferConfirmationArg" />
+        <action android:id="@id/action_transferConfirmationFragment_to_transferRequestedFragment" app:destination="@id/transferRequestedFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.TransferRequestedFragment" android:id="@id/transferRequestedFragment">
+        <argument android:name="isIraFlow" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="accountTypeString" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.features.equity_transfer.impl.ui.plaid_transfer.PlaidTransferIntroFragment" android:id="@id/plaidTransferIntroFragment">
+        <argument android:name="plaidTransferIntroArgument" app:argType="co.mona.android.features.equity_transfer.impl.data.model.uio.plaid_transfer.PlaidTransferIntroArgument" />
+        <action android:id="@id/action_plaidTransferIntroFragment_to_transferAccountFormFragment" app:destination="@id/transferAccountFormFragment" app:popUpTo="@id/transferAccountFormFragment" app:popUpToInclusive="true" />
+    </fragment>
+</navigation>

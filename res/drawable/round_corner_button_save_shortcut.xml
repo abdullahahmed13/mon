@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:textColor="@color/colorText" android:state_enabled="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimaryBlue" />
+            <corners android:radius="4.0dip" />
+        </shape>
+    </item>
+    <item android:textColor="@color/colorTextLight4" android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimaryBlue50" />
+            <corners android:radius="4.0dip" />
+        </shape>
+    </item>
+    <item android:textColor="@color/colorText">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimaryBlue" />
+            <corners android:radius="4.0dip" />
+        </shape>
+    </item>
+</selector>

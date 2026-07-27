@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navVibanWithdrawRequest" app:startDestination="@id/fragmentVibanWithdrawRequest"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="VibanWithdrawRequestFragment" android:name="co.mona.android.viban.withdraw.withdrawRequestPopup.request.VibanWithdrawRequestFragment" android:id="@id/fragmentVibanWithdrawRequest">
+        <action android:id="@id/actionToReviewDetailOption" app:destination="@id/fragmentVibanWithdrawReviewDetailOption" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="VibanWithdrawRequestFragment" android:name="co.mona.android.viban.withdraw.withdrawRequestPopup.reviewDetailOption.VibanWithdrawReviewDetailOptionFragment" android:id="@id/fragmentVibanWithdrawReviewDetailOption">
+        <action android:id="@id/actionToCompanyReviewDetail" app:destination="@id/fragmentVibanCompanyReviewDetail" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToIndividualReviewDetail" app:destination="@id/fragmentVibanIndividualReviewDetail" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="VibanWithdrawRequestFragment" android:name="co.mona.android.viban.withdraw.withdrawRequestPopup.companyReviewDetail.VibanCompanyReviewDetailFragment" android:id="@id/fragmentVibanCompanyReviewDetail" />
+    <fragment android:label="VibanWithdrawRequestFragment" android:name="co.mona.android.viban.withdraw.withdrawRequestPopup.individualReviewDetail.VibanIndividualReviewDetailFragment" android:id="@id/fragmentVibanIndividualReviewDetail" />
+</navigation>

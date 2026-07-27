@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rootContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="400.0dip">
+        <include android:id="@id/toolbar_ghost_card" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" layout="@layout/view_bottom_sheet_card_title" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" app:layout_constraintBottom_toTopOf="@id/llPayBtn" app:layout_constraintTop_toBottomOf="@id/toolbar_ghost_card">
+            <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/spendRateLayout" android:background="@drawable/round_corner_outline_text_grey" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp">
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/fiatCurrencyAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/fiatCurrencyCodeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" />
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="@string/crypto_pay_crypto_pay_details__placeholder" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/cryptoAmountLayout" android:padding="@dimen/spacing_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_micro">
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_48" android:textColor="@color/colorTextBlack" android:id="@id/cryptoCurrencyAmountTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:layout_marginRight="@dimen/spacing_micro" android:layout_weight="1.0" />
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_24" android:textColor="@color/colorGrey50" android:id="@id/cryptoCurrencyCodeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.0" />
+                </LinearLayout>
+                <FrameLayout android:orientation="vertical" android:id="@id/walletListContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_40dp" android:minHeight="50.0dip">
+                    <FrameLayout android:id="@id/walletListFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+                    <FrameLayout android:id="@id/placeholderContainer" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+                    <FrameLayout android:id="@id/placeholderContainer2" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+                    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_12" android:textColor="@color/colorText" android:layout_gravity="end" android:id="@id/tvCashback" android:background="@drawable/round_corner_text_green_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:layout_marginRight="@dimen/spacing_12" android:paddingHorizontal="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_micro" />
+                </FrameLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:orientation="vertical" android:id="@id/llPayBtn" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Regular" android:textSize="@dimen/font_size_12" android:textColor="@color/monochrome_gray_600" android:id="@id/tvGhostCardRewardsRemark" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_normal" android:layout_marginHorizontal="@dimen/spacing_normal" />
+            <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal" style="@style/ButtonPrimaryStyle" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/loadingView" android:background="@color/white" android:visibility="gone" android:clickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar_ghost_card">
+            <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

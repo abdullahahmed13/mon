@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preferenceScreen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:layout="@layout/preference_category" android:title="@string/setting_notifications">
+        <SwitchPreference android:layout="@layout/pref_custom" android:title="@string/setting_allow_noti" android:key="notificationPref" />
+    </PreferenceCategory>
+    <PreferenceCategory android:layout="@layout/preference_category" android:title="@string/setting_notifications_type" android:key="notiTypesCatPref">
+        <SwitchPreference android:layout="@layout/pref_custom" android:title="@string/setting_mco_status_updates" android:key="notificationUpdateAndOfferingPref" />
+        <SwitchPreference android:layout="@layout/pref_custom_without_divider" android:title="@string/setting_market_alerts" android:key="notificationMarketAlertsPref" />
+    </PreferenceCategory>
+</PreferenceScreen>

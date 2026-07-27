@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/pin_code_background_selected" />
+    <item android:state_enabled="false">
+        <shape android:padding="10.0dip" android:shape="rectangle">
+            <solid android:color="@color/vibanWithdrawDisabledColor" />
+            <corners android:radius="8.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape android:padding="10.0dip" android:shape="rectangle">
+            <solid android:color="@color/colorText" />
+            <corners android:radius="8.0dip" />
+        </shape>
+    </item>
+</selector>

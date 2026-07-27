@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_exchange_deposit_input_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.compose.ui.platform.ComposeView android:id="@id/composeViewAlertDialog" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <androidx.core.widget.NestedScrollView android:id="@id/cryptoBuyScrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:id="@id/airdropLossAlertContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <FrameLayout android:id="@id/inputFragmentContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+            <TextView android:textSize="@dimen/font_size_11" android:textColor="@color/regent_gray1" android:layout_gravity="center_horizontal" android:id="@id/disclaimerTv" android:tag="binding_1" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_small" android:textAlignment="center" />
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/noteLayout" android:background="@color/colorText" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_transfer_add_note" />
+                <EditText android:theme="@style/App_EditTextStyle_COLOR" android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:textColorHint="@color/colorGrey10" android:id="@id/noteEt" android:tag="binding_2" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:maxLines="1" android:maxLength="100" android:layout_weight="1.0" android:inputType="text" android:textCursorDrawable="@drawable/custom_cursor" />
+            </LinearLayout>
+            <View android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <FrameLayout android:id="@id/walletListFragmentContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:tag="binding_3" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/primaryBtn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" android:text="Buy" style="@style/ButtonPrimaryStyle" />
+        <include layout="@layout/view_custom_keyboard" />
+    </LinearLayout>
+</LinearLayout>

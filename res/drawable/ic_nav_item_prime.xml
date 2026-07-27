@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_nav_item_prime__0" android:pathData="M15.762,5.879H8.226L7.357,9.544H16.667L15.762,5.879Z" />
+    <path android:fillColor="@drawable/$ic_nav_item_prime__1" android:pathData="M14.452,10.099L13.643,12.142L13.881,14.422L12,14.434H10.143L10.393,12.142L9.571,10.099H14.452Z" />
+    <path android:fillColor="@drawable/$ic_nav_item_prime__2" android:pathData="M14.476,12.153L16.679,10.78L19.202,12.584L15.774,18.269H14.417L12.798,16.85V16.124L14.476,14.581V12.153Z" />
+    <path android:fillColor="@drawable/$ic_nav_item_prime__3" android:pathData="M7.333,10.792L9.571,12.153V14.581L11.25,16.124V16.85L9.631,18.291H8.25L4.81,12.584L7.333,10.792Z" />
+    <path android:fillColor="@drawable/$ic_nav_item_prime__4" android:pathData="M12,1L2.024,6.491H2V17.508L11.976,23H12L22,17.508V6.503L12,1ZM3.024,7.059L12,2.123L20.976,7.059V16.941L12,21.877L3.024,16.941V7.059Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_usdc_withdraw_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/ablToolbar" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorText" android:layout_gravity="center" android:id="@id/tvNavigation" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/spacing_16dp" />
+            <co.mona.android.core.ui.view.CenteredTitleToolbar android:id="@id/cttToolbar" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:elevation="0.0dip" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" app:titleTextColor="@color/colorText" />
+            <ImageView android:layout_gravity="center" android:id="@id/ivInfo" android:tag="binding_4" android:focusable="true" android:clickable="true" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_normal" android:foreground="?selectableItemBackground" app:srcCompat="@drawable/ic_question_mark" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <fragment android:name="androidx.navigation.fragment.NavHostFragment" android:id="@id/fNavHost" android:layout_width="fill_parent" android:layout_height="fill_parent" app:defaultNavHost="true" app:navGraph="@navigation/nav_withdraw_usdc" />
+</LinearLayout>

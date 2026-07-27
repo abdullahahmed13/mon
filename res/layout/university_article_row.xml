@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/latestLayout" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/thumbnailIv" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="@dimen/spacing_normal" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorPrimaryBlue" android:id="@id/titleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3333" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorGrey50" android:id="@id/lengthTv" android:paddingRight="@dimen/spacing_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="22222" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/colorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="56.0dip" android:layout_marginTop="@dimen/spacing_normal" />
+</LinearLayout>

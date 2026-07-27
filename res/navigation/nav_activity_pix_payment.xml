@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_activity_pix_pay_purchase" app:startDestination="@id/fragmentPixPaymentConfirmation"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragmentPixPayConfirmation" android:name="co.mona.android.feature.pix.impl.ui.confirmation.PixPayConfirmationFragment" android:id="@id/fragmentPixPaymentConfirmation">
+        <argument android:name="pixTradeParam" app:argType="co.mona.android.feature.pix.api.data.model.uio.PixTradeParam" app:nullable="false" />
+        <action android:id="@id/action_fragmentPixPayConfirmation_to_fragmentPixPayment" app:destination="@id/fragmentPixQrCodePayment" app:popUpTo="@id/fragmentPixPaymentConfirmation" />
+    </fragment>
+    <fragment android:label="fragmentPixPayment" android:name="co.mona.android.feature.pix.impl.ui.qrcode.PixQrcodePaymentFragment" android:id="@id/fragmentPixQrCodePayment">
+        <argument android:name="qrcodeFlowParam" android:defaultValue="@null" app:argType="co.mona.android.feature.pix.api.data.model.uio.QrCodeFlowParam" app:nullable="true" />
+    </fragment>
+</navigation>

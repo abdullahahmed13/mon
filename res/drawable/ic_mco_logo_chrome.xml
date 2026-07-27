@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dip" android:width="35.0dip" android:viewportWidth="35.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h35v40h-35z" />
+        <path android:fillColor="@drawable/$ic_mco_logo_chrome__0" android:pathData="M20.392,20.251L21.8,16.535H13.261L14.699,20.251L14.26,24.418H17.515L20.801,24.403L20.392,20.251Z" />
+        <path android:fillColor="@drawable/$ic_mco_logo_chrome__1" android:pathData="M25.708,17.779L21.846,20.267V24.688L18.893,27.492V28.809L21.739,31.403H24.117L30.113,21.061L25.708,17.779Z" />
+        <path android:fillColor="@drawable/$ic_mco_logo_chrome__2" android:pathData="M24.087,8.876H10.899L9.369,15.529H25.677L24.087,8.876Z" />
+        <path android:fillColor="@drawable/$ic_mco_logo_chrome__3" android:pathData="M13.246,20.267L9.338,17.809L4.918,21.061L10.943,31.432H13.352L16.198,28.809V27.492L13.246,24.688V20.267Z" />
+        <path android:fillColor="@drawable/$ic_mco_logo_chrome__4" android:pathData="M17.502,0L0.044,9.976L0,10V30L17.458,39.977L17.502,40.001L35,30V10L17.502,0ZM1.788,11.024L17.502,2.04L33.216,11.024V28.981L17.502,37.96L1.788,28.981V11.024Z" />
+    </group>
+</vector>

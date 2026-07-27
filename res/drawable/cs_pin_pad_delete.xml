@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="18.0dip" android:width="26.0dip" android:viewportWidth="26.0" android:viewportHeight="18.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:translateX="-252.0" android:translateY="-243.0">
+        <group android:translateY="-1.0">
+            <group android:translateX="252.0" android:translateY="244.0">
+                <path android:pathData="M1.3968562 9l7.8023879 8 14.7914319 0C24.548485 17 25 16.552006 25 16.004911L25 1.9950893C25 1.4467633 24.549954 1 23.990676 1L9.1992441 1 1.3968562 9Z" android:strokeColor="@color/cs_pin_pad_delete_button_stroke" android:strokeWidth="2.0" />
+                <group android:translateX="12.0" android:translateY="5.0">
+                    <path android:pathData="M0.16666667 0.16666667L7.8333333 7.8333333" android:strokeColor="@color/cs_pin_pad_delete_button_stroke" android:strokeWidth="2.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+                    <path android:pathData="M7.8333333 0.16666667L0.16666667 7.8333333" android:strokeColor="@color/cs_pin_pad_delete_button_stroke" android:strokeWidth="2.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+                </group>
+            </group>
+        </group>
+    </group>
+</vector>

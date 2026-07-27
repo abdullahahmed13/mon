@@ -1,0 +1,11 @@
+{
+  "tenantId": "CallsignSDK",
+  "platform": "android",
+  "collectionSettings" : {
+    "collectionTimeout": 2,
+    "switches": [
+      "profilingEnabled",
+      "behaviorEnabled"
+    ]
+  }
+}

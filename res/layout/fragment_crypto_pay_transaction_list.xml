@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/sRefreshLayout" android:tag="layout/fragment_crypto_pay_transaction_list_0" android:background="@color/colorFormBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.appcompat.widget.Toolbar android:id="@id/mainToolbar" android:background="@color/colorPrimary" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_constraintTop_toTopOf="parent" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:theme="@style/ToolbarColoredBackArrow" app:titleTextColor="@color/colorText" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/llTransactionTypeFilter" android:background="@drawable/round_corner_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/mainToolbar">
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="13.0dip" android:tag="binding_1" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100.0dip" android:textAllCaps="true" android:textAlignment="center" android:letterSpacing="0.0" />
+            <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="13.0dip" android:tag="binding_2" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100.0dip" android:textAllCaps="true" android:textAlignment="center" android:letterSpacing="0.0" />
+        </LinearLayout>
+        <RelativeLayout android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="12.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/llTransactionTypeFilter">
+            <FrameLayout android:id="@id/flTransactionList" android:tag="binding_3" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" />
+            <LinearLayout android:orientation="vertical" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="16.0sp" android:textColor="@color/crypto_pay_no_transaction_title_color" android:layout_gravity="center" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" />
+                <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="14.0sp" android:textColor="@color/crypto_pay_no_transaction_description_color" android:layout_gravity="center" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:lineSpacingExtra="6.0sp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

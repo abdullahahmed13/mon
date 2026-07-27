@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_card_purcahse_and_hold_mco_popup.xml" app:startDestination="@id/fPurchaseAndHoldMco"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.purchase_and_hold.PurchaseAndHoldMcoFragment" android:id="@id/fPurchaseAndHoldMco">
+        <action android:id="@id/actionToBuyFeeConfirm" app:destination="@id/fBuyFeeConfirm" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out">
+            <argument android:name="fee_percentage" android:defaultValue="3.5" app:argType="string" />
+            <argument android:name="model_key" app:argType="string" />
+        </action>
+        <action android:id="@id/actionToScanDeposit" app:destination="@id/fDepositCryptoDetailFragment" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.buyAndSell.buy.buyFeeConfirm.BuyFeeConfirmFragment" android:id="@id/fBuyFeeConfirm" />
+    <fragment android:name="co.mona.android.wallet.popup.DepositCryptoDetailV2Fragment" android:id="@id/fDepositCryptoDetailFragment">
+        <action android:id="@id/action_depositCryptoDetailFragment_to_depositCryptoQRFragment" app:destination="@id/depositCryptoQRFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="DepositCryptoQRFragment" android:name="co.mona.android.wallet.popup.DepositCryptoQRFragment" android:id="@id/depositCryptoQRFragment">
+        <argument android:name="qr" app:argType="string" />
+        <argument android:name="title" app:argType="string" />
+    </fragment>
+</navigation>

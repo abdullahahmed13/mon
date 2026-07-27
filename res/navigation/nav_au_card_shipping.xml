@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_au_card_shipping.xml" app:startDestination="@id/fShippingConfirm"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.feature.card_legacy.australia.cardShipping.AuCardShippingAddressConfirmationFragment" android:id="@id/fShippingConfirm">
+        <action android:id="@id/action_fShippingConfirm_to_fShippingEdit" app:destination="@id/fShippingEdit" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:name="co.mona.android.feature.card_legacy.australia.cardShipping.AuCardShippingAddressEditFragment" android:id="@id/fShippingEdit">
+        <action android:id="@id/action_fShippingEdit_to_fAuSelectCountry" app:destination="@id/fAuSelectCountry" app:enterAnim="@anim/nav_default_pop_enter_anim" app:exitAnim="@anim/nav_default_pop_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="co.mona.android.viban.aud.setup.addressForm.AuSelectCountryFragment" android:id="@id/fAuSelectCountry" />
+</navigation>

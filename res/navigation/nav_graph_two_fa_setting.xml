@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_two_fa_setting" app:startDestination="@id/twoFaListingPage"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="twoFaListingPage" android:name="co.mona.android.feature.two_fa.impl.ui.listing.TwoFactorListingFragment" android:id="@id/twoFaListingPage">
+        <argument android:name="isFromMandatory" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="notificationText" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionTwoFaListingPageToTwoFaSetupPage" app:destination="@id/twoFaSetupPage" />
+        <action android:id="@id/actionTwoFaListingPageToEnterTwoFaCodePage" app:destination="@id/enterTwoFaCodePage" />
+        <action android:id="@id/actionTwoFaListingPageRelaunchWhenUpdate2FaSuccess" app:destination="@id/twoFaListingPage" app:popUpTo="@id/twoFaListingPage" app:popUpToInclusive="true">
+            <argument android:name="notificationText" app:argType="string" app:nullable="false" />
+        </action>
+    </fragment>
+    <fragment android:label="twoFaSetupPage" android:name="co.mona.android.feature.two_fa.impl.ui.setup.TwoFactorSetupFragment" android:id="@id/twoFaSetupPage">
+        <argument android:name="entryChannel" android:defaultValue="verify_old_2FA" app:argType="string" />
+        <argument android:name="twoFaSetupData" app:argType="co.mona.android.feature.two_fa.api.data.repository.model.TwoFaSetupData" />
+        <argument android:name="setupScenario" app:argType="co.mona.android.feature.two_fa.impl.ui.setup.TwoFaSetupScenario" app:nullable="false" />
+        <action android:id="@id/actionTwoFaSetupPageToEnterTwoFaCodePage" app:destination="@id/enterTwoFaCodePage" />
+    </fragment>
+    <fragment android:label="enterTwoFaCodePage" android:name="co.mona.android.feature.two_fa.impl.ui.enterCode.EnterTwoFaCodeFragment" android:id="@id/enterTwoFaCodePage">
+        <argument android:name="enterTwoFaBundle" app:argType="co.mona.android.feature.two_fa.impl.ui.enterCode.EnterTwoFaBundle" app:nullable="false" />
+        <action android:id="@id/actionEnterTwoFaCodePageSuccessToTwoFaListingPage" app:destination="@id/twoFaListingPage" app:popUpTo="@id/twoFaListingPage" app:popUpToInclusive="true">
+            <argument android:name="notificationText" app:argType="string" app:nullable="false" />
+        </action>
+        <action android:id="@id/actionEnterTwoFaCodeToSetupTwoFaPage" app:destination="@id/twoFaSetupPage" app:popUpToInclusive="true" />
+    </fragment>
+</navigation>

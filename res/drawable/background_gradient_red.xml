@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/background_app" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="@color/background_app" android:endColor="@color/red_500_a20" android:useLevel="false" android:angle="270.0" android:type="linear" android:centerY="0.7" android:centerColor="@color/background_app" />
+        </shape>
+    </item>
+</layer-list>

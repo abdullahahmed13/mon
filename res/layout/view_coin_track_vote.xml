@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<co.mona.android.feature_coin_track.impl.ui.common.SentimentView android:id="@id/svSentiment" android:tag="layout/view_coin_track_vote_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_normal"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

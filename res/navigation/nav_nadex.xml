@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_nadex"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="PositionDetailFragment" android:name="co.mona.android.nadex.ui.positiondetail.PositionDetailFragment" android:id="@id/positionDetailFragment">
+        <argument android:name="id" app:argType="string" />
+        <argument android:name="coinCode" app:argType="string" />
+        <argument android:name="eventName" android:defaultValue="" app:argType="string" />
+        <argument android:name="toClosePosition" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="toIncreasePosition" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isSimulation" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/navigate_to_positions" app:destination="@id/positionsFragment" />
+    </fragment>
+    <fragment android:label="PositionsFragment" android:name="co.mona.android.nadex.ui.positions.PositionsFragment" android:id="@id/positionsFragment">
+        <argument android:name="initialPage" android:defaultValue="0" app:argType="integer" />
+        <argument android:name="showDisableVerificationDialog" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="product" app:argType="co.mona.android.nadex.data.model.PredictionMarketProduct" />
+        <action android:id="@id/navigate_to_position_detail" app:destination="@id/positionDetailFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.nadex.ui.terms.TermsFragment" android:id="@id/termsFragment">
+        <argument android:name="onboardingProduct" app:argType="co.mona.android.nadex.data.model.KycOnboardingProduct" />
+        <argument android:name="finishActivity" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/action_terms_to_success" app:destination="@id/successResultFragment" app:launchSingleTop="true" app:popUpTo="@id/termsFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.nadex.ui.terms.SuccessResultFragment" android:id="@id/successResultFragment">
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="subtitle" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="description" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="imageRes" app:argType="reference" />
+        <argument android:name="finishActivity" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="onboardingProduct" app:argType="co.mona.android.nadex.data.model.KycOnboardingProduct" />
+    </fragment>
+</navigation>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clRoot" android:tag="layout/fragment_coins_container_0" android:layout_width="fill_parent" android:layout_height="fill_parent" app:theme="@style/ThemeOverlay.AppCompat.Dark"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srlContents" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/etSearch">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:nestedScrollingEnabled="true">
+            <androidx.compose.ui.platform.ComposeView android:id="@id/cvNoResult" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <androidx.compose.ui.platform.ComposeView android:id="@id/cvGlobalStats" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/llCoinTab" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.5" app:layout_constraintTop_toBottomOf="@id/cvGlobalStats">
+                <com.google.android.material.tabs.TabLayout android:id="@id/tlCoinsTabs" android:layout_width="fill_parent" android:layout_height="@dimen/space_xl" android:layout_marginTop="@dimen/space_md" android:layout_marginBottom="@dimen/space_xs" android:minHeight="@dimen/space_xl" app:tabBackground="@drawable/bg_coins_tabs_selector" app:tabIndicatorHeight="0.0dip" app:tabMode="scrollable" app:tabPaddingBottom="@dimen/spacing_8dp" app:tabPaddingEnd="@dimen/spacing_16dp" app:tabPaddingStart="@dimen/spacing_16dp" app:tabPaddingTop="@dimen/spacing_8dp" app:tabSelectedTextColor="@android:color/white" app:tabTextAppearance="@style/SubtitleEmphasis" />
+                <androidx.viewpager2.widget.ViewPager2 android:id="@id/vpCoinsTabs" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </LinearLayout>
+            <androidx.compose.ui.platform.ComposeView android:id="@id/cvLoadingSkeleton" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/cvGlobalStats" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvCoins" android:paddingBottom="@dimen/space_md" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <androidx.compose.ui.platform.ComposeView android:id="@id/etSearch" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/flContainer" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

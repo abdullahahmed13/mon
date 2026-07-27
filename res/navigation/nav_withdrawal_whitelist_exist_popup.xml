@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_withdrawal_whitelist_exist_popup.xml" app:startDestination="@id/fCryptoWithdrawalBottomSheetFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.transfer.cryptoWithdrawalDrawer.ui.CryptoWithdrawalBottomSheetFragment" android:id="@id/fCryptoWithdrawalBottomSheetFragment" />
+    <fragment android:name="co.mona.android.transfer.withdrawal.WithdrawalExistWalletTravelRuleFragment" android:id="@id/fWithdrawalExistWalletTravelRuleFragment">
+        <argument android:name="ADDRESS_TYPE" android:defaultValue="WALLET" app:argType="co.mona.android.transfer.withdrawal.WithdrawalExistWalletTravelRuleViewModel$AddressType" />
+        <action android:id="@id/actionToTravelRuleWalletTypeSearchFragment" app:destination="@id/fTravelRuleWalletTypeSearchFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fWithdrawalExistWalletTravelRuleFragment" />
+        <action android:id="@id/actionToTravelRuleSelectCountryFragment" app:destination="@id/fTravelRuleSelectCountryFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fWithdrawalExistWalletTravelRuleFragment" />
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.withdrawal.TravelRuleWalletTypeSearchFragment" android:id="@id/fTravelRuleWalletTypeSearchFragment">
+        <argument android:name="travelRuleScene" android:defaultValue="WITHDRAWAL" app:argType="co.mona.android.transfer.model.travelRule.TravelRuleScene" />
+    </fragment>
+    <fragment android:name="co.mona.android.transfer.travelRule.ui.TravelRuleSelectCountryFragment" android:id="@id/fTravelRuleSelectCountryFragment" />
+    <fragment android:name="co.mona.android.transfer.withdrawal.AddWithdrawalWhitelistSelectTypeFragment" android:id="@id/fAddWithdrawalWhitelistSelectTypeFragment" />
+    <action android:id="@id/actionToCryptoWithdrawalBottomSheetFragment" app:destination="@id/fCryptoWithdrawalBottomSheetFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+</navigation>

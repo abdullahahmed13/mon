@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/cs_spacing_big" android:topRightRadius="@dimen/cs_spacing_big" />
+    <solid android:color="@color/cs_bottom_sheet_background" />
+</shape>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navigation_graph_crypto_transfer_fragment" app:startDestination="@id/currencyListContainerFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="CurrencyListContainerFragment" android:name="co.mona.android.currencylist.CurrencyListContainerFragment" android:id="@id/currencyListContainerFragment">
+        <action android:id="@id/action_currencyListContainerFragment_to_transferInputFragment" app:destination="@id/transferInputFragment" app:enterAnim="@android:anim/fade_in" app:exitAnim="@android:anim/fade_out" app:popEnterAnim="@android:anim/fade_in" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/action_set_transfer_input_as_start_destination" app:destination="@id/transferInputFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_right" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/currencyListContainerFragment" app:popUpToInclusive="true" />
+        <argument android:name="model_key" app:argType="string" />
+        <argument android:name="ARG_FEATURE" app:argType="string" />
+    </fragment>
+    <fragment android:label="CurrencyListContainerFragment" android:name="co.mona.android.transfer.popup.TransferInputFragment" android:id="@id/transferInputFragment">
+        <action android:id="@id/action_transferInputFragment_to_transferInputRedEnvelopeFragment" app:destination="@id/transferInputRedEnvelopeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_right" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/currencyListContainerFragment" />
+    </fragment>
+    <fragment android:label="TransferInputRedEnvelopeFragment" android:name="co.mona.android.transfer.popup.TransferInputRedEnvelopeFragment" android:id="@id/transferInputRedEnvelopeFragment" />
+</navigation>

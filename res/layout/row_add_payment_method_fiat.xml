@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rlAddFiatWallet" android:tag="layout/row_add_payment_method_fiat_0" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/spacing_14dp" android:textColor="@color/colorText" android:gravity="center" android:id="@id/tvSymbol" android:tag="binding_1" android:background="@drawable/round_corner_text_primary_blue" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="@dimen/spacing_normal" android:includeFontPadding="false" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/slidinguppanel_background_color" android:id="@id/tvWalletName" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/tvSymbol" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/llFiatWalletDescriptionList" android:paddingLeft="@dimen/spacing_40dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/tvWalletName">
+        <TextView android:textColor="@color/monochrome_gray_700" android:id="@id/tvWalletDescription" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" />
+        <TextView android:textColor="@color/monochrome_gray_700" android:id="@id/tvWalletDurationFee" android:tag="binding_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" />
+        <TextView android:textColor="@color/monochrome_gray_700" android:id="@id/tvWalletLimit" android:tag="binding_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" />
+    </LinearLayout>
+</RelativeLayout>

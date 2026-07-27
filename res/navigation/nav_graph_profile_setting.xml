@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_profile_setting" app:startDestination="@id/profileSettingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="ProfileSettingFragment" android:name="co.mona.android.profile_setting.ui.ProfileSettingFragment" android:id="@id/profileSettingFragment">
+        <action android:id="@id/actionSettingToAccount" app:destination="@id/profileSettingAccountFragment" />
+        <action android:id="@id/actionSettingToNewNotification" app:destination="@id/profileNotificationFragmentNew" />
+        <action android:id="@id/actionSettingToOldNotification" app:destination="@id/profileNotificationFragmentOld" />
+        <action android:id="@id/actionSettingToCustomization" app:destination="@id/profileSettingCustomizationFragment" />
+        <action android:id="@id/actionSettingToSupport" app:destination="@id/profileSettingSupportFragment" />
+        <action android:id="@id/actionSettingToAbout" app:destination="@id/profileSettingAboutFragment" />
+        <action android:id="@id/actionSettingToSecurityLanding" app:destination="@id/securityLandingFragment" />
+    </fragment>
+    <fragment android:label="ProfileSettingAccountFragment" android:name="co.mona.android.profile_setting.ui.account.ProfileSettingAccountFragment" android:id="@id/profileSettingAccountFragment">
+        <argument android:name="deepLinkDestination" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionAccountToPersonal" app:destination="@id/profileSettingAccountPersonalFragment" />
+        <action android:id="@id/actionAccountToLanguage" app:destination="@id/languageSettingFragment" />
+        <action android:id="@id/actionAccountToDisplayCurrency" app:destination="@id/profileSettingDisplayCurrencyFragment" />
+        <action android:id="@id/actionAccountToRefundCurrencyFragment" app:destination="@id/refundCurrencyFragment" />
+        <action android:id="@id/actionAccountToPayStringEntry" app:destination="@id/payStringEntryFragment" />
+        <action android:id="@id/actionAccountToManageConnects" app:destination="@id/manageConnectsFragment" />
+        <action android:id="@id/actionAccountToAccountClosure" app:destination="@id/profileSettingAccountClosureFragment" />
+        <action android:id="@id/action_profileSettingAccountFragment_to_profileSettingDividendPayoutCurrencyFragment" app:destination="@id/profileSettingDividendPayoutCurrencyFragment" />
+        <action android:id="@id/action_profileSettingAccountFragment_to_securitiesLendingProgrammeFragment" app:destination="@id/securitiesLendingProgrammeFragment" app:popUpTo="@id/profileSettingAccountFragment" />
+        <action android:id="@id/action_profileSettingAccountFragment_to_equityStatementFragment" app:destination="@id/equityStatementFragment" app:popUpTo="@id/profileSettingAccountFragment" />
+    </fragment>
+    <fragment android:label="AccountClosureHomeFragment" android:name="co.mona.android.profile_setting.ui.account.closure.AccountClosureHomeFragment" android:id="@id/profileSettingAccountClosureFragment">
+        <action android:id="@id/actionBackToAccountSetting" app:destination="@id/profileSettingAccountFragment" app:popUpTo="@id/profileSettingAccountFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="ProfileNotificationFragmentNew" android:name="co.mona.android.profile_setting.ui.notification.list.ProfileNotificationFragment" android:id="@id/profileNotificationFragmentNew">
+        <argument android:name="category" android:defaultValue="@null" app:argType="co.mona.android.profile_setting.data.model.uio.notification.NotificationCategory" app:nullable="true" />
+    </fragment>
+    <fragment android:label="ProfileNotificationFragmentOld" android:name="co.mona.android.profile_setting.ui.notification.LegacyProfileSettingNotificationFragment" android:id="@id/profileNotificationFragmentOld" />
+    <fragment android:label="ProfileSettingCustomizationFragment" android:name="co.mona.android.profile_setting.ui.customization.ProfileSettingCustomizationFragment" android:id="@id/profileSettingCustomizationFragment" />
+    <fragment android:label="ProfileSettingSupportFragment" android:name="co.mona.android.profile_setting.ui.support.ProfileSettingSupportFragment" android:id="@id/profileSettingSupportFragment">
+        <action android:id="@id/actionAccountToPersonal" app:destination="@id/profileSettingAccountPersonalFragment" />
+        <action android:id="@id/actionToDepositRecoveryHistory" app:destination="@id/depositRecoveryHistoryFragment" />
+    </fragment>
+    <fragment android:label="DepositRecoveryHistoryFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoveryHistoryFragment" android:id="@id/depositRecoveryHistoryFragment">
+        <action android:id="@id/actionToDepositRecoveryStatusSelection" app:destination="@id/depositRecoveryStatusSelectionFragment" />
+        <action android:id="@id/actionToDepositRecoveryReviewDetail" app:destination="@id/depositRecoveryReviewDetailFragment">
+            <argument android:name="reviewId" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="DepositRecoveryStatusSelectionFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoveryStatusSelectionFragment" android:id="@id/depositRecoveryStatusSelectionFragment">
+        <action android:id="@id/actionToDepositRecoveryRequireReview" app:destination="@id/depositRecoveryRequireReviewFragment" />
+        <action android:id="@id/actionToDepositRecoveryByTxHash" app:destination="@id/depositRecoveryByTxHashFragment" />
+    </fragment>
+    <fragment android:label="DepositRecoveryByTxHashFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoveryByTxHashFragment" android:id="@id/depositRecoveryByTxHashFragment">
+        <action android:id="@id/actionToDepositRecoveryReviewDetail" app:destination="@id/depositRecoveryReviewDetailFragment">
+            <argument android:name="reviewId" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+            <argument android:name="showDuplicateMessage" android:defaultValue="false" app:argType="boolean" />
+            <argument android:name="reviewResult" android:defaultValue="@null" app:argType="co.mona.android.core.data.model.DepositRecoveryReviewResult" app:nullable="true" />
+        </action>
+        <action android:id="@id/actionToDepositRecoveryRequireReview" app:destination="@id/depositRecoveryRequireReviewFragment">
+            <argument android:name="txHash" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="DepositRecoveryRequireReviewFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoveryRequireReviewFragment" android:id="@id/depositRecoveryRequireReviewFragment">
+        <argument android:name="txHash" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionToDepositRecoverySearch" app:destination="@id/depositRecoverySearchFragment">
+            <argument android:name="searchType" android:defaultValue="NONE" app:argType="co.mona.android.profile_setting.data.model.uio.support.depositRecovery.DepositRecoverySearchType" />
+        </action>
+        <action android:id="@id/actionToDepositRecoveryReviewDetail" app:destination="@id/depositRecoveryReviewDetailFragment">
+            <argument android:name="reviewId" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+            <argument android:name="showDuplicateMessage" android:defaultValue="false" app:argType="boolean" />
+            <argument android:name="reviewResult" android:defaultValue="@null" app:argType="co.mona.android.core.data.model.DepositRecoveryReviewResult" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="DepositRecoverySearchFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoverySearchFragment" android:id="@id/depositRecoverySearchFragment">
+        <argument android:name="searchType" android:defaultValue="NONE" app:argType="co.mona.android.profile_setting.data.model.uio.support.depositRecovery.DepositRecoverySearchType" />
+    </fragment>
+    <fragment android:label="DepositRecoveryReviewDetailFragment" android:name="co.mona.android.profile_setting.ui.support.depositRecovery.DepositRecoveryReviewDetailFragment" android:id="@id/depositRecoveryReviewDetailFragment">
+        <argument android:name="reviewId" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="showDuplicateMessage" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="reviewResult" android:defaultValue="@null" app:argType="co.mona.android.core.data.model.DepositRecoveryReviewResult" app:nullable="true" />
+        <action android:id="@id/actionBackToDepositRecoveryHistory" app:destination="@id/depositRecoveryHistoryFragment" app:popUpTo="@id/depositRecoveryHistoryFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="profileSettingAboutFragment" android:name="co.mona.android.profile_setting.ui.about.ProfileSettingAboutFragment" android:id="@id/profileSettingAboutFragment">
+        <action android:id="@id/actionAboutToTnc" app:destination="@id/profileSettingTncFragment" />
+    </fragment>
+    <fragment android:label="ProfileSettingTncFragment" android:name="co.mona.android.profile_setting.ui.about.tnc.ProfileSettingTncFragment" android:id="@id/profileSettingTncFragment" />
+    <fragment android:label="ProfileSettingAccountPersonalFragment" android:name="co.mona.android.profile_setting.ui.account.personalInfo.ProfileSettingAccountPersonalFragment" android:id="@id/profileSettingAccountPersonalFragment">
+        <action android:id="@id/actionAccountPersonalToEmailConfirm" app:destination="@id/profileSettingEmailConfirmFragment" />
+        <argument android:name="snack_message" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="ProfileSettingEmailConfirmFragment" android:name="co.mona.android.profile_setting.ui.account.personalInfo.ProfileSettingEmailConfirmFragment" android:id="@id/profileSettingEmailConfirmFragment">
+        <argument android:name="email" app:argType="string" />
+        <argument android:name="type" app:argType="string" />
+    </fragment>
+    <fragment android:label="ProfileSettingPhoneUpdateFragment" android:name="co.mona.android.profile_setting.ui.account.personalInfo.ProfileSettingPhoneUpdateFragment" android:id="@id/profileSettingPhoneUpdateFragment">
+        <argument android:name="token" app:argType="string" />
+        <action android:id="@id/actionPhoneUpdateToPhoneUpdateOtp" app:destination="@id/profileSettingPhoneUpdateOtpFragment" />
+    </fragment>
+    <fragment android:label="ProfileSettingPhoneUpdateOtpFragment" android:name="co.mona.android.profile_setting.ui.account.personalInfo.ProfileSettingPhoneUpdateOtpFragment" android:id="@id/profileSettingPhoneUpdateOtpFragment">
+        <argument android:name="fullPhoneNumber" app:argType="string" />
+        <argument android:name="token" app:argType="string" />
+        <action android:id="@id/actionPhoneUpdateOtpToAccountPersonal" app:destination="@id/profileSettingAccountPersonalFragment" app:popUpTo="@id/profileSettingAccountPersonalFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="ProfileSettingEmailUpdateFragment" android:name="co.mona.android.profile_setting.ui.account.personalInfo.ProfileSettingEmailUpdateFragment" android:id="@id/profileSettingEmailUpdateFragment">
+        <argument android:name="token" app:argType="string" />
+        <action android:id="@id/actionEmailUpdateToEmailConfirm" app:destination="@id/profileSettingEmailConfirmFragment" />
+    </fragment>
+    <fragment android:label="LanguageSettingFragment" android:name="co.mona.android.profile_setting.ui.account.language.LanguageSettingFragment" android:id="@id/languageSettingFragment" />
+    <fragment android:label="ProfileSettingDisplayCurrencyFragment" android:name="co.mona.android.profile_setting.ui.account.displaycurrency.ProfileSettingDisplayCurrencyFragment" android:id="@id/profileSettingDisplayCurrencyFragment" />
+    <fragment android:label="RefundCurrencyFragment" android:name="co.mona.android.profile_setting.ui.account.refundCurrency.RefundCurrencyFragment" android:id="@id/refundCurrencyFragment" />
+    <fragment android:label="ManageConnectsFragment" android:name="co.mona.android.originpay.ui.manage.ManageConnectsFragment" android:id="@id/manageConnectsFragment">
+        <argument android:name="connectEntity" android:defaultValue="@null" app:argType="co.mona.android.originpay.api.data.model.uio.ConnectEntity" app:nullable="true" />
+    </fragment>
+    <fragment android:label="PayStringEntryFragment" android:name="co.mona.android.payid.ui.PayStringEntryFragment" android:id="@id/payStringEntryFragment" />
+    <fragment android:label="ProfileSettingSecurityLandingFragment" android:name="co.mona.android.profile_setting.ui.security.ProfileSettingSecurityLandingFragment" android:id="@id/securityLandingFragment">
+        <argument android:name="deeplinkEntry" android:defaultValue="@null" app:argType="co.mona.android.profile_setting.data.model.uio.security.landing.SecurityLandingDeeplinkEntry" app:nullable="true" />
+        <argument android:name="entryChannel" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <action android:id="@id/actionSecurityLandingToAntiPhishing" app:destination="@id/antiPhishingFragment" />
+        <action android:id="@id/actionSecurityToDeviceRecordListEntry" app:destination="@id/securityDeviceRecordListFragment" />
+        <action android:id="@id/actionSecurityToDerivativesEntry" app:destination="@id/securityDerivativesFragment" />
+        <action android:id="@id/actionSecurityToAccountActivityEntry" app:destination="@id/securityAccountActivityHomeFragment" />
+        <action android:id="@id/actionSecurityToPasskeyListEntry" app:destination="@id/passkeyListFragment" />
+        <action android:id="@id/actionSecurityToSingleSignOnFragment" app:destination="@id/singleSignOnFragment" />
+    </fragment>
+    <fragment android:label="SecurityDerivativesFragment" android:name="co.mona.android.profile_setting.ui.security.derivatives.SecurityDerivativesFragment" android:id="@id/securityDerivativesFragment" />
+    <fragment android:label="SingleSignOnFragment" android:name="co.mona.android.profile_setting.ui.security.single_sign_on.SingleSignOnFragment" android:id="@id/singleSignOnFragment" />
+    <fragment android:label="ProfileSettingAntiPhishingFragment" android:name="co.mona.android.profile_setting.ui.security.antiphising.ProfileSettingAntiPhishingFragment" android:id="@id/antiPhishingFragment" />
+    <fragment android:label="DeviceRecordListFragment" android:name="co.mona.android.profile_setting.ui.security.devices.DeviceRecordListFragment" android:id="@id/securityDeviceRecordListFragment">
+        <action android:id="@id/actionSecurityToDeviceRecordDetailEntry" app:destination="@id/securityDeviceRecordDetailFragment" app:popUpTo="@id/securityDeviceRecordListFragment">
+            <argument android:name="device" app:argType="co.mona.android.feature_setting.domain.repository.model.apiResponse.DeviceRecordResponse$Device" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="DeviceRecordDetailFragment" android:name="co.mona.android.profile_setting.ui.security.devices.DeviceRecordDetailFragment" android:id="@id/securityDeviceRecordDetailFragment">
+        <argument android:name="device" android:defaultValue="@null" app:argType="co.mona.android.feature_setting.domain.repository.model.apiResponse.DeviceRecordResponse$Device" app:nullable="true" />
+        <argument android:name="entryType" android:defaultValue="SETTINGS_MENU" app:argType="co.mona.android.profile_setting.data.model.uio.security.devices.TrustedDeviceEntryType" />
+    </fragment>
+    <fragment android:label="AccountActivityHomeFragment" android:name="co.mona.android.profile_setting.ui.security.accountActivity.AccountActivityHomeFragment" android:id="@id/securityAccountActivityHomeFragment" />
+    <fragment android:label="PasskeyInfoFragment" android:name="co.mona.android.profile_setting.ui.security.passkey.PasskeyInfoFragment" android:id="@id/passkeyInfoFragment">
+        <argument android:name="entryChannel" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="registerOption" android:defaultValue="@null" app:argType="co.mona.android.feature.passkeys.api.data.model.PasskeyRegisterOption" app:nullable="true" />
+        <action android:id="@id/actionToPasskeyList" app:destination="@id/passkeyListFragment" app:popUpTo="@id/passkeyListFragment" app:popUpToInclusive="true">
+            <argument android:name="showReachedLimitError" android:defaultValue="false" app:argType="boolean" />
+        </action>
+        <action android:id="@id/actionToPasskeyTwoFaVerification" app:destination="@id/passkeyTwoFaVerification">
+            <argument android:name="registerOption" android:defaultValue="@null" app:argType="co.mona.android.feature.passkeys.api.data.model.PasskeyRegisterOption" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="PasskeyListFragment" android:name="co.mona.android.profile_setting.ui.security.passkey.PasskeyListFragment" android:id="@id/passkeyListFragment">
+        <argument android:name="entryChannel" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="showReachedLimitError" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/actionToPasskeyInfo" app:destination="@id/passkeyInfoFragment" app:popUpTo="@id/passkeyListFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/actionToAddPasskey" app:destination="@id/passkeyInfoFragment" />
+    </fragment>
+    <fragment android:label="PasskeyTwoFaVerificationFragment" android:name="co.mona.android.profile_setting.ui.security.passkey.PasskeyTwoFaVerificationFragment" android:id="@id/passkeyTwoFaVerification">
+        <argument android:name="registerOption" android:defaultValue="@null" app:argType="co.mona.android.feature.passkeys.api.data.model.PasskeyRegisterOption" app:nullable="true" />
+        <action android:id="@id/actionBackToPasskeyInfo" app:destination="@id/passkeyInfoFragment" app:popUpTo="@id/passkeyInfoFragment" app:popUpToInclusive="true">
+            <argument android:name="registerOption" android:defaultValue="@null" app:argType="co.mona.android.feature.passkeys.api.data.model.PasskeyRegisterOption" app:nullable="true" />
+        </action>
+    </fragment>
+    <fragment android:label="AccountStatementListFragment" android:name="co.mona.android.profile_setting.ui.account.documents.AccountStatementFragment" android:id="@id/profileSettingAccountStatementListFragment" />
+    <fragment android:label="ProfileSettingDividendPayoutCurrencyFragment" android:name="co.mona.android.profile_setting.ui.account.dividend.ProfileSettingDividendPayoutCurrencyFragment" android:id="@id/profileSettingDividendPayoutCurrencyFragment" />
+    <fragment android:label="SecuritiesLendingProgrammeFragment" android:name="co.mona.android.profile_setting.ui.account.lending.SecuritiesLendingProgrammeFragment" android:id="@id/securitiesLendingProgrammeFragment" />
+    <fragment android:label="EquityStatementSettingFragment" android:name="co.mona.android.profile_setting.ui.account.statement.EquityStatementSettingFragment" android:id="@id/equityStatementSettingFragment">
+        <argument android:name="statementType" app:argType="co.mona.android.profile_setting.usecase.statement.EquityStatementType" app:nullable="false" />
+    </fragment>
+    <fragment android:label="EquityStatementFragment" android:name="co.mona.android.profile_setting.ui.account.statement.EquityStatementFragment" android:id="@id/equityStatementFragment">
+        <action android:id="@id/action_equityStatementFragment_to_equityStatementSettingFragment" app:destination="@id/equityStatementSettingFragment" app:popUpTo="@id/equityStatementFragment" />
+        <argument android:name="statementType" app:argType="co.mona.android.profile_setting.usecase.statement.EquityStatementType" app:nullable="false" />
+    </fragment>
+</navigation>

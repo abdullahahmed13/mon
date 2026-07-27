@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphCryptoPayAirtimeOrder" app:startDestination="@id/fLoadingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="LoadingFragment" android:name="co.mona.android.feature.pay.cryptoPay.airtime.popup.LoadingFragment" android:id="@id/fLoadingFragment">
+        <action android:id="@id/action_set_airtime_order_as_start_destination" app:destination="@id/fAirtimeOrderActionFragment" app:enterAnim="@anim/move_up_fade_in" app:exitAnim="@anim/move_down_fade_out" app:popEnterAnim="@anim/move_up_fade_in" app:popExitAnim="@anim/move_down_fade_out" app:popUpTo="@id/fLoadingFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_set_airtime_tnc_as_start_destination" app:destination="@id/fAirtimeOrderAgreeTncFragment" app:enterAnim="@anim/move_up_fade_in" app:exitAnim="@anim/move_down_fade_out" app:popEnterAnim="@anim/move_up_fade_in" app:popExitAnim="@anim/move_down_fade_out" app:popUpTo="@id/fLoadingFragment" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="AirtimeOrderActionFragment" android:name="co.mona.android.feature.pay.cryptoPay.airtime.popup.AirtimeOrderActionFragment" android:id="@id/fAirtimeOrderActionFragment" />
+    <fragment android:label="AirtimeOrderAgreeTncFragment" android:name="co.mona.android.feature.pay.cryptoPay.airtime.popup.AirtimeOrderAgreeTncFragment" android:id="@id/fAirtimeOrderAgreeTncFragment">
+        <action android:id="@id/action_fAirtimeOrderAgreeTncFragment_to_fAirtimeOrderActionFragment" app:destination="@id/fAirtimeOrderActionFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+</navigation>

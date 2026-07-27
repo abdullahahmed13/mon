@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/row_mandatory_terms_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="locale" android:paddingVertical="@dimen/spacing_small"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:gravity="center" android:id="@id/cbAcceptTerms" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/white100" android:id="@id/tvCheckboxMessage" android:layout_width="fill_parent" android:layout_height="fill_parent" android:lineSpacingExtra="@dimen/line_spacing_extra_4" android:textDirection="locale" android:textAlignment="viewStart" android:layout_marginStart="@dimen/spacing_small" android:layout_marginEnd="@dimen/spacing_normal" android:paddingVertical="@dimen/spacing_small" />
+</LinearLayout>

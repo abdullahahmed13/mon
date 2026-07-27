@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/fragment_viban_wallet_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/refreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.core.widget.NestedScrollView android:orientation="vertical" android:id="@id/scrollView" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.google.android.material.appbar.MaterialToolbar android:layout_gravity="right|center" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?actionBarSize" app:layout_constraintTop_toTopOf="parent" app:layout_scrollFlags="scroll|enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:titleCentered="true" app:titleTextColor="@color/colorText">
+                    <ImageButton android:layout_gravity="right" android:id="@id/ibInfo" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginRight="16.0dip" android:foreground="@drawable/gradient_btn_reaction" android:filterTouchesWhenObscured="true" app:srcCompat="@drawable/info_circle" app:tint="@color/colorText" />
+                </com.google.android.material.appbar.MaterialToolbar>
+                <LinearLayout android:orientation="vertical" android:tag="binding_1" android:background="@color/colorText" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:orientation="vertical" android:tag="binding_2" android:background="@drawable/background_gradient" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/mainBalanceLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip">
+                            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/white60" android:id="@id/mainSymbolTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_micro" android:text="" />
+                            <TextView android:textSize="@dimen/font_size_32" android:textColor="@color/white100" android:id="@id/mainBalanceTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+                            <TextView android:textSize="@dimen/font_size_24" android:textColor="@color/white60" android:id="@id/mainUnitTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_micro" android:text="--" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_normal" android:layout_marginRight="@dimen/spacing_normal">
+                            <co.mona.android.core.ui.view.ActionButtonView android:gravity="center" android:id="@id/buyCryptoBtn" android:tag="binding_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:image="@drawable/ic_top_up_action" />
+                            <co.mona.android.core.ui.view.ActionButtonView android:gravity="center" android:id="@id/abvSellCrypto" android:tag="binding_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:image="@drawable/ic_sell_action" />
+                            <co.mona.android.core.ui.view.ActionButtonView android:gravity="center" android:id="@id/topUpCardBtn" android:tag="binding_5" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:image="@drawable/ic_transfer_action" />
+                            <co.mona.android.core.ui.view.ActionButtonView android:gravity="center" android:id="@id/abvTransfer" android:tag="binding_6" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:image="@drawable/ic_deposit_action" />
+                        </LinearLayout>
+                        <include android:id="@id/vInstantDeposit" layout="@layout/view_instant_deposit" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvWalletBreakdown" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/spacing_normal" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                    </LinearLayout>
+                    <FrameLayout android:id="@id/transactionListContainer" android:tag="binding_8" android:background="@color/white100" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="50.0dip" />
+                    <include android:id="@id/viewFiatWalletApplicationDialog" layout="@layout/view_fiat_wallet_application_dialog" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/llReactivateInstantDeposit" android:tag="binding_9" android:background="@color/colorError" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/font_size_13" android:textColor="@color/colorText" android:tag="binding_10" android:padding="@dimen/spacing_16dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/line_spacing_extra_4" />
+        <TextView android:textSize="@dimen/font_size_13" android:textColor="@color/colorText" android:layout_gravity="center" android:id="@id/tvResolveNow" android:tag="binding_11" android:background="@color/negativeBgColor3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/spacing_16dp" android:paddingHorizontal="@dimen/spacing_8dp" android:paddingVertical="@dimen/spacing_6dp" />
+    </LinearLayout>
+</RelativeLayout>

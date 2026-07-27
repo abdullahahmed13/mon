@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="@drawable/$ic_wrap_transfer__0" android:pathData="M23.816,13.769C24.009,13.566 23.998,13.245 23.792,13.056L15.862,5.77C15.542,5.476 15.024,5.703 15.024,6.138V8.6H9.667C9.391,8.6 9.167,8.824 9.167,9.1V18.9C9.167,19.176 9.391,19.4 9.667,19.4H15.024V21.75C15.024,22.201 15.575,22.422 15.886,22.095L23.816,13.769Z" />
+        <path android:fillColor="@drawable/$ic_wrap_transfer__1" android:pathData="M0.538,9.137C0.229,8.751 0.247,8.198 0.581,7.834L5.299,2.696C5.852,2.094 6.857,2.485 6.857,3.303C6.857,3.799 7.259,4.2 7.754,4.2H11C11.552,4.2 12,4.648 12,5.2V12.8C12,13.353 11.552,13.8 11,13.8H7.69C7.23,13.8 6.857,14.173 6.857,14.634C6.857,15.42 5.867,15.768 5.375,15.155L0.538,9.137Z" />
+        <path android:fillColor="@drawable/$ic_wrap_transfer__2" android:pathData="M12,8.6V13.5C12,13.666 11.866,13.8 11.7,13.8H9.167V9.1C9.167,8.824 9.391,8.6 9.667,8.6H12Z" android:fillType="evenOdd" />
+    </group>
+</vector>

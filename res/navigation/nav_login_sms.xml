@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_login_sms"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="co.mona.android.loginSmsOtp.LoginEmailVerifiedFragment" android:id="@id/fLoginEmailVerified">
+        <action android:id="@id/actionToLoginOtpVerify" app:destination="@id/fLoginOtpVerifySms" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToLoginOtpChangePhone" app:destination="@id/fLoginOtpChangePhone" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.loginSmsOtp.ui.otpVerifySms.LoginOtpVerifySmsFragment" android:id="@id/fLoginOtpVerifySms">
+        <action android:id="@id/actionToLoginOtpVerified" app:destination="@id/fPhoneOtpVerified" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.loginSmsOtp.LoginPhoneVerifiedFragment" android:id="@id/fPhoneOtpVerified">
+        <argument android:name="otpVerifiedType" android:defaultValue="@null" app:argType="co.mona.android.loginSmsOtp.data.model.uio.changePhoneNumber.LoginOtpVerifiedType" app:nullable="true" />
+    </fragment>
+    <fragment android:name="co.mona.android.loginSmsOtp.ui.changePhoneNumber.LoginOtpChangePhoneFragment" android:id="@id/fLoginOtpChangePhone">
+        <argument android:name="verifyType" android:defaultValue="@null" app:argType="co.mona.android.loginSmsOtp.data.model.uio.changePhoneNumber.LoginOtpChangePhoneVerifyType" app:nullable="true" />
+        <action android:id="@id/actionToLoginOtpChangePhoneVerified" app:destination="@id/fPhoneOtpVerified" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+        <action android:id="@id/actionToLoginChangePhone" app:destination="@id/fLoginChangePhone" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:name="co.mona.android.loginSmsOtp.ui.changePhoneNumber.LoginChangePhoneFragment" android:id="@id/fLoginChangePhone">
+        <argument android:name="verifyType" android:defaultValue="@null" app:argType="co.mona.android.loginSmsOtp.data.model.uio.changePhoneNumber.LoginOtpChangePhoneVerifyType" app:nullable="true" />
+        <action android:id="@id/actionToLoginOtpChangePhoneVerify" app:destination="@id/fLoginOtpChangePhone" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+</navigation>

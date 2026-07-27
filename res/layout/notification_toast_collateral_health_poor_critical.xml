@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/toast_layout" android:background="@android:color/transparent" android:padding="@dimen/spacing_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/round_corner_toast" android:padding="@dimen/spacing_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="44.0dip" android:layout_height="44.0dip" android:layout_marginTop="@dimen/spacing_4dp" android:layout_marginEnd="@dimen/spacing_12dp">
+            <androidx.appcompat.widget.AppCompatImageView android:gravity="center" android:id="@id/notificationIv" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_collateral_health_poor" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="#ff000000" android:id="@id/toast_referral_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+            <TextView android:textSize="@dimen/font_size_14" android:textColor="#ff000000" android:id="@id/toast_referral_sub_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

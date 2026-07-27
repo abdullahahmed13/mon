@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_card_prefer_name_form_hint_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="start" android:orientation="horizontal" android:id="@id/not_within_limit_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" app:srcCompat="@drawable/ic_accepted_unchecked_white_transparent" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white50_transparent" android:layout_gravity="center_vertical" android:id="@id/limit_text" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" android:layout_marginStart="@dimen/spacing_12dp" android:textFontWeight="600" />
+    </LinearLayout>
+    <LinearLayout android:gravity="start" android:orientation="horizontal" android:id="@id/within_limit_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="16.0dip" android:layout_height="16.0dip" app:srcCompat="@drawable/ic_accepted" />
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/colorSecondaryGreen" android:layout_gravity="center_vertical" android:id="@id/accepted_limit_text" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="8.0sp" android:layout_marginStart="@dimen/spacing_12dp" android:textFontWeight="600" />
+    </LinearLayout>
+    <LinearLayout android:gravity="start" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_size_14" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/character_limit" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:lineSpacingExtra="8.0sp" android:textFontWeight="600" />
+    </LinearLayout>
+</LinearLayout>

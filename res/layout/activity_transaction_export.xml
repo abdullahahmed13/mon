@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <co.mona.android.core.ui.view.CenteredTitleToolbar android:id="@id/centerToolbar" android:background="?cdcBackgroundApp" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:theme="@style/ToolbarColoredBackArrow" />
+    <fragment android:name="androidx.navigation.fragment.NavHostFragment" android:id="@id/navExportHost" android:layout_width="fill_parent" android:layout_height="fill_parent" app:defaultNavHost="true" />
+</LinearLayout>

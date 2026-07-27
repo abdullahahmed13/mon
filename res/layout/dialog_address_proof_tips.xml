@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_address_proof_tips_0" android:background="@drawable/round_corner_6dp_black" android:padding="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/spacing_24dp" android:layout_marginRight="@dimen/spacing_24dp" android:backgroundTint="@color/eu_card_application_scan_address_proof_dialog"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_18" android:textColor="@color/colorTextBlack" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" />
+    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:gravity="center" android:tag="binding_2" android:paddingLeft="@dimen/spacing_16dp" android:paddingRight="@dimen/spacing_16dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8dp" android:lineSpacingExtra="@dimen/font_size_8" />
+    <LinearLayout android:gravity="left|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <ImageView android:layout_width="38.0dip" android:layout_height="wrap_content" android:scaleType="fitEnd" android:layout_marginEnd="@dimen/spacing_8dp" app:srcCompat="@drawable/ic_scan_doc_tip_blur" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <ImageView android:layout_width="38.0dip" android:layout_height="wrap_content" android:scaleType="fitEnd" android:layout_marginEnd="@dimen/spacing_8dp" app:srcCompat="@drawable/ic_scan_doc_tip_fold" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <ImageView android:layout_width="38.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_8dp" android:scaleType="fitEnd" app:srcCompat="@drawable/ic_scan_doc_tip_too_bright" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="left|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24dp">
+        <ImageView android:layout_width="38.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/spacing_8dp" android:scaleType="fitEnd" app:srcCompat="@drawable/ic_scan_doc_tip_attach" />
+        <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/greyTextColor" android:tag="binding_6" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textAppearance="@style/TextAppearance.Inter.Medium" android:textSize="@dimen/font_size_16" android:textColor="@color/white" android:gravity="center" android:id="@id/tvNext" android:tag="binding_7" android:background="@drawable/round_corner_4dp_black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_32dp" android:backgroundTint="@color/grey_primary_btn" android:paddingHorizontal="@dimen/spacing_16dp" android:paddingVertical="@dimen/spacing_14dp" />
+</LinearLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/navGraphCryptoPayLanding" app:startDestination="@id/fCryptoPayHome"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="pay_landing" android:name="co.mona.android.feature.pay.cryptoPay.homeV2.ui.tabHost.PayLandingTabHostFragment" android:id="@id/fCryptoPayHome">
+        <action android:id="@id/actionToCryptoPayTransactionList" app:destination="@id/fCryptoPayTransactionList" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_giftCardBrowseFragment" app:destination="@id/fGiftCardBrowseFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_ghostCardManageFragment" app:destination="@id/fGhostCardManageFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_cryptoPayScanQrCodeFragment" app:destination="@id/cryptoPayScanQrCodeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_cryptoPayBottomSheetFragment" app:destination="@id/cryptoPayBottomSheetFragment" />
+        <action android:id="@id/action_fCryptoPayHome_to_fCryptoPaySubscription" app:destination="@id/cryptoPaySubscriptionFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHomeFragment_to_fCryptoPayEnterVerificationCodeFragment" app:destination="@id/cryptoPayEnterVerificationCodeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHomeFragment_to_fCryptoPaySearchFragment" app:destination="@id/fCryptoPaySearchFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_ghostCardDetailFragment" app:destination="@id/fGhostCardDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_shopLandingFragment" app:destination="@id/fShopLandingFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPayHome_to_airtimePlansFragment" app:destination="@id/fCryptoPayAirtimePlansFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="fragment_crypto_pay_transaction_list" android:name="co.mona.android.feature.pay.cryptoPay.CryptoPayTransactionListFragment" android:id="@id/fCryptoPayTransactionList" />
+    <fragment android:label="GiftCardBrowseFragment" android:name="co.mona.android.feature.pay.cryptoPay.giftCard.ui.GiftCardBrowseFragment" android:id="@id/fGiftCardBrowseFragment">
+        <argument android:name="preselectedCategory" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="preselectedTab" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="cryptoPayEnterVerificationCodeBeforePayFragment" android:name="co.mona.android.feature.pay.cryptoPay.totp.PayEnterVerificationCodeFragment" android:id="@id/cryptoPayEnterVerificationCodeFragment" />
+    <fragment android:label="CryptoPayScanFragment" android:name="co.mona.android.feature.pay.cryptoPay.scan.CryptoPayScanFragment" android:id="@id/cryptoPayScanQrCodeFragment">
+        <action android:id="@id/action_fCryptoPayScanQrCodeFragment_to_fCryptoPayEnterVerificationCodeFragment" app:destination="@id/cryptoPayEnterVerificationCodeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fCryptoPayHome" />
+    </fragment>
+    <dialog android:name="co.mona.android.feature.pay.cryptoPay.CryptoPayBottomSheetFragment" android:id="@id/cryptoPayBottomSheetFragment" />
+    <fragment android:label="SubscriptionLandingFragment" android:name="co.mona.android.feature.pay.cryptoPay.subscription.SubscriptionLandingFragment" android:id="@id/cryptoPaySubscriptionFragment">
+        <action android:id="@id/actionSubscriptionListToDetails" app:destination="@id/cryptoPaySubscriptionDetailFragment" app:enterAnim="@android:anim/fade_in" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+    <fragment android:label="SubscriptionDetailFragment" android:name="co.mona.android.feature.pay.cryptoPay.subscription.SubscriptionDetailsFragment" android:id="@id/cryptoPaySubscriptionDetailFragment">
+        <argument android:name="existingSubscription" android:defaultValue="@null" app:argType="co.mona.android.feature.pay.cryptoPay.models.apiResponse.SubscriptionData" app:nullable="true" />
+        <action android:id="@id/actionToChooseWallet" app:destination="@id/cryptoPaySubscriptionUpdatePayment" />
+    </fragment>
+    <dialog android:label="SubscriptionUpdateWalletFragment" android:name="co.mona.android.feature.pay.cryptoPay.subscription.SubscriptionUpdateWalletFragment" android:id="@id/cryptoPaySubscriptionUpdatePayment" />
+    <fragment android:label="CryptoPaySearchFragment" android:name="co.mona.android.feature.pay.cryptoPay.search.ui.CryptoPaySearchFragment" android:id="@id/fCryptoPaySearchFragment">
+        <action android:id="@id/action_fCryptoPaySearchFragment_to_giftCardBrowseFragment" app:destination="@id/fGiftCardBrowseFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPaySearchFragment_to_shopLandingFragment" app:destination="@id/fShopLandingFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPaySearchFragment_to_shopProductSeeAllFragment" app:destination="@id/fShopProductSeeAllFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+        <action android:id="@id/action_fCryptoPaySearchFragment_to_shopProductGroupDetailFragment" app:destination="@id/fShopProductGroupDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="GhostCardManageFragment" android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.manage.GhostCardManageFragment" android:id="@id/fGhostCardManageFragment">
+        <action android:id="@id/action_fGhostCardManageFragment_to_ghostCardDetailFragment" app:destination="@id/fGhostCardDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="ShopLandingFragment" android:name="co.mona.android.feature.pay.cryptoPay.shopDirectory.ui.landing.ShopLandingFragment" android:id="@id/fShopLandingFragment">
+        <argument android:name="categoryCode" app:argType="string" app:nullable="true" />
+        <argument android:name="sortMethod" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="GhostCardDetailFragment" android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.detail.GhostCardDetailFragment" android:id="@id/fGhostCardDetailFragment">
+        <argument android:name="cardUuid" app:argType="string" />
+        <action android:id="@id/action_fGhostCardDetailFragment_to_fGhostCardDetailCancelFragment" app:destination="@id/fGhostCardDetailCancelFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="CryptoPayAirtimePlansFragment" android:name="co.mona.android.feature.pay.cryptoPay.airtime.ui.AirtimePlansFragment" android:id="@id/fCryptoPayAirtimePlansFragment">
+        <action android:id="@id/action_fCryptoPayAirtimePlansFragment_to_fCryptoPayAirtimeHomeFragment" app:destination="@id/fCryptoPayHome" app:popUpTo="@id/fCryptoPayHome" />
+        <action android:id="@id/action_fCryptoPayAirtimePlansFragment_to_dAirtimeBottomSheetFragment" app:destination="@id/dCryptoPayAirtimeBottomSheetFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <dialog android:label="CryptoPayAirtimeBottomSheet" android:name="co.mona.android.feature.pay.cryptoPay.airtime.popup.AirtimeOrderBottomSheetFragment" android:id="@id/dCryptoPayAirtimeBottomSheetFragment">
+        <action android:id="@id/action_fCryptoPayAirtimePlansFragment_to_fAirtimeEnterVerificationCodeFragment" app:destination="@id/fAirtimeEnterVerificationCodeFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </dialog>
+    <fragment android:label="AirtimeEnterVerificationCodeFragment" android:name="co.mona.android.feature.pay.cryptoPay.totp.AirtimeEnterVerificationCodeFragment" android:id="@id/fAirtimeEnterVerificationCodeFragment" />
+    <dialog android:label="GhostCardDetailCancelFragment" android:name="co.mona.android.feature.pay.cryptoPay.ghostCard.ui.cancelDialog.GhostCardCancelFragment" android:id="@id/fGhostCardDetailCancelFragment">
+        <argument android:name="ghostCardUUID" app:argType="string" />
+        <argument android:name="destination" app:argType="co.mona.android.feature.pay.cryptoPay.ghostCard.data.model.uio.cancelDialog.GhostCardCancelDestination" />
+        <action android:id="@id/action_fGhostCardDetailCancelFragment_to_fCryptoPayHome" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" app:popUpTo="@id/fCryptoPayHome" />
+    </dialog>
+    <fragment android:label="ShopProductSeeAllFragment" android:name="co.mona.android.feature.pay.cryptoPay.shopProduct.seeAll.ui.ShopProductSeeAllFragment" android:id="@id/fShopProductSeeAllFragment">
+        <argument android:name="query" app:argType="string" />
+        <action android:id="@id/action_fShopProductSeeAllFragment_to_shopProductGroupDetailFragment" app:destination="@id/fShopProductGroupDetailFragment" app:enterAnim="@anim/move_in_right" app:exitAnim="@anim/move_out_left" app:popEnterAnim="@anim/move_in_left" app:popExitAnim="@anim/move_out_right" />
+    </fragment>
+    <fragment android:label="ShopProductGroupDetailFragment" android:name="co.mona.android.feature.pay.cryptoPay.shopProduct.groupDetail.ui.ShopProductGroupDetailFragment" android:id="@id/fShopProductGroupDetailFragment">
+        <argument android:name="productGroup" app:argType="co.mona.android.feature.pay.cryptoPay.models.ShopProductDto[]" />
+    </fragment>
+</navigation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/itemLayout" android:tag="layout/row_airtime_plans_grid_0" android:clickable="true" android:layout_width="fill_parent" android:layout_height="92.0dip" android:foreground="?selectableItemBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents.Light" android:id="@id/planBackgroundLayout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/spacing_small" android:layout_marginRight="@dimen/spacing_small" android:layout_marginBottom="@dimen/spacing_12" android:layout_weight="1.0" app:cardBackgroundColor="@color/colorText" app:cardCornerRadius="8.0dip" app:cardElevation="2.0dip" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="false">
+        <LinearLayout android:gravity="top" android:orientation="vertical" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/spacing_normal">
+            <TextView android:textSize="@dimen/font_size_18" android:textColor="@color/colorPrimaryBlue" android:id="@id/tvPlanValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/llTopTag" android:background="@drawable/round_corner_gift_card_tag" android:padding="@dimen/spacing_micro" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dip" android:layout_marginTop="@dimen/spacing_micro" android:backgroundTint="#fffff2ef">
+                <ImageView android:textColor="@color/colorWarning" android:id="@id/ivTag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:src="@drawable/ic_airtime_plan_top" />
+                <TextView android:textSize="@dimen/font_size_12" android:textColor="@color/colorWarning" android:id="@id/tvTag" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:backgroundTint="@color/colorGrey30" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

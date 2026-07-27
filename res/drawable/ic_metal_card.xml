@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="88.0dip" android:width="88.0dip" android:viewportWidth="88.0" android:viewportHeight="88.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h88v88h-88z" />
+        <path android:fillColor="@drawable/$ic_metal_card__0" android:pathData="M8.396,61.498L15.108,30.485C15.555,28.553 17.941,27.175 19.846,27.442L77.144,35.596C79.446,35.924 80.989,37.935 80.566,40.087L73.841,74.78C73.408,77.024 71.154,78.449 68.828,77.961L11.009,65.851C9.09,65.452 7.922,63.499 8.389,61.492L8.396,61.498Z" />
+        <path android:fillColor="@drawable/$ic_metal_card__1" android:pathData="M7.719,61.84L14.918,30.79C15.365,28.857 17.264,27.514 19.169,27.781L76.467,35.935C78.766,36.263 80.309,38.273 79.889,40.426L73.164,75.118C72.731,77.362 70.477,78.787 68.151,78.3L10.335,66.193C8.416,65.79 7.249,63.841 7.716,61.833L7.723,61.84H7.719Z" />
+        <path android:fillColor="@drawable/$ic_metal_card__2" android:pathData="M19.176,27.791C17.271,27.517 15.372,28.867 14.925,30.8L12.326,42.003L25.174,68.833L68.162,78.317C70.487,78.804 72.741,77.376 73.174,75.135L74.142,70.143L53.12,32.631L19.176,27.798V27.791Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="@drawable/$ic_metal_card__3" android:pathData="M71.069,73.517C70.602,75.203 68.93,76.259 67.211,75.951L9.103,65.658C9.466,65.912 9.885,66.105 10.345,66.2L68.165,78.313C70.49,78.801 72.744,77.369 73.177,75.132L79.178,44.176L71.072,73.521H71.065L71.069,73.517Z" />
+        <path android:fillColor="@drawable/$ic_metal_card__4" android:pathData="M24.03,49.3L17.524,47.977C16.634,47.798 16.086,46.874 16.309,45.939L17.145,42.348C17.365,41.414 18.269,40.764 19.169,40.917L25.708,42.027C26.663,42.186 27.272,43.123 27.045,44.105L26.182,47.862C25.955,48.843 24.984,49.493 24.036,49.3H24.03Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M44.825,39.908L32.423,43.926L29.113,55.498L38.479,64.115L52.081,60.371L55.077,47.703L44.814,39.908H44.821H44.825ZM51.134,59.573L38.773,62.994L30.196,55.166L33.205,44.572L44.554,40.917L53.879,48.055L51.13,59.566V59.573H51.134Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M45.153,49.534L48.067,50.055L48.006,45.669L39.122,44.21L37.03,48.075L45.153,49.534Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M38.035,54.249L38.783,51.473L36.624,49.47L33.215,50.928L35.354,58.215L36.959,58.564L39.325,57.288L39.545,56.438L38.035,54.252V54.249Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M45.194,50.204L39.413,49.155L39.755,51.649L38.766,54.215L40.966,54.655L43.22,55.095L43.623,52.38L45.2,50.201L45.194,50.204Z" />
+        <path android:fillColor="#ffffffff" android:pathData="M47.718,51.493L44.618,52.583L43.897,55.423L41.389,56.821L41.162,57.671L42.699,59.789L44.371,60.151L50.348,54.215L47.722,51.493H47.718Z" />
+        <group>
+            <clip-path android:pathData="M37,8h10v24h-10z" />
+            <path android:fillColor="#ffffffff" android:pathData="M40.949,8.462h2.031v23.692h-2.031z" android:fillAlpha="0.6" />
+        </group>
+        <group>
+            <clip-path android:pathData="M67,23h9v24h-9z" />
+            <path android:fillColor="#ffffffff" android:pathData="M70.565,23.354h2.031v23.692h-2.031z" android:fillAlpha="0.8" />
+        </group>
+        <group>
+            <clip-path android:pathData="M17,64h9v24h-9z" />
+            <path android:fillColor="#ffffffff" android:pathData="M20.642,64.308h2.031v23.692h-2.031z" android:fillAlpha="0.6" />
+        </group>
+        <path android:fillColor="@drawable/$ic_metal_card__5" android:pathData="M49.8,10.144C50.751,5.811 48.013,1.526 43.677,0.572C39.345,-0.379 35.06,2.359 34.106,6.695C33.154,11.027 35.893,15.312 40.228,16.267C44.561,17.221 48.846,14.479 49.8,10.144Z" android:strokeColor="@drawable/$ic_metal_card__6" android:strokeWidth="1.69" />
+        <path android:fillColor="@drawable/$ic_metal_card__7" android:pathData="M41.954,6.258C43.143,6.258 44.107,7.223 44.107,8.411C44.107,9.599 43.143,10.563 41.954,10.563C40.766,10.563 39.802,9.599 39.802,8.411C39.802,7.223 40.766,6.258 41.954,6.258Z" />
+        <path android:fillColor="@drawable/$ic_metal_card__8" android:pathData="M77.54,24.261C78.078,20.971 75.848,17.864 72.558,17.326C69.268,16.788 66.161,19.018 65.623,22.311C65.085,25.601 67.315,28.708 70.609,29.247C73.898,29.785 77.006,27.554 77.54,24.261Z" android:strokeColor="@drawable/$ic_metal_card__9" android:strokeWidth="0.97" />
+        <path android:fillColor="@drawable/$ic_metal_card__10" android:pathData="M71.58,21.563C72.535,21.563 73.303,22.332 73.303,23.286C73.303,24.241 72.535,25.009 71.58,25.009C70.626,25.009 69.857,24.241 69.857,23.286C69.857,22.332 70.626,21.563 71.58,21.563Z" />
+        <path android:fillColor="@drawable/$ic_metal_card__11" android:pathData="M27.33,65.425C28.017,62.301 26.04,59.214 22.92,58.527C19.795,57.84 16.709,59.816 16.022,62.937C15.335,66.061 17.311,69.148 20.432,69.835C23.556,70.522 26.642,68.545 27.33,65.425Z" android:strokeColor="@drawable/$ic_metal_card__12" android:strokeWidth="1.59" />
+        <path android:fillColor="@drawable/$ic_metal_card__13" android:pathData="M21.677,62.629C22.534,62.629 23.227,63.323 23.227,64.179C23.227,65.035 22.534,65.729 21.677,65.729C20.821,65.729 20.127,65.035 20.127,64.179C20.127,63.323 20.821,62.629 21.677,62.629Z" />
+    </group>
+</vector>

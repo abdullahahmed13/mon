@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dragView" android:tag="layout/fragment_transfer_0" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/list" android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ProgressBar android:id="@id/loadingBar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="4.0dip" android:progress="24" android:indeterminate="false" android:progressDrawable="@drawable/progress" style="?android:progressBarStyleHorizontal" />
+        <LinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:tag="binding_2" android:background="?cdcBackgroundApp" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.compose.ui.platform.ComposeView android:id="@id/composeViewTopBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <include android:id="@id/row_select_network" layout="@layout/row_select_network" />
+            <FrameLayout android:id="@id/airdropLossAlertContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <androidx.compose.ui.platform.ComposeView android:id="@id/composeViewAmountInput" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/walletListLayout" android:background="#fff2f5f7" android:paddingBottom="@dimen/spacing_normal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/currencyListContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <include android:id="@id/fee_confirm_layout" layout="@layout/fee_confirm" />
+    </LinearLayout>
+    <androidx.compose.ui.platform.ComposeView android:id="@id/composeView" android:tag="binding_3" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

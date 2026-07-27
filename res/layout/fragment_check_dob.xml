@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_check_dob_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_1" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_4dp" android:textAlignment="viewStart" android:paddingStart="@dimen/spacing_normal" android:paddingEnd="@dimen/spacing_normal" />
+            <co.mona.android.feature_passcode.view.smsOtp.SmsOtpInputView android:id="@id/smsOtpInput" android:tag="binding_2" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarning" android:id="@id/tvOtpErrorMsg" android:tag="binding_3" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/dobContainer" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:tag="binding_4" android:paddingTop="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_small" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/spacing_4dp" android:textAlignment="viewStart" android:paddingStart="@dimen/spacing_normal" android:paddingEnd="@dimen/spacing_normal" />
+            <View android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dobContainer" android:background="@color/white100" android:paddingLeft="@dimen/spacing_normal" android:paddingTop="@dimen/spacing_12dp" android:paddingRight="@dimen/spacing_normal" android:paddingBottom="@dimen/spacing_12dp" android:layout_width="fill_parent" android:layout_height="48.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <TextView android:textSize="@dimen/font_size_16" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <FrameLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/spacing_normal">
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="#ffced0d4" android:id="@id/dobHintTv" android:tag="binding_6" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorTextBlack" android:id="@id/dobTv" android:tag="binding_7" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </FrameLayout>
+            </LinearLayout>
+            <View android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/colorWarning" android:id="@id/tvErrorMsg" android:tag="binding_8" android:padding="@dimen/spacing_normal" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/dobContainer" />
+            <Space android:layout_width="0.0dip" android:layout_height="@dimen/spacing_normal" />
+            <TextView android:textSize="@dimen/font_size_16" android:textColor="@color/border_button_outlined_default" android:gravity="center" android:id="@id/btnChangeVerifyMethod" android:tag="binding_9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_8dp" />
+        </LinearLayout>
+    </ScrollView>
+    <View android:background="@color/colorDivider2" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <Button android:id="@id/submitBtn" android:tag="binding_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/spacing_small" style="@style/ButtonPrimaryStyle" />
+    <include android:id="@id/keyboardView" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" layout="@layout/view_large_custom_keyboard" />
+</LinearLayout>

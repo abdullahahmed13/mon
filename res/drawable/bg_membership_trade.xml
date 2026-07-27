@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="170.0dip" android:width="343.0dip" android:viewportWidth="343.0" android:viewportHeight="170.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_membership_trade__0" android:pathData="M8,0L335,0A8,8 0,0 1,343 8L343,162A8,8 0,0 1,335 170L8,170A8,8 0,0 1,0 162L0,8A8,8 0,0 1,8 0z" />
+    <path android:fillColor="@drawable/$bg_membership_trade__1" android:pathData="M8,0L335,0A8,8 0,0 1,343 8L343,162A8,8 0,0 1,335 170L8,170A8,8 0,0 1,0 162L0,8A8,8 0,0 1,8 0z" />
+    <path android:fillColor="#ff0b1426" android:pathData="M8,0L335,0A8,8 0,0 1,343 8L343,162A8,8 0,0 1,335 170L8,170A8,8 0,0 1,0 162L0,8A8,8 0,0 1,8 0z" android:fillAlpha="0.1" />
+    <path android:fillColor="#00000000" android:pathData="M8,0.5L335,0.5A7.5,7.5 0,0 1,342.5 8L342.5,162A7.5,7.5 0,0 1,335 169.5L8,169.5A7.5,7.5 0,0 1,0.5 162L0.5,8A7.5,7.5 0,0 1,8 0.5z" android:strokeColor="@drawable/$bg_membership_trade__2" android:strokeWidth="1.0" android:strokeAlpha="0.8" />
+    <path android:fillColor="#00000000" android:pathData="M8,0.5L335,0.5A7.5,7.5 0,0 1,342.5 8L342.5,162A7.5,7.5 0,0 1,335 169.5L8,169.5A7.5,7.5 0,0 1,0.5 162L0.5,8A7.5,7.5 0,0 1,8 0.5z" android:strokeColor="@drawable/$bg_membership_trade__3" android:strokeWidth="1.0" android:strokeAlpha="0.6" />
+</vector>

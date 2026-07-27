@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="preferenceScreen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:layout="@layout/preference_category">
+        <SwitchPreference android:layout="@layout/pref_custom_without_divider" android:title="@string/crypto_pay_settings_allow_sms_title" android:key="@string/pref_crypto_pay_allow_sms" />
+        <Preference android:layout="@layout/pref_crypto_pay_allow_sms_footer" android:title="@string/setting_permission" android:key="prefCryptoPayLearnMore" />
+    </PreferenceCategory>
+</PreferenceScreen>
