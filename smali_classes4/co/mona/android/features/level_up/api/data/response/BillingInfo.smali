@@ -1,0 +1,632 @@
+.class public final Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0013\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u0002\u0008\u0086\u0008\u0018\u00002\u00020\u0001B;\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\u0003\u0012\u0006\u0010\u0008\u001a\u00020\u0003\u0012\n\u0008\u0002\u0010\t\u001a\u0004\u0018\u00010\n\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ\t\u0010\u0016\u001a\u00020\u0003H\u00c6\u0003J\t\u0010\u0017\u001a\u00020\u0003H\u00c6\u0003J\t\u0010\u0018\u001a\u00020\u0006H\u00c6\u0003J\t\u0010\u0019\u001a\u00020\u0003H\u00c6\u0003J\t\u0010\u001a\u001a\u00020\u0003H\u00c6\u0003J\u000b\u0010\u001b\u001a\u0004\u0018\u00010\nH\u00c6\u0003JG\u0010\u001c\u001a\u00020\u00002\u0008\u0008\u0002\u0010\u0002\u001a\u00020\u00032\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u00032\u0008\u0008\u0002\u0010\u0005\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u00032\u0008\u0008\u0002\u0010\u0008\u001a\u00020\u00032\n\u0008\u0002\u0010\t\u001a\u0004\u0018\u00010\nH\u00c6\u0001J\u0013\u0010\u001d\u001a\u00020\u001e2\u0008\u0010\u001f\u001a\u0004\u0018\u00010\u0001H\u00d6\u0003J\t\u0010 \u001a\u00020!H\u00d6\u0001J\t\u0010\"\u001a\u00020\u0003H\u00d6\u0001R\u0016\u0010\u0002\u001a\u00020\u00038\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\r\u0010\u000eR\u0016\u0010\u0004\u001a\u00020\u00038\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u000f\u0010\u000eR\u0016\u0010\u0005\u001a\u00020\u00068\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0010\u0010\u0011R\u0016\u0010\u0007\u001a\u00020\u00038\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0012\u0010\u000eR\u0016\u0010\u0008\u001a\u00020\u00038\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0013\u0010\u000eR\u0018\u0010\t\u001a\u0004\u0018\u00010\n8\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0014\u0010\u0015\u00a8\u0006#"
+    }
+    d2 = {
+        "Lco/mona/android/features/level_up/api/data/response/BillingInfo;",
+        "",
+        "amount",
+        "",
+        "currency",
+        "nextBillingAt",
+        "Ljava/util/Date;",
+        "paymentCycle",
+        "paymentMethod",
+        "paymentDetails",
+        "Lco/mona/android/features/level_up/api/data/response/PaymentDetails;",
+        "<init>",
+        "(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)V",
+        "getAmount",
+        "()Ljava/lang/String;",
+        "getCurrency",
+        "getNextBillingAt",
+        "()Ljava/util/Date;",
+        "getPaymentCycle",
+        "getPaymentMethod",
+        "getPaymentDetails",
+        "()Lco/mona/android/features/level_up/api/data/response/PaymentDetails;",
+        "component1",
+        "component2",
+        "component3",
+        "component4",
+        "component5",
+        "component6",
+        "copy",
+        "equals",
+        "",
+        "other",
+        "hashCode",
+        "",
+        "toString",
+        "api_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final amount:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "amount"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final currency:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "currency"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final nextBillingAt:Ljava/util/Date;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "next_billing_at"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final paymentCycle:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "payment_cycle"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "payment_details"
+    .end annotation
+.end field
+
+.field private final paymentMethod:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "payment_method"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/util/Date;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    .line 3
+    iput-object p2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    .line 4
+    iput-object p3, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    .line 5
+    iput-object p4, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    .line 6
+    iput-object p5, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    .line 7
+    iput-object p6, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 7
+
+    and-int/lit8 p7, p7, 0x20
+
+    if-eqz p7, :cond_0
+
+    const/4 p6, 0x0
+
+    :cond_0
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    .line 8
+    invoke-direct/range {v0 .. v6}, Lco/mona/android/features/level_up/api/data/response/BillingInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)V
+
+    return-void
+.end method
+
+.method public static synthetic copy$default(Lco/mona/android/features/level_up/api/data/response/BillingInfo;Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;ILjava/lang/Object;)Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+    .locals 0
+
+    and-int/lit8 p8, p7, 0x1
+
+    if-eqz p8, :cond_0
+
+    iget-object p1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    :cond_0
+    and-int/lit8 p8, p7, 0x2
+
+    if-eqz p8, :cond_1
+
+    iget-object p2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    :cond_1
+    and-int/lit8 p8, p7, 0x4
+
+    if-eqz p8, :cond_2
+
+    iget-object p3, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    :cond_2
+    and-int/lit8 p8, p7, 0x8
+
+    if-eqz p8, :cond_3
+
+    iget-object p4, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    :cond_3
+    and-int/lit8 p8, p7, 0x10
+
+    if-eqz p8, :cond_4
+
+    iget-object p5, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    :cond_4
+    and-int/lit8 p7, p7, 0x20
+
+    if-eqz p7, :cond_5
+
+    iget-object p6, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    :cond_5
+    move-object p7, p5
+
+    move-object p8, p6
+
+    move-object p5, p3
+
+    move-object p6, p4
+
+    move-object p3, p1
+
+    move-object p4, p2
+
+    move-object p2, p0
+
+    invoke-virtual/range {p2 .. p8}, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->copy(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final component1()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final component2()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final component3()Ljava/util/Date;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    return-object v0
+.end method
+
+.method public final component4()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final component5()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final component6()Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    return-object v0
+.end method
+
+.method public final copy(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+    .locals 7
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/util/Date;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    new-instance v0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    invoke-direct/range {v0 .. v6}, Lco/mona/android/features/level_up/api/data/response/BillingInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;Ljava/lang/String;Ljava/lang/String;Lco/mona/android/features/level_up/api/data/response/PaymentDetails;)V
+
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;
+
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    iget-object v3, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    iget-object v3, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    iget-object v3, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    return v2
+
+    :cond_4
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    iget-object v3, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    return v2
+
+    :cond_5
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    iget-object v3, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    return v2
+
+    :cond_6
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    iget-object p1, p1, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_7
+
+    return v2
+
+    :cond_7
+    return v0
+.end method
+
+.method public final getAmount()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getCurrency()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getNextBillingAt()Ljava/util/Date;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    return-object v0
+.end method
+
+.method public final getPaymentCycle()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getPaymentDetails()Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    return-object v0
+.end method
+
+.method public final getPaymentMethod()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget-object v2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Landroidx/compose/foundation/c0;->g(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    invoke-static {v2, v0, v1}, Lcc/a;->d(Ljava/util/Date;II)I
+
+    move-result v0
+
+    iget-object v2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Landroidx/compose/foundation/c0;->g(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Landroidx/compose/foundation/c0;->g(IILjava/lang/String;)I
+
+    move-result v0
+
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    if-nez v1, :cond_0
+
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v1}, Lco/mona/android/features/level_up/api/data/response/PaymentDetails;->hashCode()I
+
+    move-result v1
+
+    :goto_0
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 9
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->amount:Ljava/lang/String;
+
+    iget-object v1, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->currency:Ljava/lang/String;
+
+    iget-object v2, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->nextBillingAt:Ljava/util/Date;
+
+    iget-object v3, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentCycle:Ljava/lang/String;
+
+    iget-object v4, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentMethod:Ljava/lang/String;
+
+    iget-object v5, p0, Lco/mona/android/features/level_up/api/data/response/BillingInfo;->paymentDetails:Lco/mona/android/features/level_up/api/data/response/PaymentDetails;
+
+    const-string v6, "BillingInfo(amount="
+
+    const-string v7, ", currency="
+
+    const-string v8, ", nextBillingAt="
+
+    invoke-static {v6, v0, v7, v1, v8}, Lw/s;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", paymentCycle="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", paymentMethod="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", paymentDetails="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

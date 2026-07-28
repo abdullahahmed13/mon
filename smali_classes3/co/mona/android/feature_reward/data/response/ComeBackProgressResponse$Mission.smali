@@ -1,0 +1,663 @@
+.class public final Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x0
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Mission"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0015\n\u0002\u0010\u0008\n\u0002\u0008\u0002\u0008\u0087\u0008\u0018\u00002\u00020\u0001BK\u0012\n\u0008\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u0005\u0012\u0008\u0008\u0002\u0010\u0006\u001a\u00020\u0005\u0012\n\u0008\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u0008\u0012\n\u0008\u0002\u0010\t\u001a\u0004\u0018\u00010\u0008\u0012\n\u0008\u0002\u0010\n\u001a\u0004\u0018\u00010\u0003\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ\u000b\u0010\u0014\u001a\u0004\u0018\u00010\u0003H\u00c6\u0003J\t\u0010\u0015\u001a\u00020\u0005H\u00c6\u0003J\t\u0010\u0016\u001a\u00020\u0005H\u00c6\u0003J\u000b\u0010\u0017\u001a\u0004\u0018\u00010\u0008H\u00c6\u0003J\u000b\u0010\u0018\u001a\u0004\u0018\u00010\u0008H\u00c6\u0003J\u000b\u0010\u0019\u001a\u0004\u0018\u00010\u0003H\u00c6\u0003JM\u0010\u001a\u001a\u00020\u00002\n\u0008\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u00052\u0008\u0008\u0002\u0010\u0006\u001a\u00020\u00052\n\u0008\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00082\n\u0008\u0002\u0010\t\u001a\u0004\u0018\u00010\u00082\n\u0008\u0002\u0010\n\u001a\u0004\u0018\u00010\u0003H\u00c6\u0001J\u0013\u0010\u001b\u001a\u00020\u00052\u0008\u0010\u001c\u001a\u0004\u0018\u00010\u0001H\u00d6\u0003J\t\u0010\u001d\u001a\u00020\u001eH\u00d6\u0001J\t\u0010\u001f\u001a\u00020\u0003H\u00d6\u0001R\u0018\u0010\u0002\u001a\u0004\u0018\u00010\u00038\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\r\u0010\u000eR\u0016\u0010\u0004\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0004\u0010\u000fR\u0016\u0010\u0006\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0006\u0010\u000fR\u0018\u0010\u0007\u001a\u0004\u0018\u00010\u00088\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0010\u0010\u0011R\u0018\u0010\t\u001a\u0004\u0018\u00010\u00088\u0006X\u0087\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0012\u0010\u0011R\u0013\u0010\n\u001a\u0004\u0018\u00010\u0003\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0013\u0010\u000e\u00a8\u0006 "
+    }
+    d2 = {
+        "Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;",
+        "",
+        "missionId",
+        "",
+        "isCompleted",
+        "",
+        "isClaimed",
+        "currentAmount",
+        "Lco/mona/android/core/data/model/Amount;",
+        "targetAmount",
+        "unit",
+        "<init>",
+        "(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)V",
+        "getMissionId",
+        "()Ljava/lang/String;",
+        "()Z",
+        "getCurrentAmount",
+        "()Lco/mona/android/core/data/model/Amount;",
+        "getTargetAmount",
+        "getUnit",
+        "component1",
+        "component2",
+        "component3",
+        "component4",
+        "component5",
+        "component6",
+        "copy",
+        "equals",
+        "other",
+        "hashCode",
+        "",
+        "toString",
+        "feature_reward_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final $stable:I = 0x8
+
+
+# instance fields
+.field private final currentAmount:Lco/mona/android/core/data/model/Amount;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "current_amount"
+    .end annotation
+.end field
+
+.field private final isClaimed:Z
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "is_claimed"
+    .end annotation
+.end field
+
+.field private final isCompleted:Z
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "is_completed"
+    .end annotation
+.end field
+
+.field private final missionId:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "mission_id"
+    .end annotation
+.end field
+
+.field private final targetAmount:Lco/mona/android/core/data/model/Amount;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "target_amount"
+    .end annotation
+.end field
+
+.field private final unit:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 9
+
+    .line 1
+    const/16 v7, 0x3f
+
+    const/4 v8, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v8}, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;-><init>(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    .line 4
+    iput-boolean p2, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    .line 5
+    iput-boolean p3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    .line 6
+    iput-object p4, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    .line 7
+    iput-object p5, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    .line 8
+    iput-object p6, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 2
+
+    and-int/lit8 p8, p7, 0x1
+
+    const/4 v0, 0x0
+
+    if-eqz p8, :cond_0
+
+    move-object p1, v0
+
+    :cond_0
+    and-int/lit8 p8, p7, 0x2
+
+    const/4 v1, 0x0
+
+    if-eqz p8, :cond_1
+
+    move p2, v1
+
+    :cond_1
+    and-int/lit8 p8, p7, 0x4
+
+    if-eqz p8, :cond_2
+
+    move p3, v1
+
+    :cond_2
+    and-int/lit8 p8, p7, 0x8
+
+    if-eqz p8, :cond_3
+
+    move-object p4, v0
+
+    :cond_3
+    and-int/lit8 p8, p7, 0x10
+
+    if-eqz p8, :cond_4
+
+    move-object p5, v0
+
+    :cond_4
+    and-int/lit8 p7, p7, 0x20
+
+    if-eqz p7, :cond_5
+
+    move-object p7, v0
+
+    :goto_0
+    move-object p6, p5
+
+    move-object p5, p4
+
+    move p4, p3
+
+    move p3, p2
+
+    move-object p2, p1
+
+    move-object p1, p0
+
+    goto :goto_1
+
+    :cond_5
+    move-object p7, p6
+
+    goto :goto_0
+
+    .line 9
+    :goto_1
+    invoke-direct/range {p1 .. p7}, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;-><init>(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static synthetic copy$default(Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;ILjava/lang/Object;)Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+    .locals 0
+
+    and-int/lit8 p8, p7, 0x1
+
+    if-eqz p8, :cond_0
+
+    iget-object p1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    :cond_0
+    and-int/lit8 p8, p7, 0x2
+
+    if-eqz p8, :cond_1
+
+    iget-boolean p2, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    :cond_1
+    and-int/lit8 p8, p7, 0x4
+
+    if-eqz p8, :cond_2
+
+    iget-boolean p3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    :cond_2
+    and-int/lit8 p8, p7, 0x8
+
+    if-eqz p8, :cond_3
+
+    iget-object p4, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    :cond_3
+    and-int/lit8 p8, p7, 0x10
+
+    if-eqz p8, :cond_4
+
+    iget-object p5, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    :cond_4
+    and-int/lit8 p7, p7, 0x20
+
+    if-eqz p7, :cond_5
+
+    iget-object p6, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    :cond_5
+    move-object p7, p5
+
+    move-object p8, p6
+
+    move p5, p3
+
+    move-object p6, p4
+
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object p2, p0
+
+    invoke-virtual/range {p2 .. p8}, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->copy(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final component1()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final component2()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    return v0
+.end method
+
+.method public final component3()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    return v0
+.end method
+
+.method public final component4()Lco/mona/android/core/data/model/Amount;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    return-object v0
+.end method
+
+.method public final component5()Lco/mona/android/core/data/model/Amount;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    return-object v0
+.end method
+
+.method public final component6()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final copy(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+    .locals 7
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    new-instance v0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+
+    move-object v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
+
+    move-object v6, p6
+
+    invoke-direct/range {v0 .. v6}, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;-><init>(Ljava/lang/String;ZZLco/mona/android/core/data/model/Amount;Lco/mona/android/core/data/model/Amount;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;
+
+    iget-object v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    iget-object v3, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-boolean v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    iget-boolean v3, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    if-eq v1, v3, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-boolean v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    iget-boolean v3, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    if-eq v1, v3, :cond_4
+
+    return v2
+
+    :cond_4
+    iget-object v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    iget-object v3, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    return v2
+
+    :cond_5
+    iget-object v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    iget-object v3, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    return v2
+
+    :cond_6
+    iget-object v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    iget-object p1, p1, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_7
+
+    return v2
+
+    :cond_7
+    return v0
+.end method
+
+.method public final getCurrentAmount()Lco/mona/android/core/data/model/Amount;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    return-object v0
+.end method
+
+.method public final getMissionId()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getTargetAmount()Lco/mona/android/core/data/model/Amount;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    return-object v0
+.end method
+
+.method public final getUnit()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 4
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    :goto_0
+    const/16 v2, 0x1f
+
+    mul-int/2addr v0, v2
+
+    iget-boolean v3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    invoke-static {v0, v2, v3}, Landroidx/camera/core/n;->h(IIZ)I
+
+    move-result v0
+
+    iget-boolean v3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    invoke-static {v0, v2, v3}, Landroidx/camera/core/n;->h(IIZ)I
+
+    move-result v0
+
+    iget-object v3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    if-nez v3, :cond_1
+
+    move v3, v1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {v3}, Lco/mona/android/core/data/model/Amount;->hashCode()I
+
+    move-result v3
+
+    :goto_1
+    add-int/2addr v0, v3
+
+    mul-int/2addr v0, v2
+
+    iget-object v3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    if-nez v3, :cond_2
+
+    move v3, v1
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {v3}, Lco/mona/android/core/data/model/Amount;->hashCode()I
+
+    move-result v3
+
+    :goto_2
+    add-int/2addr v0, v3
+
+    mul-int/2addr v0, v2
+
+    iget-object v2, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    if-nez v2, :cond_3
+
+    goto :goto_3
+
+    :cond_3
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    :goto_3
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final isClaimed()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    return v0
+.end method
+
+.method public final isCompleted()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 9
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->missionId:Ljava/lang/String;
+
+    iget-boolean v1, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isCompleted:Z
+
+    iget-boolean v2, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->isClaimed:Z
+
+    iget-object v3, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->currentAmount:Lco/mona/android/core/data/model/Amount;
+
+    iget-object v4, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->targetAmount:Lco/mona/android/core/data/model/Amount;
+
+    iget-object v5, p0, Lco/mona/android/feature_reward/data/response/ComeBackProgressResponse$Mission;->unit:Ljava/lang/String;
+
+    const-string v6, "Mission(missionId="
+
+    const-string v7, ", isCompleted="
+
+    const-string v8, ", isClaimed="
+
+    invoke-static {v6, v0, v7, v8, v1}, Lcc/a;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", currentAmount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", targetAmount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", unit="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,424 @@
+.class public final Lkq1/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic a:Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;
+
+.field public final synthetic b:Lco/mona/android/core/ui/StringResource;
+
+
+# direct methods
+.method public constructor <init>(Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;Lco/mona/android/core/ui/StringResource;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lkq1/f;->a:Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;
+
+    iput-object p2, p0, Lkq1/f;->b:Lco/mona/android/core/ui/StringResource;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 20
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v5, p1
+
+    check-cast v5, Landroidx/compose/runtime/Composer;
+
+    move-object/from16 v1, p2
+
+    check-cast v1, Ljava/lang/Number;
+
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    and-int/lit8 v2, v1, 0x3
+
+    const/4 v3, 0x2
+
+    if-ne v2, v3, :cond_1
+
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->getSkipping()Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->skipToGroupEnd()V
+
+    goto/16 :goto_3
+
+    :cond_1
+    :goto_0
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    if-eqz v2, :cond_2
+
+    const v2, -0x2a38ce1d
+
+    const-string v4, "co.mona.android.features.level_up.impl.ui.lockup.LockUpAmountSection.<anonymous> (LockUpScreen.kt:231)"
+
+    invoke-static {v2, v1, v3, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_2
+    sget-object v1, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    sget-object v2, Landroidx/compose/foundation/layout/Arrangement;->INSTANCE:Landroidx/compose/foundation/layout/Arrangement;
+
+    invoke-virtual {v2}, Landroidx/compose/foundation/layout/Arrangement;->getTop()Landroidx/compose/foundation/layout/Arrangement$Vertical;
+
+    move-result-object v2
+
+    sget-object v4, Landroidx/compose/ui/Alignment;->Companion:Landroidx/compose/ui/Alignment$Companion;
+
+    invoke-virtual {v4}, Landroidx/compose/ui/Alignment$Companion;->getStart()Landroidx/compose/ui/Alignment$Horizontal;
+
+    move-result-object v4
+
+    const/4 v9, 0x0
+
+    invoke-static {v2, v4, v5, v9}, Landroidx/compose/foundation/layout/ColumnKt;->columnMeasurePolicy(Landroidx/compose/foundation/layout/Arrangement$Vertical;Landroidx/compose/ui/Alignment$Horizontal;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/layout/MeasurePolicy;
+
+    move-result-object v2
+
+    invoke-static {v5, v9}, Landroidx/compose/runtime/ComposablesKt;->getCurrentCompositeKeyHashCode(Landroidx/compose/runtime/Composer;I)J
+
+    move-result-wide v6
+
+    invoke-static {v6, v7}, Ljava/lang/Long;->hashCode(J)I
+
+    move-result v4
+
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->getCurrentCompositionLocalMap()Landroidx/compose/runtime/CompositionLocalMap;
+
+    move-result-object v6
+
+    invoke-static {v5, v1}, Landroidx/compose/ui/ComposedModifierKt;->materializeModifier(Landroidx/compose/runtime/Composer;Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v1
+
+    sget-object v7, Landroidx/compose/ui/node/ComposeUiNode;->Companion:Landroidx/compose/ui/node/ComposeUiNode$Companion;
+
+    invoke-virtual {v7}, Landroidx/compose/ui/node/ComposeUiNode$Companion;->getConstructor()Lkotlin/jvm/functions/Function0;
+
+    move-result-object v8
+
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->getApplier()Landroidx/compose/runtime/Applier;
+
+    move-result-object v10
+
+    if-nez v10, :cond_3
+
+    invoke-static {}, Landroidx/compose/runtime/ComposablesKt;->invalidApplier()V
+
+    :cond_3
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->startReusableNode()V
+
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->getInserting()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_4
+
+    invoke-interface {v5, v8}, Landroidx/compose/runtime/Composer;->createNode(Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_1
+
+    :cond_4
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->useNode()V
+
+    :goto_1
+    invoke-static {v5}, Landroidx/compose/runtime/Updater;->constructor-impl(Landroidx/compose/runtime/Composer;)Landroidx/compose/runtime/Composer;
+
+    move-result-object v8
+
+    invoke-static {v7, v8, v2, v8, v6}, Lf;->k(Landroidx/compose/ui/node/ComposeUiNode$Companion;Landroidx/compose/runtime/Composer;Landroidx/compose/ui/layout/MeasurePolicy;Landroidx/compose/runtime/Composer;Landroidx/compose/runtime/CompositionLocalMap;)V
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-static {v7, v8, v2, v8}, Lf;->j(Landroidx/compose/ui/node/ComposeUiNode$Companion;Landroidx/compose/runtime/Composer;Ljava/lang/Integer;Landroidx/compose/runtime/Composer;)Lkotlin/jvm/functions/Function2;
+
+    move-result-object v2
+
+    invoke-static {v8, v1, v2}, Landroidx/compose/runtime/Updater;->set-impl(Landroidx/compose/runtime/Composer;Ljava/lang/Object;Lkotlin/jvm/functions/Function2;)V
+
+    sget-object v1, Landroidx/compose/foundation/layout/ColumnScopeInstance;->INSTANCE:Landroidx/compose/foundation/layout/ColumnScopeInstance;
+
+    const v1, -0x6d1ed428
+
+    invoke-interface {v5, v1}, Landroidx/compose/runtime/Composer;->startReplaceGroup(I)V
+
+    iget-object v10, v0, Lkq1/f;->a:Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getRewardRate()Lco/mona/android/core/ui/StringResource;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lco/mona/android/core/ui/p;->b(Lco/mona/android/core/ui/StringResource;)Z
+
+    move-result v1
+
+    const/4 v11, 0x0
+
+    if-nez v1, :cond_7
+
+    new-instance v1, Lco/mona/android/core/ui/StringResource$ResFormatRes;
+
+    iget-object v2, v0, Lkq1/f;->b:Lco/mona/android/core/ui/StringResource;
+
+    filled-new-array {v2}, [Lco/mona/android/core/ui/StringResource;
+
+    move-result-object v2
+
+    const v4, 0x7f152e14
+
+    invoke-direct {v1, v4, v2, v11}, Lco/mona/android/core/ui/StringResource$ResFormatRes;-><init>(I[Lco/mona/android/core/ui/StringResource;Lco/mona/android/core/ui/StringResource$Transformer;)V
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getRewardRate()Lco/mona/android/core/ui/StringResource;
+
+    move-result-object v2
+
+    const v4, 0x322521be
+
+    invoke-interface {v5, v4}, Landroidx/compose/runtime/Composer;->startReplaceGroup(I)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_5
+
+    const-string v6, "co.mona.android.core.design.theme.CdcTheme.<get-color> (Theme.kt:67)"
+
+    invoke-static {v4, v9, v3, v6}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_5
+    sget-object v3, Lrf/c;->a:Landroidx/compose/runtime/ProvidableCompositionLocal;
+
+    invoke-interface {v5, v3}, Landroidx/compose/runtime/Composer;->consume(Landroidx/compose/runtime/CompositionLocal;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lrf/a;
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_6
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_6
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->endReplaceGroup()V
+
+    iget-wide v3, v3, Lrf/a;->r0:J
+
+    const/16 v6, 0x8
+
+    const/4 v7, 0x0
+
+    invoke-static/range {v1 .. v7}, Lkq1/k;->d(Lco/mona/android/core/ui/StringResource;Lco/mona/android/core/ui/StringResource;JLandroidx/compose/runtime/Composer;II)V
+
+    sget-object v1, Landroidx/compose/ui/graphics/Color;->Companion:Landroidx/compose/ui/graphics/Color$Companion;
+
+    invoke-virtual {v1}, Landroidx/compose/ui/graphics/Color$Companion;->getWhite-0d7_KjU()J
+
+    move-result-wide v12
+
+    const/16 v18, 0xe
+
+    const/16 v19, 0x0
+
+    const v14, 0x3df5c28f    # 0.12f
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    invoke-static/range {v12 .. v19}, Landroidx/compose/ui/graphics/Color;->copy-wmQWz5c$default(JFFFFILjava/lang/Object;)J
+
+    move-result-wide v2
+
+    const/16 v7, 0x30
+
+    const/16 v8, 0xd
+
+    const/4 v1, 0x0
+
+    const/4 v4, 0x0
+
+    move-object v6, v5
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v1 .. v8}, Landroidx/compose/material/DividerKt;->Divider-oMI9zvI(Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V
+
+    move-object v5, v6
+
+    :cond_7
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->endReplaceGroup()V
+
+    const v1, -0x6d1e9c9e
+
+    invoke-interface {v5, v1}, Landroidx/compose/runtime/Composer;->startReplaceGroup(I)V
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getRewardFrequency()Lco/mona/android/core/ui/StringResource;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lco/mona/android/core/ui/p;->b(Lco/mona/android/core/ui/StringResource;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    new-instance v1, Lco/mona/android/core/ui/StringResource$Res;
+
+    new-array v2, v9, [Ljava/lang/String;
+
+    const v3, 0x7f152e13
+
+    invoke-direct {v1, v3, v2, v11}, Lco/mona/android/core/ui/StringResource$Res;-><init>(I[Ljava/lang/String;Lco/mona/android/core/ui/StringResource$Transformer;)V
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getRewardFrequency()Lco/mona/android/core/ui/StringResource;
+
+    move-result-object v2
+
+    const/4 v7, 0x4
+
+    const-wide/16 v3, 0x0
+
+    const/16 v6, 0x8
+
+    invoke-static/range {v1 .. v7}, Lkq1/k;->d(Lco/mona/android/core/ui/StringResource;Lco/mona/android/core/ui/StringResource;JLandroidx/compose/runtime/Composer;II)V
+
+    sget-object v1, Landroidx/compose/ui/graphics/Color;->Companion:Landroidx/compose/ui/graphics/Color$Companion;
+
+    invoke-virtual {v1}, Landroidx/compose/ui/graphics/Color$Companion;->getWhite-0d7_KjU()J
+
+    move-result-wide v12
+
+    const/16 v18, 0xe
+
+    const/16 v19, 0x0
+
+    const v14, 0x3df5c28f    # 0.12f
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    invoke-static/range {v12 .. v19}, Landroidx/compose/ui/graphics/Color;->copy-wmQWz5c$default(JFFFFILjava/lang/Object;)J
+
+    move-result-wide v2
+
+    const/16 v7, 0x30
+
+    const/16 v8, 0xd
+
+    const/4 v1, 0x0
+
+    const/4 v4, 0x0
+
+    move-object v6, v5
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v1 .. v8}, Landroidx/compose/material/DividerKt;->Divider-oMI9zvI(Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V
+
+    move-object v5, v6
+
+    :cond_8
+    invoke-interface {v5}, Landroidx/compose/runtime/Composer;->endReplaceGroup()V
+
+    const v1, -0x6d1e6f7c
+
+    invoke-interface {v5, v1}, Landroidx/compose/runtime/Composer;->startReplaceGroup(I)V
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getHoldingPeriod()Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_a
+
+    invoke-static {v1}, Lkotlin/text/StringsKt;->W(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    goto :goto_2
+
+    :cond_9
+    new-instance v1, Lco/mona/android/core/ui/StringResource$Res;
+
+    new-array v2, v9, [Ljava/lang/String;
+
+    const v3, 0x7f152e11
+
+    invoke-direct {v1, v3, v2, v11}, Lco/mona/android/core/ui/StringResource$Res;-><init>(I[Ljava/lang/String;Lco/mona/android/core/ui/StringResource$Transformer;)V
+
+    new-instance v2, Lco/mona/android/core/ui/StringResource$Res;
+
+    invoke-virtual {v10}, Lco/mona/android/features/level_up/impl/ui/lockup/model/LockUpPageStateUio$LockUpDetails;->getHoldingPeriod()Ljava/lang/String;
+
+    move-result-object v3
+
+    filled-new-array {v3}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    const v4, 0x7f152e12
+
+    invoke-direct {v2, v4, v3, v11}, Lco/mona/android/core/ui/StringResource$Res;-><init>(I[Ljava/lang/String;Lco/mona/android/core/ui/StringResource$Transformer;)V
+
+    const/4 v7, 0x4
+
+    const-wide/16 v3, 0x0
+
+    const/16 v6, 0x48
+
+    invoke-static/range {v1 .. v7}, Lkq1/k;->d(Lco/mona/android/core/ui/StringResource;Lco/mona/android/core/ui/StringResource;JLandroidx/compose/runtime/Composer;II)V
+
+    :cond_a
+    :goto_2
+    invoke-static {v5}, Landroidx/camera/core/n;->A(Landroidx/compose/runtime/Composer;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_b
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_b
+    :goto_3
+    sget-object v1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v1
+.end method

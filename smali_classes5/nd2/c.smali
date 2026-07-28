@@ -1,0 +1,86 @@
+.class public final Lnd2/c;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic u:Lqh/j;
+
+.field public final synthetic v:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lqh/j;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+
+    iput-object p1, p0, Lnd2/c;->u:Lqh/j;
+
+    iput-object p2, p0, Lnd2/c;->v:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p3}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 2
+
+    new-instance p1, Lnd2/c;
+
+    iget-object v0, p0, Lnd2/c;->u:Lqh/j;
+
+    iget-object v1, p0, Lnd2/c;->v:Ljava/lang/String;
+
+    invoke-direct {p1, v0, v1, p2}, Lnd2/c;-><init>(Lqh/j;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lnd2/c;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lnd2/c;
+
+    sget-object p2, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lnd2/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/CoroutineSingletons;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/CoroutineSingletons;
+
+    invoke-static {p1}, Lkotlin/ResultKt;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lnd2/c;->v:Ljava/lang/String;
+
+    sget-object v0, Lqh/f;->LONG:Lqh/f;
+
+    iget-object v1, p0, Lnd2/c;->u:Lqh/j;
+
+    invoke-virtual {v1, p1, v0}, Lqh/j;->e(Ljava/lang/String;Lqh/f;)V
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+.end method

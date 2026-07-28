@@ -1,0 +1,121 @@
+.class public final synthetic Lgb2/m;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lco/mona/android/nadex/ui/positions/PositionsFragment;I)V
+    .locals 0
+
+    iput p2, p0, Lgb2/m;->a:I
+
+    iput-object p1, p0, Lgb2/m;->b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    iget v0, p0, Lgb2/m;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object v0, p0, Lgb2/m;->b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+    invoke-virtual {v0}, Lco/mona/android/nadex/ui/positions/PositionsFragment;->M0()Lgb2/j0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lgb2/j0;->m1()V
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+
+    :pswitch_0
+    iget-object v0, p0, Lgb2/m;->b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+    invoke-virtual {v0}, Lco/mona/android/nadex/ui/positions/PositionsFragment;->M0()Lgb2/j0;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lgb2/j0;->m1()V
+
+    iget-object v1, v0, Lco/mona/android/nadex/ui/positions/PositionsFragment;->g1:Ljava/lang/Object;
+
+    invoke-interface {v1}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lbl2/b;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    check-cast v1, Lil2/d;
+
+    iget-object v1, v1, Lil2/d;->d:Lco/mona/android/feature_setting/domain/ISettingsRouter;
+
+    invoke-interface {v1, v0}, Lco/mona/android/feature_setting/domain/ISettingsRouter;->goToDerivativesSettings(Landroid/content/Context;)V
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+
+    :pswitch_1
+    iget-object v0, p0, Lgb2/m;->b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+    invoke-virtual {v0}, Lco/mona/android/nadex/ui/positions/PositionsFragment;->K0()Lmd/a;
+
+    move-result-object v1
+
+    sget-object v2, Lzk2/k;->k:Lco/mona/android/core/model/analytics/segment/SegmentEvent;
+
+    invoke-interface {v1, v2}, Lmd/a;->a(Lco/mona/android/core/model/analytics/AnalyticData;)V
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/app/Activity;->finish()V
+
+    :cond_0
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+
+    :pswitch_2
+    iget-object v0, p0, Lgb2/m;->b:Lco/mona/android/nadex/ui/positions/PositionsFragment;
+
+    invoke-static {v0}, Lco/mona/android/nadex/ui/positions/PositionsFragment;->J0(Lco/mona/android/nadex/ui/positions/PositionsFragment;)V
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

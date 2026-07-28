@@ -1,0 +1,203 @@
+.class public final Ltw1/i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function3;
+
+
+# instance fields
+.field public final synthetic a:Ltw1/r;
+
+
+# direct methods
+.method public constructor <init>(Ltw1/r;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ltw1/i;->a:Ltw1/r;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+
+    check-cast p1, Landroidx/compose/foundation/lazy/LazyItemScope;
+
+    check-cast p2, Landroidx/compose/runtime/Composer;
+
+    check-cast p3, Ljava/lang/Number;
+
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    and-int/lit8 p3, p1, 0x11
+
+    const/16 v0, 0x10
+
+    if-ne p3, v0, :cond_1
+
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->getSkipping()Z
+
+    move-result p3
+
+    if-nez p3, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->skipToGroupEnd()V
+
+    goto/16 :goto_3
+
+    :cond_1
+    :goto_0
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_2
+
+    const p3, 0x6f583fd3
+
+    const/4 v0, -0x1
+
+    const-string v1, "co.mona.android.features.staking.program_detail.ui.StakingProgramDetailScreen.<anonymous>.<anonymous>.<anonymous>.<anonymous>.<anonymous>.<anonymous> (StakingProgramDetailScreen.kt:59)"
+
+    invoke-static {p3, p1, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_2
+    sget-object v2, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    const/4 p1, 0x0
+
+    invoke-static {p2, p2, p1}, Lcc/a;->a(Landroidx/compose/runtime/Composer;Landroidx/compose/runtime/Composer;I)F
+
+    move-result v4
+
+    invoke-static {p2, p2, p1}, Lmh/k;->C(Landroidx/compose/runtime/Composer;Landroidx/compose/runtime/Composer;I)F
+
+    move-result v6
+
+    const/4 v7, 0x5
+
+    const/4 v8, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v2 .. v8}, Landroidx/compose/foundation/layout/PaddingKt;->padding-qDBjuR0$default(Landroidx/compose/ui/Modifier;FFFFILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p3
+
+    sget-object v0, Landroidx/compose/ui/Alignment;->Companion:Landroidx/compose/ui/Alignment$Companion;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/Alignment$Companion;->getTopStart()Landroidx/compose/ui/Alignment;
+
+    move-result-object v0
+
+    invoke-static {v0, p1}, Landroidx/compose/foundation/layout/BoxKt;->maybeCachedBoxMeasurePolicy(Landroidx/compose/ui/Alignment;Z)Landroidx/compose/ui/layout/MeasurePolicy;
+
+    move-result-object v0
+
+    invoke-static {p2, p1}, Landroidx/compose/runtime/ComposablesKt;->getCurrentCompositeKeyHashCode(Landroidx/compose/runtime/Composer;I)J
+
+    move-result-wide v1
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    move-result v1
+
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->getCurrentCompositionLocalMap()Landroidx/compose/runtime/CompositionLocalMap;
+
+    move-result-object v2
+
+    invoke-static {p2, p3}, Landroidx/compose/ui/ComposedModifierKt;->materializeModifier(Landroidx/compose/runtime/Composer;Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p3
+
+    sget-object v3, Landroidx/compose/ui/node/ComposeUiNode;->Companion:Landroidx/compose/ui/node/ComposeUiNode$Companion;
+
+    invoke-virtual {v3}, Landroidx/compose/ui/node/ComposeUiNode$Companion;->getConstructor()Lkotlin/jvm/functions/Function0;
+
+    move-result-object v4
+
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->getApplier()Landroidx/compose/runtime/Applier;
+
+    move-result-object v5
+
+    if-nez v5, :cond_3
+
+    invoke-static {}, Landroidx/compose/runtime/ComposablesKt;->invalidApplier()V
+
+    :cond_3
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->startReusableNode()V
+
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->getInserting()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_4
+
+    invoke-interface {p2, v4}, Landroidx/compose/runtime/Composer;->createNode(Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_1
+
+    :cond_4
+    invoke-interface {p2}, Landroidx/compose/runtime/Composer;->useNode()V
+
+    :goto_1
+    invoke-static {p2}, Landroidx/compose/runtime/Updater;->constructor-impl(Landroidx/compose/runtime/Composer;)Landroidx/compose/runtime/Composer;
+
+    move-result-object v4
+
+    invoke-static {v3, v4, v0, v4, v2}, Lf;->k(Landroidx/compose/ui/node/ComposeUiNode$Companion;Landroidx/compose/runtime/Composer;Landroidx/compose/ui/layout/MeasurePolicy;Landroidx/compose/runtime/Composer;Landroidx/compose/runtime/CompositionLocalMap;)V
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-static {v3, v4, v0, v4}, Lf;->j(Landroidx/compose/ui/node/ComposeUiNode$Companion;Landroidx/compose/runtime/Composer;Ljava/lang/Integer;Landroidx/compose/runtime/Composer;)Lkotlin/jvm/functions/Function2;
+
+    move-result-object v0
+
+    invoke-static {v4, p3, v0}, Landroidx/compose/runtime/Updater;->set-impl(Landroidx/compose/runtime/Composer;Ljava/lang/Object;Lkotlin/jvm/functions/Function2;)V
+
+    sget-object p3, Landroidx/compose/foundation/layout/BoxScopeInstance;->INSTANCE:Landroidx/compose/foundation/layout/BoxScopeInstance;
+
+    iget-object p3, p0, Ltw1/i;->a:Ltw1/r;
+
+    iget-object p3, p3, Ltw1/r;->c:Ltw1/q;
+
+    const v0, 0xcfbc1f8
+
+    invoke-interface {p2, v0}, Landroidx/compose/runtime/Composer;->startReplaceGroup(I)V
+
+    if-nez p3, :cond_5
+
+    goto :goto_2
+
+    :cond_5
+    invoke-virtual {p3, p2, p1}, Ltw1/q;->ToCompose(Landroidx/compose/runtime/Composer;I)V
+
+    :goto_2
+    invoke-static {p2}, Landroidx/camera/core/n;->A(Landroidx/compose/runtime/Composer;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_6
+    :goto_3
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+.end method

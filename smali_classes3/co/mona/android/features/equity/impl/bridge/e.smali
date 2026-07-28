@@ -1,0 +1,113 @@
+.class public final Lco/mona/android/features/equity/impl/bridge/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lco/mona/android/features/equity/api/bridge/n;
+
+
+# instance fields
+.field public final a:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lco/mona/android/features/equity/impl/bridge/e;->a:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;)V
+    .locals 5
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    new-instance v1, Lcom/google/gson/Gson;
+
+    invoke-direct {v1}, Lcom/google/gson/Gson;-><init>()V
+
+    const-class v2, Lco/mona/android/features/equity/impl/bridge/IraTransferInIntroData;
+
+    invoke-virtual {v1, p1, v2}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lco/mona/android/features/equity/impl/bridge/IraTransferInIntroData;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-object p1, v0
+
+    :goto_0
+    iget-object v1, p0, Lco/mona/android/features/equity/impl/bridge/e;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lco/mona/android/features/equity/api/bridge/m;
+
+    new-instance v3, Lco/mona/android/features/equity/api/bridge/l;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Lco/mona/android/features/equity/impl/bridge/IraTransferInIntroData;->getTitle()Lco/mona/android/features/equity/impl/bridge/IraTransferInIntroData$LocalizedText;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_0
+
+    invoke-virtual {v4}, Lco/mona/android/features/equity/impl/bridge/IraTransferInIntroData$LocalizedText;->getArgs()Ljava/util/List;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_0
+
+    invoke-static {v4}, Lkotlin/collections/CollectionsKt;->firstOrNull(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    goto :goto_2
+
+    :cond_0
+    move-object v4, v0
+
+    :goto_2
+    invoke-direct {v3, v4}, Lco/mona/android/features/equity/api/bridge/l;-><init>(Ljava/lang/String;)V
+
+    check-cast v2, Lco/mona/android/feature/ira/impl/ui/transferintro/RnIraTransferIntroActivity;
+
+    invoke-virtual {v2, v3}, Lco/mona/android/feature/ira/impl/ui/transferintro/RnIraTransferIntroActivity;->z0(Loc2/c;)V
+
+    goto :goto_1
+
+    :cond_1
+    return-void
+.end method

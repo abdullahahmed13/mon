@@ -1,0 +1,57 @@
+.class public final Lxu1/d0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic a:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic b:I
+
+.field public final synthetic c:I
+
+
+# direct methods
+.method public constructor <init>(IILkotlin/jvm/functions/Function1;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p3, p0, Lxu1/d0;->a:Lkotlin/jvm/functions/Function1;
+
+    iput p1, p0, Lxu1/d0;->b:I
+
+    iput p2, p0, Lxu1/d0;->c:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    iget v0, p0, Lxu1/d0;->b:I
+
+    iget v1, p0, Lxu1/d0;->c:I
+
+    if-ne v0, v1, :cond_0
+
+    const/4 v1, -0x1
+
+    :cond_0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lxu1/d0;->a:Lkotlin/jvm/functions/Function1;
+
+    invoke-interface {v1, v0}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+.end method

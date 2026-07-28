@@ -1,0 +1,38 @@
+.class final synthetic Lcom/google/android/libraries/places/widget/kotlin/zza;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field private final synthetic zza:Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/libraries/places/widget/kotlin/zza;->zza:Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic invoke()Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/libraries/places/widget/kotlin/zza;->zza:Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;->setOnPlaceSelectedListener(Lcom/google/android/libraries/places/widget/listener/PlaceSelectionListener;)Lcom/google/android/libraries/places/widget/AutocompleteSupportFragment;
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+.end method

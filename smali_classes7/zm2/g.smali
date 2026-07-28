@@ -1,0 +1,108 @@
+.class public final synthetic Lzm2/g;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;I)V
+    .locals 0
+
+    iput p2, p0, Lzm2/g;->a:I
+
+    iput-object p1, p0, Lzm2/g;->b:Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 6
+
+    iget-object v0, p0, Lzm2/g;->b:Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;
+
+    iget v1, p0, Lzm2/g;->a:I
+
+    packed-switch v1, :pswitch_data_0
+
+    sget-object v1, Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;->m1:[Lkotlin/reflect/KProperty;
+
+    sget-object v1, Lco/mona/android/core/databinding/model/CustomKeyboardData$Companion$KeyboardType;->CLEAR_AND_FREE_TEXT:Lco/mona/android/core/databinding/model/CustomKeyboardData$Companion$KeyboardType;
+
+    invoke-virtual {v0}, Lco/mona/android/core/base/BaseFragment;->getBaseActivity()Lco/mona/android/core/base/BaseActivity;
+
+    move-result-object v2
+
+    new-instance v3, Lzm2/k;
+
+    invoke-direct {v3, v0, v1, v2}, Lzm2/k;-><init>(Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;Lco/mona/android/core/databinding/model/CustomKeyboardData$Companion$KeyboardType;Lco/mona/android/core/base/BaseActivity;)V
+
+    return-object v3
+
+    :pswitch_0
+    sget-object v1, Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;->m1:[Lkotlin/reflect/KProperty;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    sget-object v1, Lkotlin/jvm/internal/Reflection;->a:Lkotlin/jvm/internal/ReflectionFactory;
+
+    const-class v2, Lzm2/y;
+
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/ReflectionFactory;->getOrCreateKotlinClass(Ljava/lang/Class;)Lkotlin/reflect/KClass;
+
+    move-result-object v1
+
+    new-instance v3, Landroidx/lifecycle/u2;
+
+    new-instance v4, Lzi2/f0;
+
+    const/4 v5, 0x4
+
+    invoke-direct {v4, v5, v1}, Lzi2/f0;-><init>(ILkotlin/reflect/KClass;)V
+
+    invoke-direct {v3, v0, v4}, Landroidx/lifecycle/u2;-><init>(Landroidx/lifecycle/ViewModelStoreOwner;Landroidx/lifecycle/ViewModelProvider$Factory;)V
+
+    invoke-virtual {v3, v2}, Landroidx/lifecycle/u2;->a(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;
+
+    move-result-object v0
+
+    check-cast v0, Lzm2/y;
+
+    return-object v0
+
+    :pswitch_1
+    sget-object v1, Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;->m1:[Lkotlin/reflect/KProperty;
+
+    invoke-virtual {v0}, Lco/mona/android/viban/cad/withdrawal/popup/CadWithdrawRequestFragment;->L0()Lll/f7;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lll/f7;->c:Lco/mona/android/core/utils/AmountInputEditText;
+
+    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

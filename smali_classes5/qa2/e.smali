@@ -1,0 +1,122 @@
+.class public final Lqa2/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lrb2/a;
+
+
+# instance fields
+.field public final a:Lza/v;
+
+.field public final b:Lzk/s;
+
+.field public final c:Lco/mona/android/core/data/dispatchers/IDefaultDispatcher;
+
+
+# direct methods
+.method public constructor <init>(Lza/v;Lzk/s;Lco/mona/android/core/data/dispatchers/IDefaultDispatcher;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lqa2/e;->a:Lza/v;
+
+    iput-object p2, p0, Lqa2/e;->b:Lzk/s;
+
+    iput-object p3, p0, Lqa2/e;->c:Lco/mona/android/core/data/dispatchers/IDefaultDispatcher;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+    .locals 5
+
+    instance-of v0, p2, Lqa2/b;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p2
+
+    check-cast v0, Lqa2/b;
+
+    iget v1, v0, Lqa2/b;->w:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Lqa2/b;->w:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lqa2/b;
+
+    invoke-direct {v0, p0, p2}, Lqa2/b;-><init>(Lqa2/e;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)V
+
+    :goto_0
+    iget-object p2, v0, Lqa2/b;->u:Ljava/lang/Object;
+
+    sget-object v1, Lkotlin/coroutines/intrinsics/CoroutineSingletons;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/CoroutineSingletons;
+
+    iget v2, v0, Lqa2/b;->w:I
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_2
+
+    if-ne v2, v3, :cond_1
+
+    invoke-static {p2}, Lkotlin/ResultKt;->b(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2
+    invoke-static {p2}, Lkotlin/ResultKt;->b(Ljava/lang/Object;)V
+
+    iget-object p2, p0, Lqa2/e;->c:Lco/mona/android/core/data/dispatchers/IDefaultDispatcher;
+
+    invoke-interface {p2}, Lco/mona/android/core/data/dispatchers/IDefaultDispatcher;->io()Lkotlinx/coroutines/CoroutineDispatcher;
+
+    move-result-object p2
+
+    new-instance v2, Lqa2/d;
+
+    const/4 v4, 0x0
+
+    invoke-direct {v2, p0, p1, v4}, Lqa2/d;-><init>(Lqa2/e;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+
+    iput v3, v0, Lqa2/b;->w:I
+
+    invoke-static {p2, v2, v0}, Lag3/g0;->D(Lkotlin/coroutines/CoroutineContext;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    if-ne p2, v1, :cond_3
+
+    return-object v1
+
+    :cond_3
+    :goto_1
+    check-cast p2, Lkotlin/Result;
+
+    iget-object p1, p2, Lkotlin/Result;->a:Ljava/lang/Object;
+
+    return-object p1
+.end method
