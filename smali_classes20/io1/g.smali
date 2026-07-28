@@ -1,0 +1,47 @@
+.class public final Lio1/g;
+.super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
+.source "SourceFile"
+
+
+# instance fields
+.field public synthetic u:Ljava/lang/Object;
+
+.field public final synthetic v:Lio1/l;
+
+.field public w:I
+
+
+# direct methods
+.method public constructor <init>(Lio1/l;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)V
+    .locals 0
+
+    iput-object p1, p0, Lio1/g;->v:Lio1/l;
+
+    invoke-direct {p0, p2}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Lio1/g;->u:Ljava/lang/Object;
+
+    iget p1, p0, Lio1/g;->w:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lio1/g;->w:I
+
+    iget-object p1, p0, Lio1/g;->v:Lio1/l;
+
+    invoke-static {p1, p0}, Lio1/l;->z(Lio1/l;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

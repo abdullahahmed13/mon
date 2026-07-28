@@ -1,0 +1,95 @@
+.class public final Llj1/k;
+.super Lee/z0;
+.source "SourceFile"
+
+
+# instance fields
+.field public final b0:I
+
+.field public final c0:Landroidx/lifecycle/LiveData;
+
+
+# direct methods
+.method public constructor <init>(ILandroidx/lifecycle/LiveData;)V
+    .locals 0
+
+    invoke-direct {p0}, Lee/z0;-><init>()V
+
+    iput p1, p0, Llj1/k;->b0:I
+
+    iput-object p2, p0, Llj1/k;->c0:Landroidx/lifecycle/LiveData;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final areContentsTheSame(Lee/z0;)Z
+    .locals 1
+
+    instance-of v0, p1, Llj1/k;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, Llj1/k;
+
+    iget-object p1, p1, Llj1/k;->c0:Landroidx/lifecycle/LiveData;
+
+    iget-object v0, p0, Llj1/k;->c0:Landroidx/lifecycle/LiveData;
+
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final areItemsTheSame(Lee/z0;)Z
+    .locals 1
+
+    instance-of v0, p1, Llj1/k;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, Llj1/k;
+
+    iget-object p1, p1, Llj1/k;->c0:Landroidx/lifecycle/LiveData;
+
+    iget-object v0, p0, Llj1/k;->c0:Landroidx/lifecycle/LiveData;
+
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public final createViewHolderFactory()Lee/y0;
+    .locals 2
+
+    new-instance v0, Ldk2/s0;
+
+    const/16 v1, 0x16
+
+    invoke-direct {v0, v1}, Ldk2/s0;-><init>(I)V
+
+    return-object v0
+.end method

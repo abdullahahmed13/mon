@@ -1,0 +1,270 @@
+.class public final Lorg/tensorflow/lite/schema/GatherOptions;
+.super Lcom/google/flatbuffers/Table;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lorg/tensorflow/lite/schema/GatherOptions$Vector;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/flatbuffers/Table;-><init>()V
+
+    return-void
+.end method
+
+.method public static ValidateVersion()V
+    .locals 0
+
+    invoke-static {}, Lcom/google/flatbuffers/Constants;->FLATBUFFERS_23_5_26()V
+
+    return-void
+.end method
+
+.method public static synthetic access$000(ILjava/nio/ByteBuffer;)I
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/flatbuffers/Table;->__indirect(ILjava/nio/ByteBuffer;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static addAxis(Lcom/google/flatbuffers/FlatBufferBuilder;I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0, p1, v0}, Lcom/google/flatbuffers/FlatBufferBuilder;->addInt(III)V
+
+    return-void
+.end method
+
+.method public static addBatchDims(Lcom/google/flatbuffers/FlatBufferBuilder;I)V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, p1, v1}, Lcom/google/flatbuffers/FlatBufferBuilder;->addInt(III)V
+
+    return-void
+.end method
+
+.method public static createGatherOptions(Lcom/google/flatbuffers/FlatBufferBuilder;II)I
+    .locals 1
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p0, v0}, Lcom/google/flatbuffers/FlatBufferBuilder;->startTable(I)V
+
+    invoke-static {p0, p2}, Lorg/tensorflow/lite/schema/GatherOptions;->addBatchDims(Lcom/google/flatbuffers/FlatBufferBuilder;I)V
+
+    invoke-static {p0, p1}, Lorg/tensorflow/lite/schema/GatherOptions;->addAxis(Lcom/google/flatbuffers/FlatBufferBuilder;I)V
+
+    invoke-static {p0}, Lorg/tensorflow/lite/schema/GatherOptions;->endGatherOptions(Lcom/google/flatbuffers/FlatBufferBuilder;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static endGatherOptions(Lcom/google/flatbuffers/FlatBufferBuilder;)I
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/google/flatbuffers/FlatBufferBuilder;->endTable()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static getRootAsGatherOptions(Ljava/nio/ByteBuffer;)Lorg/tensorflow/lite/schema/GatherOptions;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lorg/tensorflow/lite/schema/GatherOptions;
+
+    invoke-direct {v0}, Lorg/tensorflow/lite/schema/GatherOptions;-><init>()V
+
+    invoke-static {p0, v0}, Lorg/tensorflow/lite/schema/GatherOptions;->getRootAsGatherOptions(Ljava/nio/ByteBuffer;Lorg/tensorflow/lite/schema/GatherOptions;)Lorg/tensorflow/lite/schema/GatherOptions;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static getRootAsGatherOptions(Ljava/nio/ByteBuffer;Lorg/tensorflow/lite/schema/GatherOptions;)Lorg/tensorflow/lite/schema/GatherOptions;
+    .locals 2
+
+    .line 2
+    sget-object v0, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+
+    .line 3
+    invoke-static {p0, v0}, Landroidx/datastore/preferences/protobuf/j1;->b(Ljava/nio/ByteBuffer;Ljava/nio/ByteOrder;)I
+
+    move-result v0
+
+    .line 4
+    invoke-virtual {p0}, Ljava/nio/Buffer;->position()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    invoke-virtual {p1, v1, p0}, Lorg/tensorflow/lite/schema/GatherOptions;->__assign(ILjava/nio/ByteBuffer;)Lorg/tensorflow/lite/schema/GatherOptions;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static pack(Lcom/google/flatbuffers/FlatBufferBuilder;Lorg/tensorflow/lite/schema/GatherOptionsT;)I
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    invoke-virtual {p1}, Lorg/tensorflow/lite/schema/GatherOptionsT;->getAxis()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Lorg/tensorflow/lite/schema/GatherOptionsT;->getBatchDims()I
+
+    move-result p1
+
+    invoke-static {p0, v0, p1}, Lorg/tensorflow/lite/schema/GatherOptions;->createGatherOptions(Lcom/google/flatbuffers/FlatBufferBuilder;II)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static startGatherOptions(Lcom/google/flatbuffers/FlatBufferBuilder;)V
+    .locals 1
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p0, v0}, Lcom/google/flatbuffers/FlatBufferBuilder;->startTable(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public __assign(ILjava/nio/ByteBuffer;)Lorg/tensorflow/lite/schema/GatherOptions;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Lorg/tensorflow/lite/schema/GatherOptions;->__init(ILjava/nio/ByteBuffer;)V
+
+    return-object p0
+.end method
+
+.method public __init(ILjava/nio/ByteBuffer;)V
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Lcom/google/flatbuffers/Table;->__reset(ILjava/nio/ByteBuffer;)V
+
+    return-void
+.end method
+
+.method public axis()I
+    .locals 3
+
+    const/4 v0, 0x4
+
+    invoke-virtual {p0, v0}, Lcom/google/flatbuffers/Table;->__offset(I)I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Lcom/google/flatbuffers/Table;->bb:Ljava/nio/ByteBuffer;
+
+    iget v2, p0, Lcom/google/flatbuffers/Table;->bb_pos:I
+
+    add-int/2addr v0, v2
+
+    invoke-virtual {v1, v0}, Ljava/nio/ByteBuffer;->getInt(I)I
+
+    move-result v0
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public batchDims()I
+    .locals 3
+
+    const/4 v0, 0x6
+
+    invoke-virtual {p0, v0}, Lcom/google/flatbuffers/Table;->__offset(I)I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Lcom/google/flatbuffers/Table;->bb:Ljava/nio/ByteBuffer;
+
+    iget v2, p0, Lcom/google/flatbuffers/Table;->bb_pos:I
+
+    add-int/2addr v0, v2
+
+    invoke-virtual {v1, v0}, Ljava/nio/ByteBuffer;->getInt(I)I
+
+    move-result v0
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public unpack()Lorg/tensorflow/lite/schema/GatherOptionsT;
+    .locals 1
+
+    new-instance v0, Lorg/tensorflow/lite/schema/GatherOptionsT;
+
+    invoke-direct {v0}, Lorg/tensorflow/lite/schema/GatherOptionsT;-><init>()V
+
+    invoke-virtual {p0, v0}, Lorg/tensorflow/lite/schema/GatherOptions;->unpackTo(Lorg/tensorflow/lite/schema/GatherOptionsT;)V
+
+    return-object v0
+.end method
+
+.method public unpackTo(Lorg/tensorflow/lite/schema/GatherOptionsT;)V
+    .locals 1
+
+    invoke-virtual {p0}, Lorg/tensorflow/lite/schema/GatherOptions;->axis()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lorg/tensorflow/lite/schema/GatherOptionsT;->setAxis(I)V
+
+    invoke-virtual {p0}, Lorg/tensorflow/lite/schema/GatherOptions;->batchDims()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lorg/tensorflow/lite/schema/GatherOptionsT;->setBatchDims(I)V
+
+    return-void
+.end method

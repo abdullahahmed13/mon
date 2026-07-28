@@ -1,0 +1,338 @@
+.class public final Lql3/e;
+.super Lql3/b;
+.source "SourceFile"
+
+# interfaces
+.implements Lpl3/b;
+
+
+# static fields
+.field public static final b:Ljava/math/BigInteger;
+
+.field public static final c:Ljava/math/BigInteger;
+
+.field public static final d:Ljava/math/BigInteger;
+
+.field public static final e:Ljava/math/BigInteger;
+
+
+# instance fields
+.field public final a:Ljava/math/BigInteger;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    const-wide/16 v0, -0x80
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    const-wide/16 v0, 0x7f
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    const-wide/16 v0, -0x8000
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    const-wide/16 v0, 0x7fff
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    const-wide/32 v0, -0x80000000
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    move-result-object v0
+
+    sput-object v0, Lql3/e;->b:Ljava/math/BigInteger;
+
+    const-wide/32 v0, 0x7fffffff
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    move-result-object v0
+
+    sput-object v0, Lql3/e;->c:Ljava/math/BigInteger;
+
+    const-wide/high16 v0, -0x8000000000000000L
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    move-result-object v0
+
+    sput-object v0, Lql3/e;->d:Ljava/math/BigInteger;
+
+    const-wide v0, 0x7fffffffffffffffL
+
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    move-result-object v0
+
+    sput-object v0, Lql3/e;->e:Ljava/math/BigInteger;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/math/BigInteger;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final M()Lpl3/b;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public final asLong()J
+    .locals 2
+
+    invoke-virtual {p0}, Lql3/e;->h()Z
+
+    move-result v0
+
+    iget-object v1, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v1}, Ljava/math/BigInteger;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_0
+    new-instance v0, Lorg/msgpack/core/MessageIntegerOverflowException;
+
+    invoke-direct {v0, v1}, Lorg/msgpack/core/MessageIntegerOverflowException;-><init>(Ljava/math/BigInteger;)V
+
+    throw v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    instance-of v0, p1, Lpl3/f;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_1
+
+    return v1
+
+    :cond_1
+    check-cast p1, Lpl3/f;
+
+    check-cast p1, Lql3/b;
+
+    invoke-interface {p1}, Lpl3/f;->getValueType()Lpl3/g;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v2, Lpl3/g;->INTEGER:Lpl3/g;
+
+    if-ne v0, v2, :cond_2
+
+    invoke-interface {p1}, Lpl3/f;->i()Lpl3/b;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-interface {p1}, Lpl3/e;->y()Ljava/math/BigInteger;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/math/BigInteger;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_2
+    return v1
+.end method
+
+.method public final getValueType()Lpl3/g;
+    .locals 1
+
+    sget-object v0, Lpl3/g;->INTEGER:Lpl3/g;
+
+    return-object v0
+.end method
+
+.method public final h()Z
+    .locals 2
+
+    sget-object v0, Lql3/e;->d:Ljava/math/BigInteger;
+
+    iget-object v1, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-ltz v0, :cond_0
+
+    sget-object v0, Lql3/e;->e:Ljava/math/BigInteger;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-gtz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    sget-object v0, Lql3/e;->b:Ljava/math/BigInteger;
+
+    iget-object v1, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {v0, v1}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-gtz v0, :cond_0
+
+    sget-object v0, Lql3/e;->c:Ljava/math/BigInteger;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-gtz v0, :cond_0
+
+    invoke-virtual {v1}, Ljava/math/BigInteger;->longValue()J
+
+    move-result-wide v0
+
+    :goto_0
+    long-to-int v0, v0
+
+    return v0
+
+    :cond_0
+    sget-object v0, Lql3/e;->d:Ljava/math/BigInteger;
+
+    invoke-virtual {v0, v1}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-gtz v0, :cond_1
+
+    sget-object v0, Lql3/e;->e:Ljava/math/BigInteger;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigInteger;->compareTo(Ljava/math/BigInteger;)I
+
+    move-result v0
+
+    if-gtz v0, :cond_1
+
+    invoke-virtual {v1}, Ljava/math/BigInteger;->longValue()J
+
+    move-result-wide v0
+
+    const/16 v2, 0x20
+
+    ushr-long v2, v0, v2
+
+    xor-long/2addr v0, v2
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v1}, Ljava/math/BigInteger;->hashCode()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final i()Lpl3/b;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public final j(Lorg/msgpack/core/MessagePacker;)V
+    .locals 1
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {p1, v0}, Lorg/msgpack/core/MessagePacker;->packBigInteger(Ljava/math/BigInteger;)Lorg/msgpack/core/MessagePacker;
+
+    return-void
+.end method
+
+.method public final l()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {v0}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final toLong()J
+    .locals 2
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {v0}, Ljava/math/BigInteger;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    invoke-virtual {v0}, Ljava/math/BigInteger;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final y()Ljava/math/BigInteger;
+    .locals 1
+
+    iget-object v0, p0, Lql3/e;->a:Ljava/math/BigInteger;
+
+    return-object v0
+.end method

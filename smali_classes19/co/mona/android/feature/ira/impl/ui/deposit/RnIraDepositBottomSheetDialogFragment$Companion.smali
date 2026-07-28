@@ -1,0 +1,126 @@
+.class public final Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment$Companion;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0010\u000e\n\u0002\u0008\u0006\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u001e\u0010\u000b\u001a\u00020\u000c2\u0006\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0005R\u000e\u0010\u0004\u001a\u00020\u0005X\u0086T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0005X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0005X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0008\u001a\u00020\u0005X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0005X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0005X\u0082T\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "TAG",
+        "",
+        "COMPONENT_NAME",
+        "PARAM_ACCOUNT_TYPE",
+        "PARAM_ACCOUNT_ID",
+        "ARG_ACCOUNT_TYPE",
+        "ARG_ACCOUNT_ID",
+        "show",
+        "",
+        "fragmentManager",
+        "Landroidx/fragment/app/FragmentManager;",
+        "accountType",
+        "accountId",
+        "impl_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final show(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 4
+    .param p1    # Landroidx/fragment/app/FragmentManager;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "RnIraDepositBottomSheetDialogFragment"
+
+    invoke-virtual {p1, v0}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    return-void
+
+    :cond_0
+    new-instance v1, Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment;
+
+    invoke-direct {v1}, Lco/mona/android/feature/ira/impl/ui/deposit/RnIraDepositBottomSheetDialogFragment;-><init>()V
+
+    new-instance v2, Lkotlin/Pair;
+
+    const-string v3, "arg_account_type"
+
+    invoke-direct {v2, v3, p2}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance p2, Lkotlin/Pair;
+
+    const-string v3, "arg_account_id"
+
+    invoke-direct {p2, v3, p3}, Lkotlin/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    filled-new-array {v2, p2}, [Lkotlin/Pair;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcp1/h;->n([Lkotlin/Pair;)Landroid/os/Bundle;
+
+    move-result-object p2
+
+    invoke-virtual {v1, p2}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
+
+    invoke-virtual {v1, p1, v0}, Landroidx/fragment/app/DialogFragment;->show(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)V
+
+    return-void
+.end method

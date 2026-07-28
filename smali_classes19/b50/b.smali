@@ -1,0 +1,136 @@
+.class public final Lb50/b;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public synthetic u:Ljava/lang/Object;
+
+.field public final synthetic v:Lb50/d;
+
+
+# direct methods
+.method public constructor <init>(Lb50/d;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+
+    iput-object p1, p0, Lb50/b;->v:Lb50/d;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 2
+
+    new-instance v0, Lb50/b;
+
+    iget-object v1, p0, Lb50/b;->v:Lb50/d;
+
+    invoke-direct {v0, v1, p2}, Lb50/b;-><init>(Lb50/d;Lkotlin/coroutines/Continuation;)V
+
+    iput-object p1, v0, Lb50/b;->u:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lg81/b;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lb50/b;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lb50/b;
+
+    sget-object p2, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lb50/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/CoroutineSingletons;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/CoroutineSingletons;
+
+    invoke-static {p1}, Lkotlin/ResultKt;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lb50/b;->u:Ljava/lang/Object;
+
+    check-cast p1, Lg81/b;
+
+    iget-object v0, p0, Lb50/b;->v:Lb50/d;
+
+    iget-object v0, v0, Lb50/d;->c0:Lkotlinx/coroutines/flow/e4;
+
+    invoke-virtual {v0}, Lkotlinx/coroutines/flow/e4;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    if-nez v1, :cond_0
+
+    new-instance v1, Lco/mona/android/feature/home_legacy/impl/home/promo/shortcutpreference/data/model/uio/ShortcutUiState;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {v1, v3}, Lco/mona/android/feature/home_legacy/impl/home/promo/shortcutpreference/data/model/uio/ShortcutUiState;-><init>(Z)V
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v0, v2, v1}, Lkotlinx/coroutines/flow/e4;->k(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    :cond_0
+    invoke-virtual {v0}, Lkotlinx/coroutines/flow/e4;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v4, v1
+
+    check-cast v4, Lco/mona/android/feature/home_legacy/impl/home/promo/shortcutpreference/data/model/uio/ShortcutUiState;
+
+    if-eqz v4, :cond_1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v4, v3}, Lco/mona/android/feature/home_legacy/impl/home/promo/shortcutpreference/data/model/uio/ShortcutUiState;->copy(Z)Lco/mona/android/feature/home_legacy/impl/home/promo/shortcutpreference/data/model/uio/ShortcutUiState;
+
+    move-result-object v4
+
+    goto :goto_0
+
+    :cond_1
+    move-object v4, v2
+
+    :goto_0
+    invoke-virtual {v0, v1, v4}, Lkotlinx/coroutines/flow/e4;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    :goto_1
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+.end method

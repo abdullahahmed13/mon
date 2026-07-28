@@ -1,0 +1,256 @@
+.class public final Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;
+.super Lee/s0;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x0
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0007\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;",
+        "Lee/s0;",
+        "<init>",
+        "()V",
+        "impl_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+.end annotation
+
+
+# instance fields
+.field public final A0:Ljava/lang/Object;
+
+.field public final a1:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 4
+
+    invoke-direct {p0}, Lee/s0;-><init>()V
+
+    new-instance v0, Ltg0/m;
+
+    const/16 v1, 0x14
+
+    invoke-direct {v0, p0, v1}, Ltg0/m;-><init>(Ljava/lang/Object;I)V
+
+    sget-object v1, Lkotlin/LazyThreadSafetyMode;->NONE:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v2, Ltj2/m;
+
+    const/16 v3, 0x14
+
+    invoke-direct {v2, p0, v0, v3}, Ltj2/m;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-static {v1, v2}, Lkotlin/LazyKt__LazyJVMKt;->b(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->A0:Ljava/lang/Object;
+
+    sget-object v0, Lkotlin/LazyThreadSafetyMode;->SYNCHRONIZED:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v1, Ls51/v;
+
+    const/16 v2, 0x15
+
+    invoke-direct {v1, p0, v2}, Ls51/v;-><init>(Lyk3/a;I)V
+
+    invoke-static {v0, v1}, Lkotlin/LazyKt__LazyJVMKt;->b(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->a1:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final K0()Lue0/m;
+    .locals 1
+
+    iget-object v0, p0, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->A0:Ljava/lang/Object;
+
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lue0/m;
+
+    return-object v0
+.end method
+
+.method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .locals 6
+
+    new-instance v0, Landroidx/compose/ui/platform/ComposeView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x6
+
+    const/4 v5, 0x0
+
+    invoke-direct/range {v0 .. v5}, Landroidx/compose/ui/platform/ComposeView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sget-object p1, Landroidx/compose/ui/platform/ViewCompositionStrategy$DisposeOnViewTreeLifecycleDestroyed;->INSTANCE:Landroidx/compose/ui/platform/ViewCompositionStrategy$DisposeOnViewTreeLifecycleDestroyed;
+
+    invoke-virtual {v0, p1}, Landroidx/compose/ui/platform/AbstractComposeView;->setViewCompositionStrategy(Landroidx/compose/ui/platform/ViewCompositionStrategy;)V
+
+    new-instance p1, Ltm0/d;
+
+    const/4 p2, 0x6
+
+    invoke-direct {p1, p0, p2}, Ltm0/d;-><init>(Ljava/lang/Object;I)V
+
+    const p2, 0x740b4f3f
+
+    const/4 p3, 0x1
+
+    invoke-static {p2, p3, p1}, Landroidx/compose/runtime/internal/ComposableLambdaKt;->composableLambdaInstance(IZLjava/lang/Object;)Landroidx/compose/runtime/internal/ComposableLambda;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroidx/compose/ui/platform/ComposeView;->setContent(Lkotlin/jvm/functions/Function2;)V
+
+    return-object v0
+.end method
+
+.method public final onDestroy()V
+    .locals 1
+
+    invoke-virtual {p0}, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->K0()Lue0/m;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lue0/m;->g1()V
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
+
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 5
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onResume()V
+
+    invoke-virtual {p0}, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->K0()Lue0/m;
+
+    move-result-object v0
+
+    iget-object v1, v0, Lue0/m;->g0:Lco/mona/android/feature/pix/api/data/model/uio/QrCodeFlowParam;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Lco/mona/android/feature/pix/api/data/model/uio/QrCodeFlowParam;->getId()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lue0/m;->z(Ljava/lang/String;)V
+
+    :cond_0
+    iget-object v1, v0, Lue0/m;->j0:Lbv1/b3;
+
+    if-nez v1, :cond_1
+
+    iget-wide v1, v0, Lue0/m;->i0:J
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    sub-long/2addr v1, v3
+
+    new-instance v3, Lbv1/b3;
+
+    const/4 v4, 0x5
+
+    invoke-direct {v3, v4, v1, v2, v0}, Lbv1/b3;-><init>(IJLee/w1;)V
+
+    invoke-virtual {v3}, Landroid/os/CountDownTimer;->start()Landroid/os/CountDownTimer;
+
+    iput-object v3, v0, Lue0/m;->j0:Lbv1/b3;
+
+    :cond_1
+    return-void
+.end method
+
+.method public final onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+    .locals 2
+
+    invoke-super {p0, p1, p2}, Lee/s0;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+
+    invoke-virtual {p0}, Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;->K0()Lue0/m;
+
+    move-result-object p1
+
+    iget-object p1, p1, Lue0/m;->f0:Lkotlinx/coroutines/flow/r3;
+
+    new-instance p2, Ljt0/k;
+
+    const/16 v0, 0x10
+
+    invoke-direct {p2, p1, v0}, Ljt0/k;-><init>(Lkotlinx/coroutines/flow/Flow;I)V
+
+    new-instance p1, Lue0/n;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p1, p0, v0}, Lue0/n;-><init>(Lco/mona/android/feature/pix/impl/ui/qrcode/PixQrcodePaymentFragment;Lkotlin/coroutines/Continuation;)V
+
+    new-instance v0, Landroidx/paging/b4;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p2, v1, p1}, Landroidx/paging/b4;-><init>(Lkotlinx/coroutines/flow/Flow;ILkotlin/jvm/functions/Function2;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroidx/lifecycle/LifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object p1
+
+    sget-object p2, Landroidx/lifecycle/Lifecycle$State;->STARTED:Landroidx/lifecycle/Lifecycle$State;
+
+    invoke-static {v0, p1, p2}, Landroidx/lifecycle/v;->a(Lkotlinx/coroutines/flow/Flow;Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;)Lkotlinx/coroutines/flow/d;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
+
+    move-result-object p2
+
+    invoke-static {p2}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/n0;
+
+    move-result-object p2
+
+    invoke-static {p2, p1}, Lkotlinx/coroutines/flow/o0;->N(Lkotlinx/coroutines/CoroutineScope;Lkotlinx/coroutines/flow/Flow;)Lkotlinx/coroutines/Job;
+
+    return-void
+.end method

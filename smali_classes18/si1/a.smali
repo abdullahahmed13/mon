@@ -1,0 +1,242 @@
+.class public final Lsi1/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function4;
+
+
+# static fields
+.field public static final b:Lsi1/a;
+
+.field public static final c:Lsi1/a;
+
+.field public static final d:Lsi1/a;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method static synthetic constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lsi1/a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lsi1/a;-><init>(I)V
+
+    sput-object v0, Lsi1/a;->b:Lsi1/a;
+
+    new-instance v0, Lsi1/a;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lsi1/a;-><init>(I)V
+
+    sput-object v0, Lsi1/a;->c:Lsi1/a;
+
+    new-instance v0, Lsi1/a;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1}, Lsi1/a;-><init>(I)V
+
+    sput-object v0, Lsi1/a;->d:Lsi1/a;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lsi1/a;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    iget v0, p0, Lsi1/a;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p1, Landroidx/compose/animation/AnimatedContentScope;
+
+    check-cast p2, Landroidx/navigation/p;
+
+    check-cast p3, Landroidx/compose/runtime/Composer;
+
+    check-cast p4, Ljava/lang/Number;
+
+    invoke-virtual {p4}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_0
+
+    const p4, -0x388a53c6
+
+    const/4 v0, -0x1
+
+    const-string v1, "co.mona.android.features.fiat_wallet.impl.custom.krw.add_bank_account.ui.ComposableSingletons$KrwAddBankAccountNavHostKt.lambda-3.<anonymous> (KrwAddBankAccountNavHost.kt:34)"
+
+    invoke-static {p4, p1, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_0
+    new-instance p1, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;
+
+    iget-object p2, p2, Landroidx/navigation/p;->h:Lx7/e;
+
+    invoke-virtual {p2}, Lx7/e;->a()Landroid/os/Bundle;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;-><init>(Landroid/os/Bundle;)V
+
+    const/4 p2, 0x0
+
+    invoke-static {p1, p3, p2}, Lui1/c;->a(Lco/mona/android/features/fiat_wallet/api/model/FiatParam;Landroidx/compose/runtime/Composer;I)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_1
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+
+    :pswitch_0
+    check-cast p1, Landroidx/compose/animation/AnimatedContentScope;
+
+    check-cast p2, Landroidx/navigation/p;
+
+    check-cast p3, Landroidx/compose/runtime/Composer;
+
+    check-cast p4, Ljava/lang/Number;
+
+    invoke-virtual {p4}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_2
+
+    const p4, 0x46844cf9
+
+    const/4 v0, -0x1
+
+    const-string v1, "co.mona.android.features.fiat_wallet.impl.custom.krw.add_bank_account.ui.ComposableSingletons$KrwAddBankAccountNavHostKt.lambda-2.<anonymous> (KrwAddBankAccountNavHost.kt:31)"
+
+    invoke-static {p4, p1, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_2
+    new-instance p1, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;
+
+    iget-object p2, p2, Landroidx/navigation/p;->h:Lx7/e;
+
+    invoke-virtual {p2}, Lx7/e;->a()Landroid/os/Bundle;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;-><init>(Landroid/os/Bundle;)V
+
+    const/4 p2, 0x0
+
+    invoke-static {p1, p3, p2}, Lvi1/c;->a(Lco/mona/android/features/fiat_wallet/api/model/FiatParam;Landroidx/compose/runtime/Composer;I)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_3
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+
+    :pswitch_1
+    check-cast p1, Landroidx/compose/animation/AnimatedContentScope;
+
+    check-cast p2, Landroidx/navigation/p;
+
+    check-cast p3, Landroidx/compose/runtime/Composer;
+
+    check-cast p4, Ljava/lang/Number;
+
+    invoke-virtual {p4}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_4
+
+    const p4, -0x3a6d1248
+
+    const/4 v0, -0x1
+
+    const-string v1, "co.mona.android.features.fiat_wallet.impl.custom.krw.add_bank_account.ui.ComposableSingletons$KrwAddBankAccountNavHostKt.lambda-1.<anonymous> (KrwAddBankAccountNavHost.kt:28)"
+
+    invoke-static {p4, p1, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_4
+    new-instance p1, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;
+
+    iget-object p2, p2, Landroidx/navigation/p;->h:Lx7/e;
+
+    invoke-virtual {p2}, Lx7/e;->a()Landroid/os/Bundle;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Lco/mona/android/features/fiat_wallet/api/model/FiatParam;-><init>(Landroid/os/Bundle;)V
+
+    const/4 p2, 0x0
+
+    invoke-static {p1, p3, p2}, Lti1/c;->a(Lco/mona/android/features/fiat_wallet/api/model/FiatParam;Landroidx/compose/runtime/Composer;I)V
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_5
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_5
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

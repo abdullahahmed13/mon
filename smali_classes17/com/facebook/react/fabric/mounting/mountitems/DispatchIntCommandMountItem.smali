@@ -1,0 +1,123 @@
+.class public final Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;
+.super Lcom/facebook/react/fabric/mounting/mountitems/DispatchCommandMountItem;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000,\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\u0008\u0000\u0018\u00002\u00020\u0001B\'\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0003\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u00a2\u0006\u0004\u0008\u0008\u0010\tJ\u0008\u0010\n\u001a\u00020\u0003H\u0016J\u0010\u0010\u000b\u001a\u00020\u000c2\u0006\u0010\r\u001a\u00020\u000eH\u0016J\u0008\u0010\u000f\u001a\u00020\u0010H\u0016R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0003X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0003X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;",
+        "Lcom/facebook/react/fabric/mounting/mountitems/DispatchCommandMountItem;",
+        "surfaceId",
+        "",
+        "reactTag",
+        "commandId",
+        "commandArgs",
+        "Lcom/facebook/react/bridge/ReadableArray;",
+        "<init>",
+        "(IIILcom/facebook/react/bridge/ReadableArray;)V",
+        "getSurfaceId",
+        "execute",
+        "",
+        "mountingManager",
+        "Lcom/facebook/react/fabric/mounting/MountingManager;",
+        "toString",
+        "",
+        "ReactAndroid_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final commandArgs:Lcom/facebook/react/bridge/ReadableArray;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final commandId:I
+
+.field private final reactTag:I
+
+.field private final surfaceId:I
+
+
+# direct methods
+.method public constructor <init>(IIILcom/facebook/react/bridge/ReadableArray;)V
+    .locals 0
+    .param p4    # Lcom/facebook/react/bridge/ReadableArray;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Lcom/facebook/react/fabric/mounting/mountitems/DispatchCommandMountItem;-><init>()V
+
+    iput p1, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->surfaceId:I
+
+    iput p2, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->reactTag:I
+
+    iput p3, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->commandId:I
+
+    iput-object p4, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->commandArgs:Lcom/facebook/react/bridge/ReadableArray;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public execute(Lcom/facebook/react/fabric/mounting/MountingManager;)V
+    .locals 4
+    .param p1    # Lcom/facebook/react/fabric/mounting/MountingManager;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iget v0, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->surfaceId:I
+
+    iget v1, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->reactTag:I
+
+    iget v2, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->commandId:I
+
+    iget-object v3, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->commandArgs:Lcom/facebook/react/bridge/ReadableArray;
+
+    invoke-virtual {p1, v0, v1, v2, v3}, Lcom/facebook/react/fabric/mounting/MountingManager;->receiveCommand(IIILcom/facebook/react/bridge/ReadableArray;)V
+
+    return-void
+.end method
+
+.method public getSurfaceId()I
+    .locals 1
+
+    iget v0, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->surfaceId:I
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 4
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget v0, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->reactTag:I
+
+    iget v1, p0, Lcom/facebook/react/fabric/mounting/mountitems/DispatchIntCommandMountItem;->commandId:I
+
+    const-string v2, "DispatchIntCommandMountItem ["
+
+    const-string v3, "] "
+
+    invoke-static {v0, v1, v2, v3}, Landroidx/compose/foundation/c0;->o(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

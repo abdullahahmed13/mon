@@ -1,0 +1,51 @@
+.class public final Lorg/tensorflow/lite/schema/CombinerType;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final MEAN:B = 0x1t
+
+.field public static final SQRTN:B = 0x2t
+
+.field public static final SUM:B
+
+.field public static final names:[Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    const-string v0, "MEAN"
+
+    const-string v1, "SQRTN"
+
+    const-string v2, "SUM"
+
+    filled-new-array {v2, v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lorg/tensorflow/lite/schema/CombinerType;->names:[Ljava/lang/String;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static name(I)Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, Lorg/tensorflow/lite/schema/CombinerType;->names:[Ljava/lang/String;
+
+    aget-object p0, v0, p0
+
+    return-object p0
+.end method

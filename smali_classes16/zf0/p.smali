@@ -1,0 +1,60 @@
+.class public final Lzf0/p;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function3;
+
+
+# instance fields
+.field public synthetic u:Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState$ScreenContent;
+
+.field public synthetic v:Ltf3/f;
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState$ScreenContent;
+
+    check-cast p2, Ltf3/f;
+
+    check-cast p3, Lkotlin/coroutines/Continuation;
+
+    new-instance v0, Lzf0/p;
+
+    const/4 v1, 0x3
+
+    invoke-direct {v0, v1, p3}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    iput-object p1, v0, Lzf0/p;->u:Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState$ScreenContent;
+
+    iput-object p2, v0, Lzf0/p;->v:Ltf3/f;
+
+    sget-object p1, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    invoke-virtual {v0, p1}, Lzf0/p;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    sget-object v0, Lkotlin/coroutines/intrinsics/CoroutineSingletons;->COROUTINE_SUSPENDED:Lkotlin/coroutines/intrinsics/CoroutineSingletons;
+
+    invoke-static {p1}, Lkotlin/ResultKt;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lzf0/p;->u:Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState$ScreenContent;
+
+    iget-object v0, p0, Lzf0/p;->v:Ltf3/f;
+
+    new-instance v1, Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState;
+
+    invoke-direct {v1, p1, v0}, Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState;-><init>(Lco/mona/android/feature/prime/impl/data/model/uio/PrimeLoadingUiState$ScreenContent;Ltf3/b;)V
+
+    return-object v1
+.end method
