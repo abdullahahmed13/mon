@@ -1,0 +1,60 @@
+.class Lio/ably/lib/http/Http$1$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/ably/lib/http/Http$1;->execute(Lio/ably/lib/http/HttpScheduler;Lio/ably/lib/types/Callback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lio/ably/lib/http/Http$1;
+
+.field final synthetic val$callback:Lio/ably/lib/types/Callback;
+
+
+# direct methods
+.method public constructor <init>(Lio/ably/lib/http/Http$1;Lio/ably/lib/types/Callback;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lio/ably/lib/http/Http$1$1;->this$1:Lio/ably/lib/http/Http$1;
+
+    iput-object p2, p0, Lio/ably/lib/http/Http$1$1;->val$callback:Lio/ably/lib/types/Callback;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lio/ably/lib/http/Http$1$1;->val$callback:Lio/ably/lib/types/Callback;
+
+    iget-object v1, p0, Lio/ably/lib/http/Http$1$1;->this$1:Lio/ably/lib/http/Http$1;
+
+    iget-object v1, v1, Lio/ably/lib/http/Http$1;->val$e:Lio/ably/lib/types/AblyException;
+
+    iget-object v1, v1, Lio/ably/lib/types/AblyException;->errorInfo:Lio/ably/lib/types/ErrorInfo;
+
+    invoke-interface {v0, v1}, Lio/ably/lib/types/Callback;->onError(Lio/ably/lib/types/ErrorInfo;)V
+
+    return-void
+.end method

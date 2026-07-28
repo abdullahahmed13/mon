@@ -1,0 +1,161 @@
+.class public final Lcom/google/common/collect/g2;
+.super Lcom/google/common/collect/ComparisonChain;
+.source "SourceFile"
+
+
+# direct methods
+.method public static a(I)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    if-gez p0, :cond_0
+
+    invoke-static {}, Lcom/google/common/collect/ComparisonChain;->access$100()Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    if-lez p0, :cond_1
+
+    invoke-static {}, Lcom/google/common/collect/ComparisonChain;->access$200()Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    invoke-static {}, Lcom/google/common/collect/ComparisonChain;->access$300()Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final compare(DD)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 6
+    invoke-static {p1, p2, p3, p4}, Ljava/lang/Double;->compare(DD)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compare(FF)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 5
+    invoke-static {p1, p2}, Ljava/lang/Float;->compare(FF)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compare(II)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 3
+    invoke-static {p1, p2}, Ljava/lang/Integer;->compare(II)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compare(JJ)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 4
+    invoke-static {p1, p2, p3, p4}, Ljava/lang/Long;->compare(JJ)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compare(Ljava/lang/Comparable;Ljava/lang/Comparable;)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Comparator;)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    .line 2
+    invoke-interface {p3, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compareFalseFirst(ZZ)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    invoke-static {p1, p2}, Ljava/lang/Boolean;->compare(ZZ)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final compareTrueFirst(ZZ)Lcom/google/common/collect/ComparisonChain;
+    .locals 0
+
+    invoke-static {p2, p1}, Ljava/lang/Boolean;->compare(ZZ)I
+
+    move-result p1
+
+    invoke-static {p1}, Lcom/google/common/collect/g2;->a(I)Lcom/google/common/collect/ComparisonChain;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final result()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

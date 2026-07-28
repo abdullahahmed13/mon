@@ -1,0 +1,45 @@
+.class public final Lcom/google/firebase/perf/v1/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/protobuf/Internal$EnumVerifier;
+
+
+# static fields
+.field public static final a:Lcom/google/firebase/perf/v1/b;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/google/firebase/perf/v1/b;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/google/firebase/perf/v1/b;->a:Lcom/google/firebase/perf/v1/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final isInRange(I)Z
+    .locals 0
+
+    invoke-static {p1}, Lcom/google/firebase/perf/v1/NetworkConnectionInfo$MobileSubtype;->forNumber(I)Lcom/google/firebase/perf/v1/NetworkConnectionInfo$MobileSubtype;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method

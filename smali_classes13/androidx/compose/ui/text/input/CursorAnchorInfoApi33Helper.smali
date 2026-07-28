@@ -1,0 +1,106 @@
+.class final Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\u0008\u00c3\u0002\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0018\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u0008H\u0007\u00a8\u0006\t"
+    }
+    d2 = {
+        "Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;",
+        "",
+        "<init>",
+        "()V",
+        "setEditorBoundsInfo",
+        "Landroid/view/inputmethod/CursorAnchorInfo$Builder;",
+        "builder",
+        "decorationBoxBounds",
+        "Landroidx/compose/ui/geometry/Rect;",
+        "ui"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;
+
+    invoke-direct {v0}, Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;-><init>()V
+
+    sput-object v0, Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;->INSTANCE:Landroidx/compose/ui/text/input/CursorAnchorInfoApi33Helper;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static final setEditorBoundsInfo(Landroid/view/inputmethod/CursorAnchorInfo$Builder;Landroidx/compose/ui/geometry/Rect;)Landroid/view/inputmethod/CursorAnchorInfo$Builder;
+    .locals 2
+    .param p0    # Landroid/view/inputmethod/CursorAnchorInfo$Builder;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p1    # Landroidx/compose/ui/geometry/Rect;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    invoke-static {}, Landroidx/activity/o;->l()Landroid/view/inputmethod/EditorBoundsInfo$Builder;
+
+    move-result-object v0
+
+    invoke-static {p1}, Landroidx/compose/ui/graphics/RectHelper_androidKt;->toAndroidRectF(Landroidx/compose/ui/geometry/Rect;)Landroid/graphics/RectF;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroidx/activity/o;->m(Landroid/view/inputmethod/EditorBoundsInfo$Builder;Landroid/graphics/RectF;)Landroid/view/inputmethod/EditorBoundsInfo$Builder;
+
+    move-result-object v0
+
+    invoke-static {p1}, Landroidx/compose/ui/graphics/RectHelper_androidKt;->toAndroidRectF(Landroidx/compose/ui/geometry/Rect;)Landroid/graphics/RectF;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Landroidx/activity/o;->D(Landroid/view/inputmethod/EditorBoundsInfo$Builder;Landroid/graphics/RectF;)Landroid/view/inputmethod/EditorBoundsInfo$Builder;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroidx/activity/o;->n(Landroid/view/inputmethod/EditorBoundsInfo$Builder;)Landroid/view/inputmethod/EditorBoundsInfo;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Landroidx/activity/o;->k(Landroid/view/inputmethod/CursorAnchorInfo$Builder;Landroid/view/inputmethod/EditorBoundsInfo;)Landroid/view/inputmethod/CursorAnchorInfo$Builder;
+
+    move-result-object p0
+
+    return-object p0
+.end method

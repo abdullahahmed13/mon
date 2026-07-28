@@ -1,0 +1,46 @@
+.class public final Lcom/google/common/collect/k6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public final a:Lcom/google/common/collect/ImmutableList;
+
+.field public final b:Lcom/google/common/collect/DiscreteDomain;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/DiscreteDomain;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/common/collect/k6;->a:Lcom/google/common/collect/ImmutableList;
+
+    iput-object p2, p0, Lcom/google/common/collect/k6;->b:Lcom/google/common/collect/DiscreteDomain;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public readResolve()Ljava/lang/Object;
+    .locals 2
+
+    new-instance v0, Lcom/google/common/collect/ImmutableRangeSet;
+
+    iget-object v1, p0, Lcom/google/common/collect/k6;->a:Lcom/google/common/collect/ImmutableList;
+
+    invoke-direct {v0, v1}, Lcom/google/common/collect/ImmutableRangeSet;-><init>(Lcom/google/common/collect/ImmutableList;)V
+
+    iget-object v1, p0, Lcom/google/common/collect/k6;->b:Lcom/google/common/collect/DiscreteDomain;
+
+    invoke-virtual {v0, v1}, Lcom/google/common/collect/ImmutableRangeSet;->asSet(Lcom/google/common/collect/DiscreteDomain;)Lcom/google/common/collect/ImmutableSortedSet;
+
+    move-result-object v0
+
+    return-object v0
+.end method

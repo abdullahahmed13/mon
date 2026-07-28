@@ -1,0 +1,57 @@
+.class public final Lf23/k;
+.super Lcom/facebook/react/uimanager/events/Event;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Z
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lcom/lodev09/truesheet/events/VisibilityChangeEvent$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/lodev09/truesheet/events/VisibilityChangeEvent$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(IIZ)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/facebook/react/uimanager/events/Event;-><init>(II)V
+
+    iput-boolean p3, p0, Lf23/k;->a:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getEventData()Lcom/facebook/react/bridge/WritableMap;
+    .locals 3
+
+    invoke-static {}, Lcom/facebook/react/bridge/Arguments;->createMap()Lcom/facebook/react/bridge/WritableMap;
+
+    move-result-object v0
+
+    const-string v1, "visible"
+
+    iget-boolean v2, p0, Lf23/k;->a:Z
+
+    invoke-interface {v0, v1, v2}, Lcom/facebook/react/bridge/WritableMap;->putBoolean(Ljava/lang/String;Z)V
+
+    return-object v0
+.end method
+
+.method public final getEventName()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "topVisibilityChange"
+
+    return-object v0
+.end method

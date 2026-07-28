@@ -1,0 +1,27 @@
+.class public Li43/b;
+.super Landroid/widget/FrameLayout;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/util/HashMap;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    new-instance p1, Ljava/util/HashMap;
+
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
+    iput-object p1, p0, Li43/b;->a:Ljava/util/HashMap;
+
+    return-void
+.end method

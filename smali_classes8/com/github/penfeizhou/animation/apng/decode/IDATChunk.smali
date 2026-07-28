@@ -1,0 +1,31 @@
+.class Lcom/github/penfeizhou/animation/apng/decode/IDATChunk;
+.super Lcom/github/penfeizhou/animation/apng/decode/Chunk;
+.source "SourceFile"
+
+
+# static fields
+.field static final ID:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-string v0, "IDAT"
+
+    invoke-static {v0}, Lcom/github/penfeizhou/animation/apng/decode/Chunk;->fourCCToInt(Ljava/lang/String;)I
+
+    move-result v0
+
+    sput v0, Lcom/github/penfeizhou/animation/apng/decode/IDATChunk;->ID:I
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/github/penfeizhou/animation/apng/decode/Chunk;-><init>()V
+
+    return-void
+.end method
